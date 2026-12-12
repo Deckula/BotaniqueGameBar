@@ -1,0 +1,16 @@
+# Arquivos locais e perfis temporários do navegador.
+.tools/
+.vscode/
+qa/output/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+
+# Fotos pessoais usadas somente como referência para gerar os personagens.
+/Camila.jpeg
+/Deivid.jpeg
+/Jean.jpeg
+/Ramon.jpeg
+/assets/customers/references/

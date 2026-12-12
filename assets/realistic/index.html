@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Botanique · Cristalaria em camadas</title>
+  <link rel="stylesheet" href="../../glassware.css">
+  <script defer src="runtime.js"></script><script defer src="../../glassware.js"></script>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#12231b;color:#efe8d4;font:14px/1.5 'Segoe UI',sans-serif}main{max-width:1440px;margin:auto;padding:35px}a{color:#e5c78d}h1,h2{font-family:Georgia,serif;font-weight:normal}h1{font-size:42px;line-height:1.1;margin:12px 0}h2{font-size:27px;margin:35px 0 17px}.intro{color:#b9c6b0;max-width:750px}.eyebrow{font-size:10px;letter-spacing:3px;color:#ddbd7e}.controls{position:sticky;top:0;z-index:3;display:flex;align-items:center;flex-wrap:wrap;gap:18px;padding:17px;background:#14251cf2;border:1px solid #e3c88e35;border-radius:9px;margin:25px 0;backdrop-filter:blur(8px)}label{display:flex;align-items:center;gap:8px;font-size:12px}input{accent-color:#dabb7b}input[type=range]{width:150px}select,button{font:inherit;color:inherit;background:#243629;border:1px solid #c5b38350;border-radius:5px;padding:7px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.card{border:1px solid #d1c59525;border-radius:10px;overflow:hidden;background:#203026}.art{height:280px;background:radial-gradient(ellipse at 50% 30%,#405046,#17271e 80%);position:relative}.art>svg{width:100%;height:100%;overflow:visible}.card-body{padding:16px}.card h3{font:22px Georgia,serif;margin:0 0 9px}.links{display:flex;gap:17px;font-size:11px}.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.layer{margin:0;padding:12px;border:1px solid #d1c59525;border-radius:8px}.raw{height:250px;background-color:#28382d;background-image:conic-gradient(#ffffff0a 25%,transparent 0 50%,#ffffff0a 0 75%,transparent 0);background-size:18px 18px}.raw img{width:100%;height:100%;object-fit:contain}.layer figcaption{padding:12px 0 0;font-size:12px}.layer small{display:block;color:#adbea8;font-size:10px}.thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.thumbs figure{margin:0;border:1px solid #d1c59525;border-radius:7px;padding:12px}.thumbs img{height:120px;width:100%;object-fit:contain}.thumbs figcaption{font-size:12px;text-align:center}.hide-back .glass-png-back{visibility:hidden}.hide-front .glass-png-front{visibility:hidden}.checker .art{background-color:#2e3b33;background-image:conic-gradient(#ffffff0b 25%,transparent 0 50%,#ffffff0b 0 75%,transparent 0);background-size:20px 20px}.footer{margin-top:35px;color:#a5b69e;font-size:12px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #e4c480;outline-offset:4px}@media(max-width:800px){main{padding:22px}.grid,.layers{grid-template-columns:repeat(2,minmax(0,1fr))}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}.art{height:240px}h1{font-size:32px}.controls{gap:11px}}@media(max-width:480px){.grid,.layers{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{position:static}.art{height:320px}}
+  </style>
+</head>
+<body><main>
+  <a href="../../index.html">← Voltar ao jogo</a>
+  <p class="eyebrow">BOTANIQUE · ATELIÊ DA BANCADA</p><h1>Cristalaria em camadas.</h1>
+  <p class="intro">O vidro é uma fotografia em duas camadas de PNG transparente. Entre elas, o líquido sobe com a dose e recebe o gelo. As guarnições são imagens separadas, aplicadas sobre o drink.</p>
+  <div class="controls">
+    <label>Enchimento <input id="level" type="range" min="0" max="100" value="72"><output id="level-value">72%</output></label>
+    <label>Drink <select id="liquid"><option value="amber">Âmbar</option><option value="rose">Cranberry</option><option value="mango">Manga</option><option value="clear">Transparente</option></select></label>
+    <label><input id="back" type="checkbox" checked> Fundo do copo</label><label><input id="front" type="checkbox" checked> Frente e reflexos</label>
+    <label><input id="ice" type="checkbox" checked> Gelo</label><label><input id="checker" type="checkbox"> Ver transparência</label>
+  </div>
+  <div id="glasses" class="grid"></div>
+  <h2>As duas imagens de cada copo.</h2><div id="layers" class="layers"></div>
+  <h2>Gelo realista.</h2><div id="ice-assets" class="thumbs"></div>
+  <h2>Guarnições.</h2><div id="garnishes" class="thumbs"></div>
+  <p class="footer">PNGs originais em <a href="manifest.json">manifest.json</a>, com prompts completos e informações de transparência. Os desenhos anteriores e o guia de receitas foram preservados.</p>
+</main><script>
+  addEventListener('DOMContentLoaded',()=>{
+    const $=id=>document.getElementById(id),assets=BAR_RASTER,names={low:'Baixo liso',coupe:'Taça coupe',high:'Longo liso',balloon:'Taça bojuda',aperol:'Taça Aperol',mug:'Caneca'},capacities={low:240,coupe:180,high:330,balloon:420,aperol:450,mug:300};
+    const garnishNames={'orange-peel':'Casca de laranja',lemon:'Limão desidratado',cherry:'Cereja amarena',orange:'Fatia de laranja','ginger-foam':'Espuma de gengibre',salt:'Meia borda de sal','bitter-drop':'Gota de bitter','lime-wedge':'Gomo de limão',leaf:'Folha de limão','orange-aroma':'Aroma de laranja','sicilian-peel':'Casca de limão siciliano',strawberry:'Morango','berry-foam':'Espuma de frutas vermelhas'};
+    const colors={amber:{'Whisky Verve':50,'Xarope simples':10},rose:{'Vodka Verve':45,'Xarope de Cranberry':25},mango:{'Concentrado de Manga':70,'Rum Verve':40},clear:{'Gin Verve':50,'Tônica St. Pierre':120}};
+    function render(){
+      const percent=Number($('level').value)/100; $('level-value').value=Math.round(percent*100)+'%';
+      document.body.classList.toggle('hide-back',!$('back').checked);document.body.classList.toggle('hide-front',!$('front').checked);document.body.classList.toggle('checker',$('checker').checked);
+      $('glasses').innerHTML=Object.entries(names).map(([type,name],i)=>{
+        const capacity=capacities[type],ice=$('ice').checked&&type!=='coupe',large=type==='low',target=capacity*.9-(ice?(large?65:capacity*.32):0),total=target*percent;
+        const amounts=colors[$('liquid').value],chosen=type==='coupe'?['orange-peel']:type==='low'?['cherry','orange-peel']:type==='mug'?['ginger-foam','lemon']:['orange'];
+        return '<article class="card"><div class="art">'+BarGlassware.render(type,{id:'review-'+type,filled:total>0,total,capacity,ice,large,chilled:false,amounts},g=>BarGlassware.garnishes({...g,garnishes:chosen}))+'</div><div class="card-body"><h3>'+name+'</h3><div class="links"><a download href="'+assets.glasses[type].back.file+'">PNG de trás ↓</a><a download href="'+assets.glasses[type].front.file+'">PNG da frente ↓</a></div></div></article>';
+      }).join('');
+    }
+    $('layers').innerHTML=Object.entries(names).map(([type,name])=>'<figure class="layer"><div class="raw"><img src="'+assets.glasses[type].back.file+'" alt="'+name+' — camada traseira"></div><figcaption>'+name+'<small><a download href="'+assets.glasses[type].back.file+'">Camada traseira</a> · <a download href="'+assets.glasses[type].front.file+'">Camada frontal</a></small></figcaption></figure>').join('');
+    $('ice-assets').innerHTML=Object.entries(assets.ice).map(([key,a])=>'<figure><a href="'+a.file+'"><img src="'+a.file+'" alt="'+(key==='large'?'Gelão':'Cubo de gelo')+'"></a><figcaption>'+(key==='large'?'Gelão':key==='cube-a'?'Gelo em cubo · A':'Gelo em cubo · B')+'</figcaption></figure>').join('');
+    $('garnishes').innerHTML=Object.entries(garnishNames).map(([key,name])=>'<figure><a href="'+assets.garnishes[key].file+'"><img src="'+assets.garnishes[key].file+'" alt="'+name+'"></a><figcaption>'+name+'</figcaption></figure>').join('');
+    for(const id of ['level','liquid','ice','back','front','checker'])$(id).addEventListener('input',render);render();
+  });
+</script></body></html>

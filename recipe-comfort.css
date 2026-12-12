@@ -1,0 +1,96 @@
+/* A receita acompanha o preparo sem cobrir os objetos do balcão. */
+.natural-controls .order-details{position:static;inset:auto;display:flex;flex-direction:column;min-height:0;min-width:0;gap:9px}
+.order-title .eyebrow{display:block;font-size:7px;color:#b4bc9b}
+.order-title strong{display:block;font:22px/1.15 Georgia,serif;color:#f7e3bc;margin-top:5px}
+.natural-controls .order-details .ticket{position:static;inset:auto;margin:0;padding:12px;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#9b9e7d transparent}
+.order-details .ticket-top,.order-details #recipe-name{display:none}
+.order-details .ticket>p{margin:0 0 9px;font-size:10px}
+.order-details .recipe-row{margin:6px 0;font-size:11px}
+.recipe-row.partial,.recipe-row.partial .quantity{color:#87621f}
+.recipe-row.over,.recipe-row.over .quantity{color:#a13726;font-weight:600}
+.order-details .ticket-garnish{margin-top:9px;padding-top:7px}
+.order-details .ticket .mode-switch{margin:0 0 10px}
+.order-details .ticket .mode-switch button{font-size:10px;min-height:28px}
+.result-substitutions{color:#ddce99;font-size:12px;padding:9px 12px;background:#a99c4420;border-left:2px solid #b4a567}
+@media(min-width:761px){
+  .natural-controls .layout{grid-template-rows:minmax(0,1fr) auto}
+  .natural-controls .order-panel{min-height:0;padding-bottom:12px;overflow:hidden}
+  .natural-controls .bar-panel{gap:6px}
+  .natural-controls .order-details{flex:1}
+  .natural-controls .order-details .ticket{flex:1}
+  .natural-controls .action-panel{max-height:36svh;min-height:0;overflow:auto}
+  .natural-controls .layout[data-dialogue=open]{grid-template-rows:auto minmax(0,1fr)}
+  .layout[data-dialogue=closed] .customer-conversation p{font-size:12px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
+.natural-controls .layout[data-dialogue=open] .order-details{display:none}
+.natural-controls .order-panel>.mode-switch{margin:0 0 12px}
+.order-panel>.mode-switch #shift{display:none}
+@media(max-width:760px){
+  .natural-controls .order-panel>.mode-switch{position:absolute;right:10px;bottom:8px;width:64px;margin:0;padding:2px}
+  .order-panel>.mode-switch button{font-size:9px;min-height:24px}
+  .natural-controls .layout[data-mode=training] .action-panel{max-height:105px}
+  .layout[data-mode=training] .order-title{display:none}
+  .natural-controls .bar-panel{padding:5px 9px;gap:4px}
+  .natural-controls .bar-toolbar{min-height:25px}
+  .natural-controls .journey-step{flex-direction:row;justify-content:center;gap:3px;font-size:7px}
+  .natural-controls .journey-step>span:last-child{display:none}
+  .natural-controls .journey-step.active>span:last-child{display:inline}
+  .natural-controls .stock-toolbar{min-height:23px}
+  .natural-controls .shelf-wrap{height:105px}
+  .natural-controls .stock-shelf{height:102px}
+  .natural-controls .stock-item{height:93px}
+  .natural-controls .stock-item .bottle-sprite,.natural-controls .stock-item .bottle-sprite.reference-product{height:91px}
+  .natural-controls .stock-item svg{height:76px}
+  .natural-controls .bar-scene{min-height:175px}
+  .natural-controls .hands-tray{height:45px;min-height:45px}
+  .natural-controls .layout .feedback{min-height:22px;padding:3px 7px}
+  .natural-controls .feedback p{font-size:8px;line-height:1.3}
+  .natural-controls .layout .order-panel{grid-template-columns:minmax(0,1fr);gap:6px;padding:8px 10px}
+  .natural-controls .layout .order-details{position:static;inset:auto;grid-column:1;grid-row:2;gap:5px}
+  .order-title{display:flex;align-items:baseline;gap:7px}
+  .order-title .eyebrow{font-size:6px;letter-spacing:.8px;white-space:nowrap}
+  .order-title strong{font-size:16px;margin:0}
+  .natural-controls .order-details .ticket{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;padding:8px 10px;max-height:185px}
+  .order-details .ticket>p{grid-column:1;grid-row:1;margin:0;align-self:center;font-size:9px}
+  .order-details .ticket .mode-switch{grid-column:2;grid-row:1;margin:0;padding:2px;gap:2px}
+  .order-details .ticket .mode-switch button{min-height:24px;font-size:8px;padding:3px 6px;white-space:nowrap}
+  #recipe-ingredients{grid-column:1/-1;grid-row:2;margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px 12px}
+  .order-details .recipe-row{margin:0;font-size:9px;line-height:1.35;gap:5px;align-items:baseline}
+  .order-details .recipe-row.done:before{display:none}
+  .order-details .ticket-garnish{grid-column:1/-1;grid-row:3;display:flex;gap:6px;align-items:baseline;margin:0;padding-top:5px}
+  .order-details .ticket-garnish>span{font-size:6px;letter-spacing:.5px}
+  .order-details .ticket-garnish p{font-size:9px;margin:0}
+  .order-details #show-recipe{grid-column:1/-1;grid-row:4;justify-self:end;min-height:18px;margin:0;font-size:9px}
+  .natural-controls .layout[data-dialogue=closed][data-mode=shift] .customer-card{grid-template-columns:28px minmax(0,1fr) auto;gap:2px 7px}
+  .layout[data-dialogue=closed][data-mode=shift] .customer-avatar-button{grid-row:1/3;width:28px;height:38px}
+  .layout[data-dialogue=closed][data-mode=shift] .customer-portrait{width:28px;height:38px}
+  .layout[data-dialogue=closed][data-mode=shift] .customer-conversation h1{font-size:15px;margin:0}
+  .layout[data-dialogue=closed][data-mode=shift] .customer-conversation{grid-column:2;grid-row:1}
+  .layout[data-dialogue=closed][data-mode=shift] .customer-conversation p{display:none}
+  .layout[data-dialogue=closed][data-mode=shift] .customer-patience{grid-column:2/-1;grid-row:2}
+  .layout[data-dialogue=closed][data-mode=shift] .mobile-night-hud{grid-column:3;grid-row:1;width:auto;font-size:8px;min-height:12px}
+}
+@media(min-width:761px) and (max-height:760px){.natural-controls .bar-scene{min-height:225px}}
+@media(max-width:760px) and (max-height:800px){
+  .natural-controls .bar-scene{min-height:140px}
+  .natural-controls .shelf-wrap{height:90px}
+  .natural-controls .stock-shelf{height:87px}
+  .natural-controls .layout[data-stock=bottles] .shelf-wrap{height:90px}
+  .natural-controls .layout[data-stock=bottles] .stock-shelf{height:87px}
+  .natural-controls .bottle-cluster .stock-item{height:61px}
+  .natural-controls .bottle-cluster .stock-item .bottle-sprite,.natural-controls .bottle-cluster .stock-item .bottle-sprite.reference-product{height:70px}
+  .natural-controls .bottle-cluster .stock-item .bottle-sprite.bitter{height:56px}
+  .natural-controls .stock-item{height:78px}
+  .natural-controls .stock-item .bottle-sprite,.natural-controls .stock-item .bottle-sprite.reference-product{height:76px}
+  .natural-controls .stock-item svg{height:65px}
+  .stock-toolbar #stock-label{max-width:42%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .natural-controls .layout .feedback-icon{font-size:12px;line-height:1}
+  .natural-controls .jigger-station{padding-top:40px}
+  .natural-controls .jigger-station #jigger-art{height:66px;width:44px}
+  .natural-controls .jigger-station .object-caption{font-size:7px;line-height:1.2;min-height:0;max-width:85px}
+  .natural-controls .layout .order-panel{padding:6px 10px;gap:4px}
+  .natural-controls .order-details .ticket{padding:6px 10px;gap:3px 8px;max-height:118px}
+  .order-details .ticket .mode-switch button{min-height:20px}
+  .order-details #show-recipe{min-height:14px}
+  .order-details .ticket-garnish{padding-top:3px}
+}

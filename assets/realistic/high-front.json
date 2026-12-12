@@ -1,0 +1,7 @@
+{
+  "file": "glasses/high-front.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference for a photorealistic glass game sprite. Generate its FRONT REFLECTION LAYER as a transparent PNG overlay. Preserve exact same 1024x1536 canvas, vessel position, size, perspective, silhouette and registration. Change ONLY which surface is rendered: keep the thin front semicircle of the mouth rim, subtle front-side edge reflections and small front specular streaks on the bowl. Remove the rear surface, rear rim, and all stem and foot content (the reference back layer already supplies those). Everything else including the bowl center must be genuinely alpha transparent. This mostly-empty overlay will sit above a dynamic colored drink and ice. Photographic fine glass reflections and subtle warm amber highlights, not vector strokes, not a drawing. No opaque or cloudy center panel, no gray fill, no liquid, no ice, no garnish, no background, no text. DO NOT move, zoom, crop or redesign the reference glass. Output true transparent PNG registered precisely with the reference. The reference is a tall collins highball. Retain a slim front arc near its thick bottom and the front wall glints.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/high-back.png"
+}

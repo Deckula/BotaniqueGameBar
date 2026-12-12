@@ -1,0 +1,8 @@
+{
+  "file": "tools/shaker-open.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the exact geometry and lighting reference of a closed steel cocktail shaker. Create the OPEN MAIN CUP version as a transparent PNG game sprite. Preserve EXACT 1024x1536 canvas, steel cup position, lower silhouette, scale, color, lighting and every main body edge. Remove the ENTIRE detachable lid assembly above the body seam near y=600 pixels (approximately 39 percent canvas height), including domed lid and small cap. Reveal a realistic narrow elliptical open steel rim and a slightly visible dark metallic hollow interior at that exact seam, without moving the cup at all. Keep only the bottom main cup; the upper canvas must become completely alpha transparent. Do not center, crop, enlarge, shorten or redesign the lower cup. Fine realistic steel reflections and brushed texture, real product photography, no drawing or vector outlines. True alpha transparent background, no liquid, no ice, no hands, no backdrop, no shadow beyond the silhouette, no extra objects, no typography. The retained cup must register exactly with the lower portion of the reference.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/assets/realistic/tools/shaker-closed.png"
+}

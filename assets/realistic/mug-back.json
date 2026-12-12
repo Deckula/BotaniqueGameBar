@@ -1,0 +1,7 @@
+{
+  "file": "glasses/mug-back.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game sprite, portrait 1024x1536. A single empty classic smooth clear glass cocktail mug, low broad cylindrical body with thick heavy glass base and elegant rounded transparent handle on the RIGHT. Warm amber reflections on glass, colorless transparent body so a liquid layer can be seen through it. Width including handle about 110 percent of body height. Exactly front facing, camera very slightly above rim, entire mug visible, centered with 8 percent padding. Soft warm amber bar strip from upper left and restrained cool edge highlights. BACK layer of a two-layer glass; rear wall and rear rim plus base and handle, restrained front highlights. True alpha transparency outside the object AND through the empty interior. No colored backdrop baked into the glass, no liquid, no ice, no garnish, no text, no logo, no floor, no cast shadow, no icon or drawing; real premium product photograph.",
+  "reference": null
+}

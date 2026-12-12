@@ -1,0 +1,298 @@
+{
+  "generator": "imagegen — ferramenta integrada, modo de edição com foto de referência",
+  "date": "2026-11-08",
+  "format": "PNG transparente; dimensões originais do gerador, sem edição raster.",
+  "count": 32,
+  "notes": "As fotos originais foram preservadas em products. Dezessete artes estão aplicadas a ingredientes; pré-batches preservam seus nomes e fitas. Por indicação do usuário, Tônica St. Pierre usa a lata de Pink Lemonade. Os primeiros 22 assets preservam seus prompts anteriores; as dez novas referências incluem o prompt completo e também estão em additions.json. O jogo aplica escalas proporcionais usando os limites alfa, sem edição dos PNGs.",
+  "assets": [
+    {
+      "key": "vodka-verve",
+      "name": "Vodka Verve",
+      "file": "vodka-verve.png",
+      "reference": "../../products/Vodka Verve.jpeg",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "ff4616f54e34209b9a8dfc3e8ec71256bd9ddd8eb4424f89368e63624ea5eca8"
+    },
+    {
+      "key": "gin-verve",
+      "name": "Gin Verve",
+      "file": "gin-verve.png",
+      "reference": "../../products/Gin Verve.jpeg",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "b3c4d1b35ea9073e3e1b2e36fcf1db8713d06a7141e39e2f2ce016c6c217c183"
+    },
+    {
+      "key": "whisky-verve",
+      "name": "Whisky Verve",
+      "file": "whisky-verve.png",
+      "reference": "../../products/Whisky Verve.jpeg",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "7a8c22514313c78b764d5fe4fc3c332900af3ba6dbda17f865fe8a2171bc4e39"
+    },
+    {
+      "key": "rum-verve",
+      "name": "Rum Verve",
+      "file": "rum-verve.png",
+      "reference": "../../products/Rum Verve.jpeg",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "f28a54f1c21dc8dc69fff10234bec7de776c96e4b2ab9727a0ec20e82f561f81"
+    },
+    {
+      "key": "syrup-tangerine",
+      "name": "Xarope de Tangerina",
+      "file": "syrup-tangerine.png",
+      "reference": "../../products/Xarope de Tangerina.jpeg",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "8699fce9f99b78976a171f5cdc3bb216a410bdccba1c1967166960e65d4d7356"
+    },
+    {
+      "key": "syrup-vanilla",
+      "name": "Xarope de Baunilha",
+      "file": "syrup-vanilla.png",
+      "reference": "../../products/Xarope de Baunilha.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "6972d4499f21d195ace62b7144860513cbae3d5e03c2b0e74f7a12f879f6e7ff"
+    },
+    {
+      "key": "syrup-bitter",
+      "name": "Xarope de Bitter",
+      "file": "syrup-bitter.png",
+      "reference": "../../products/Xarope de Bitter.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "6d521d31d82c4f9b8c45ac88ab65a24c806cacc7787aa863e93b0ba29d90114a"
+    },
+    {
+      "key": "syrup-orange",
+      "name": "Xarope de Laranja",
+      "file": "syrup-orange.png",
+      "reference": "../../products/Xarope de Laranja.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "0c121f5c1cd88dd87045d7dba4bc1e8201867af6f967eb8650c0fa1761696356"
+    },
+    {
+      "key": "syrup-green-apple",
+      "name": "Xarope de Maça Verde",
+      "file": "syrup-green-apple.png",
+      "reference": "../../products/Xarope de Maça Verde.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "732615b0cad874207aab270f2c80b7d051af31143550749b643bdd6c73a562cb"
+    },
+    {
+      "key": "syrup-passion-fruit",
+      "name": "Xarope de Maracujá Fabbri",
+      "file": "syrup-passion-fruit.png",
+      "reference": "../../products/Xarope de Maracujá Fabbri.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "8ab5f3ab1cdbe1370bd1b20a4e8f16c570b90c364295ece5a72df56a08a24fe3"
+    },
+    {
+      "key": "mango-concentrate",
+      "name": "Concentrado de Manga",
+      "file": "mango-concentrate.png",
+      "reference": "../../products/Concentrado de Manga.jpeg",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "8bc62c423f3251748b278cabee970cd056b731bf94ab994b5a6a29bbf169be8a"
+    },
+    {
+      "key": "tonic-concentrate",
+      "name": "Concentrado de Tônica",
+      "file": "tonic-concentrate.png",
+      "reference": "../../products/Concentrado de Tônica.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "810480101414b3f770c81c26753a6c2233cdfacf9c3bdd5866262670d248c73f"
+    },
+    {
+      "key": "amaro-averna",
+      "name": "Amaro Averna",
+      "file": "amaro-averna.png",
+      "reference": "../../products/Amaro Averna.jpg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "a7e3469b8c1bde6e3f1f4cb25259c017371eb48ef6b2d193c3828980d9339cb7"
+    },
+    {
+      "key": "amaro-ramazzotti",
+      "name": "Amaro Ramazzotti",
+      "file": "amaro-ramazzotti.png",
+      "reference": "../../products/Amaro Ramazzotti.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "4b29047db9cea14db0c4f92771abc12f08bd9f0920665875f9f099bd90e5e3b5"
+    },
+    {
+      "key": "aperol",
+      "name": "Aperol",
+      "file": "aperol.png",
+      "reference": "../../products/Aperol.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "fee897dafb775886be03f9520e9e09fef87042297f1a0cf45faef89c14e29ecc"
+    },
+    {
+      "key": "prosecco",
+      "name": "Espumante Prosecco",
+      "file": "prosecco.png",
+      "reference": "../../products/Espumante Prosecco.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "1cb83df75e162dbd43f2740357e5de2863ae0abe15d8cdbfbcd2333bb1d97a9c"
+    },
+    {
+      "key": "sparkling-zero",
+      "name": "Espumante Zero",
+      "file": "sparkling-zero.png",
+      "reference": "../../products/Espumante Zero.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "6f0ab6304f05215cbf8b4923cdb5c2719f183d53823ffe15e96ffd847d945f99"
+    },
+    {
+      "key": "hazelnut-liqueur",
+      "name": "Licor de Avelã",
+      "file": "hazelnut-liqueur.png",
+      "reference": "../../products/Licor de Avelã.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "f00af7bbe36273c25b28595dca918e753774cf29628a003038d4a9ab6f0381b1"
+    },
+    {
+      "key": "elderflower-liqueur",
+      "name": "Licor de Sabugueiro",
+      "file": "elderflower-liqueur.png",
+      "reference": "../../products/Licor de Sabugueiro.jpeg",
+      "in_game": false,
+      "prompt_base": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical bottle, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, neck, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Do not substitute a generic premium spirits bottle. Preserve readable original wording; do not invent a different logo, crest, illustration or label design. Full bottle upright, front-facing, centered, cap and base completely visible, maximum bottle height 88 percent of the image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the bottle, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, soft neutral fill from right, clean crisp edges, retain the product's practical real-world packaging. Professional catalog cutout integrated with a warm bar setting, restrained reflections, no beautification that changes identity. ",
+      "reference_sha256": "7b5c2d7e2d2a2cb95f2708109476e75d355993ad204451af745dfb79a154c455"
+    },
+    {
+      "key": "pink-lemonade",
+      "name": "Pink Lemonade",
+      "file": "pink-lemonade.png",
+      "reference": "../../products/Pink Lemonade.jpeg",
+      "in_game": true,
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical package, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Preserve readable original wording; do not invent a different logo, crest or label design. Full package upright, front-facing, centered, top and base completely visible, maximum height 88 percent of image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the object, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, neutral fill from right, clean edges, restrained reflections. This is a slim 270 ml ST PIERRE can, not a bottle. Preserve silver white upper section, rose pink lower area with bubbles, black handwritten St Pierre logo, circular rose emblem, pink lemonade lettering and nutrition seal. Preserve silver lid and realistic slim can proportions.",
+      "reference_sha256": "eae72ebf94e00847a55f93189e896163773a4421a4920229cf56bdcd8f032bcb",
+      "game_note": "Aplicada a Tônica St. Pierre por indicação explícita do usuário."
+    },
+    {
+      "key": "ramazzotti-rosato",
+      "name": "Ramazzotti Rosato",
+      "file": "ramazzotti-rosato.png",
+      "reference": "../../products/Ramazzotti Rosato.jpeg",
+      "in_game": false,
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical package, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Preserve readable original wording; do not invent a different logo, crest or label design. Full package upright, front-facing, centered, top and base completely visible, maximum height 88 percent of image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the object, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, neutral fill from right, clean edges, restrained reflections. This is RAMAZZOTTI Aperitivo Rosato: preserve tall slender clear cylindrical glass, cream cap and long cream neck sleeve with navy name band, amber rose liquid, 1815 seal on shoulder, navy RAMAZZOTTI upper label band, long cream floral label with navy cursive Aperitivo Rosato and MILANO footer.",
+      "reference_sha256": "4a9680f3a2e6b514417ab5b64732774a72323fc641e04325777af7db47f1cabd"
+    },
+    {
+      "key": "ruby-port",
+      "name": "Vinho do Porto Ruby",
+      "file": "ruby-port.png",
+      "reference": "../../products/Vinho do Porto Ruby.jpeg",
+      "in_game": false,
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG sprite for an existing bartender browser game. Input image 1 is the EDIT TARGET and the sole source of truth for product identity. Recreate that exact physical package, removing the photographed wall and tabletop and relighting it professionally. Preserve the REAL silhouette, proportions, material, cap, fill level, liquid color, label layout, brand typography and label colors from the source photograph. Preserve readable original wording; do not invent a different logo, crest or label design. Full package upright, front-facing, centered, top and base completely visible, maximum height 88 percent of image, 6 percent top and bottom breathing room, portrait 1024x1536 canvas. True alpha transparency outside the object, no backdrop, floor, cast shadow, glow halo, scenery or other objects. Subtle warm bar highlight from left, neutral fill from right, clean edges, restrained reflections. This is CEREMONY PORTO RUBY: preserve tall translucent green glass wine bottle, black screw cap and black neck sleeve, vertical fiscal strip at neck, broad white label with large burgundy M in CEREMONY, PORTO RUBY lines and existing low dark liquid fill. Do not substitute another port brand.",
+      "reference_sha256": "583f762f545d3f22db0d7186f1ab7826c80ba8045c4fd8b999c4a7c4346be447"
+    },
+    {
+      "key": "bitter-san-basile",
+      "name": "Bitter aromático San Basile",
+      "file": "bitter-san-basile.png",
+      "reference": "../../products/Bitter.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. This is a very small 150 ml San Basile aromatic bitters bottle, dark nearly black liquid, slim dark glass body and distinctive bright YELLOW flip-top cap. Label dark green with pale mint lettering BITTER AROMÁTICO, Nº 01, Especiarias, 150 ml. Preserve its compact shape; do not create an Angostura paper sleeve or a large whisky bottle.",
+      "reference_sha256": "b5332ea1f009af65ae58e260d1c8f33cab5fa227e1e4ff73944947b18ac2a0fc"
+    },
+    {
+      "key": "tequila-el-jimador",
+      "name": "Tequila El Jimador",
+      "file": "tequila-el-jimador.png",
+      "reference": "../../products/Tequila El Jimador.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact tall rectangular clear-glass El Jimador Tequila silver/blanco bottle, black cap, angular shoulders, embossed agave harvester drawing in the upper glass, white lower label with black el Jimador lettering and turquoise-blue horizontal band. Preserve the tall slim geometry and long neck.",
+      "reference_sha256": "51eea9639abd6e3c39ce5b1a90c332cda524f8a684b7d1185f7042c66246b580"
+    },
+    {
+      "key": "syrup-cranberry",
+      "name": "Xarope de Cranberry",
+      "file": "syrup-cranberry.png",
+      "reference": "../../products/Xarope de Cramberry.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact Fabbri MIXYBAR CRANBERRY syrup bottle from the reference: tall distinctive sculpted hourglass glass body, dark ruby-red syrup, blue cap, white Fabbri label and cranberry fruit illustration. Preserve its long narrow silhouette.",
+      "reference_sha256": "efa87fc501f684e4efb671539991b0e937ab7baa81ab379f14fc9adb0f060f39"
+    },
+    {
+      "key": "sparkling-water",
+      "name": "Água com gás Fonte Life",
+      "file": "sparkling-water.png",
+      "reference": "../../products/Água com Gás.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact small clear PET 510 ml Fonte Life sparkling water bottle, yellow screw cap, short narrow neck, rounded shoulders, waisted/ribbed body, light blue transparent water and black Fonte Life label. It must look like a SMALL WATER BOTTLE, not a spirits bottle. Empty background and clear plastic should remain transparent where appropriate.",
+      "reference_sha256": "a1725d3cfc0f966746151d34153ff6ac2af7051471053b41553d3dbb130d51a5"
+    },
+    {
+      "key": "vermouth-rosso",
+      "name": "Vermouth Rosso Cinzano",
+      "file": "vermouth-rosso.png",
+      "reference": "../../products/Vermouth Rosso.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact Cinzano Rosso vermouth bottle: dark brown glass with long neck and rounded shoulders, red metal cap, large diagonal dark blue and red CINZANO Rosso label, cream lower band. Preserve its recognizable label geometry and full tall bottle.",
+      "reference_sha256": "77def4fddf19cd1b1d72950efb7989cff1ab87bd29a8e38087ada8aea52b5d37"
+    },
+    {
+      "key": "cachaca-giuseppe",
+      "name": "Cachaça Giuseppe",
+      "file": "cachaca-giuseppe.png",
+      "reference": "../../products/Cachaça Giuseppe.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact clear-glass Giuseppe cachaça de alambique 700 ml bottle from reference: tall slim cylindrical body, long narrow neck, silver screw cap, large pale silver-white label with dark blue GIUSEPPE lettering and decorative gray borders, transparent colorless spirit.",
+      "reference_sha256": "f35dc8cffc600bd6f382b8950d15670f3155922c8bbb9b8912d9ebcb10076d46"
+    },
+    {
+      "key": "orange-liqueur",
+      "name": "Licor de Laranja San Basile",
+      "file": "orange-liqueur.png",
+      "reference": "../../products/Licor de Laranja.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact San Basile TRIPLE SEC orange liqueur 700 ml bottle, transparent clear cylindrical slim body and long neck, black cap and large black label, orange/gold TRIPLE SEC lettering, stylized orange cocktail glass illustration, 700 ml and 40% vol. Preserve recognizable reference label and geometry.",
+      "reference_sha256": "a0dfdecd887a2246640a06b49eb86ffb4dbeaa45f537177fad7a5c09df3bb4d4"
+    },
+    {
+      "key": "espresso-cup",
+      "name": "Café Espresso · xícara",
+      "file": "espresso-cup.png",
+      "reference": "../../products/Café Espresso.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Landscape or square composition. Exact SMALL transparent glass espresso cup in reference, rounded curved bowl, thick clear glass base, single transparent loop handle on the LEFT, filled with dark espresso and fine golden crema on top. The complete cup and left handle must be visible. No saucer, no spoon, no extra objects, no steam, no bottle. Preserve the brown liquid and golden crema and genuine transparent glass handle.",
+      "reference_sha256": "148479ca819afbed32f8508ad9e862b5cacf34274ae95fd3c52c57eec407593c"
+    },
+    {
+      "key": "syrup-melon",
+      "name": "Xarope de Melão",
+      "file": "syrup-melon.png",
+      "reference": "../../products/Xarope de Melão.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact Fabbri MIXYBAR MELONE / MELON syrup bottle from the reference: tall distinctive sculpted hourglass glass body, golden yellow-orange syrup, blue cap, white Fabbri label and melon fruit illustration. Preserve its long narrow silhouette.",
+      "reference_sha256": "632a1b3dca9189b6459701d75a4bd10f640aaa47c4b30c4a6599307d94175faf"
+    },
+    {
+      "key": "coffee-liqueur",
+      "name": "Licor de Café San Basile",
+      "file": "coffee-liqueur.png",
+      "reference": "../../products/Licor de Café.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG bottle sprite for the existing Botanique cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact physical product identity. Recreate the supplied San Basile Licor de Café bottle as a premium studio photograph cutout for a warm bar. Preserve the real tall slim cylindrical dark amber/brown glass body, rounded shoulders, long slender neck, long GOLD cap sleeve, exact front label composition and colors. Label: SAN BASILE at the top, LICOR DE CAFÉ in large cream and green/red lettering, rich dark red/brown and gold border, coffee cherries and green leaves, pale cream bottom panel showing 700 ML and 30% VOL. Preserve recognizable original branding, label illustration and wording; do not invent a different brand or replace the label with a generic paper band. One bottle alone, upright, front facing, full cap and base visible, centered on a portrait canvas with 5% transparent safety margins. Fine photorealistic material detail, restrained warm highlight from upper left and soft neutral fill, crisp edges, consistent with the realistic bottle sprites of a cozy cocktail bar. Remove the original pale background completely. True transparent alpha background outside the bottle. No wall, floor, white/black backdrop, checkerboard, cast shadow, glow halo, extra objects, coffee cup, decorative coffee beans outside the label, added text or watermark.",
+      "reference_sha256": "5d6bf9ed1e4ae54c4f26c6b480a83a5e2bb3a8b7bf04563d7e8b973725ff5349"
+    }
+  ]
+}

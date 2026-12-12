@@ -1,0 +1,25 @@
+{
+  "mode": "built-in image_gen",
+  "reference": "../../products/Botanique Logo.png",
+  "assets": [
+    {
+      "file": "botanique-logo.png",
+      "width": 2178,
+      "height": 722,
+      "bounds": [
+        91,
+        191,
+        2093,
+        547
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Edit target and ONLY identity reference: the supplied original 242 x 52 Botanique Logo.png. Perform a faithful high-resolution restoration and clean alpha extraction of this exact thin-line green wordmark. CRITICAL: preserve the original LIGHT REGULAR stroke weight, NOT bold. The original O is a nearly circular fine-stroke ring: stroke thickness only about 3 pixels per 32 pixels of capital height (~9% of letter height), and counters are very wide. Match this thin stroke in B, O, T, A, N, I, Q, u and e. Do not inflate or fatten strokes. Match original wide round O and Q, long smooth descending Q swash/underline, the original lowercase-style final u/e, the original spacing and proportions. Text remains the original BOTANIQUE wordmark with small BAR at far right below the u/e. The supplied reference is itself the desired exact design, not inspiration for a redesign. Remove fuzzy edge artifacts and gray/purple background; use flat solid emerald green (#00966b) and true transparent alpha background, including letter counters. No new font, no serif, no bold, no added icon, no extra text, no gold, no gradient, shadow, glow, outline, texture or scene. Clean professional logo edges. High-resolution transparent PNG at least 2000 pixels wide. Wide horizontal mark with minimal transparent padding, all letters and swash visible."
+    }
+  ],
+  "iterations": [
+    {
+      "prompt": "Use case: precise-object-edit. Asset type: restored high-resolution raster brand logo with real transparent background for a bar game's website header. EDIT TARGET AND IDENTITY REFERENCE: attached local image 'Botanique Logo.png', a low-resolution 242 x 52 px wordmark. Restore this exact existing Botanique brand logo at much higher clarity: preserve the original distinctive letterforms, proportions, spacing, wordmark reading BOTANIQUE, the characteristic rounded Q with sweeping botanical-like tail, the original stylized small u/e letter shapes at the end, and the tiny 'BAR' aligned below the far-right end with its short horizontal line. Match the original green/emerald ink color from the reference. Carefully clean jagged and blurry edges, make curves precise and smooth, retain the original visual identity faithfully. Remove the gray/purple background COMPLETELY to true alpha transparency everywhere around the letters and through counters. Flat solid green artwork only, crisp graphic edges. No redesign, no new symbol, no leaf icon added, no substituted generic font, no extra text, no GAME BAR subtitle, no perspective, no 3D, no gold, no gradients, no shadow, no glow, no texture or mockup. Wide horizontal canvas about 4.65:1 proportion, logo fills the canvas with only a small 3% transparent safety margin. Output a high-resolution transparent PNG, ideally at least 2000 pixels wide. Full logo and BAR entirely visible without clipping.",
+      "note": "Descartada: traços mais grossos que a referência."
+    }
+  ]
+}

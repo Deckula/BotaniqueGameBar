@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/salt.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. A sparse thin semicircular half-rim crescent made ONLY of individual coarse white sea salt crystals. Seen almost edge-on at a low angle so the crescent is a shallow horizontal ellipse arc, open toward the back, suitable to place along the near HALF of a cocktail glass mouth. Real irregular crystalline translucent salt grains with subtle warm sparkle, tiny shadows only between grains. No glass rim drawn, no dish, no salt pile, no background. Delicate realistic food macro.",
+  "reference": null
+}

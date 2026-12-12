@@ -1,0 +1,7 @@
+{
+  "file": "ice/cube-b.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic PNG game sprite of ONE real bar ice cube, square 1024x1024, genuine alpha transparency. A single medium wet ice cube with a slightly chipped asymmetrical corner, natural internal vein of fine white cracks and tiny trapped air bubbles, clear translucent blue-white ice, realistic rounded melting facets. Three-quarter angle showing front, LEFT side and a small top face. Warm amber bar reflection from upper left, restrained cool reflected light. Entire cube centered with 12 percent empty transparent padding. Real close-up product photography with visible natural imperfections. No pile, no glass, no water puddle, no floor or cast shadow, no background color baked into the ice core, no text, no stylized outlines, no icon or illustration, no exaggerated glow. Must remain a plausible real ice cube and not a diamond or transparent plastic block.",
+  "reference": null
+}

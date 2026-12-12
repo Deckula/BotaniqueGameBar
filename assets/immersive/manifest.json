@@ -1,0 +1,76 @@
+{
+  "generator": "Built-in image_gen.imagegen (no CLI/API fallback)",
+  "created": "2026-11-08",
+  "assets": [
+    {
+      "file": "bar-room.png",
+      "transparent_background": false,
+      "prompt": "Use case: photorealistic-natural. Asset type: seamless immersive browser bartender game environment background, landscape 1536x1024. First-person view from behind an elegant intimate Brazilian botanical cocktail bar. Upper half: warm dim ochre plaster, dark walnut shelves with softly out-of-focus realistic spirits bottles at far edges, antique brass sconces, trailing green plants, evening golden practical lights and dark forest green detailing. Center of wall has a dark green empty inset panel, very subtle. Foreground bottom 42 percent: wide beautiful EMPTY dark honey walnut bartender countertop, visible rich natural wood grain and soft reflected amber light, front edge near bottom. Camera slightly above counter looking forward and slightly downward, natural 50mm photography. This is a playable environment plate: large clear empty work surface centered and spacious, no tools, no glasses, no people, no drinks, no lettering, no menus, no UI, no watermarks. Cinematic photorealistic natural tactile material, inviting warm atmosphere, restrained lens blur. Keep center background dark enough for interactive object overlays."
+    },
+    {
+      "file": "vodka-verve.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background game sprite of one realistic vodka bottle. Single full bottle completely visible upright, cap to base, perfectly front facing, centered with 8 percent clear padding. Premium tall slender cylindrical clear glass vodka bottle with long neck, broad sloping shoulders, heavy clear glass base, transparent spirit, realistic faint internal refractions. Brushed silver screw cap, deep blue neck strip, elegant blue and ivory main paper label reading exactly 'VERVE' and 'VODKA'. Real bar product photography, warm amber rim light from upper left, subtle cool highlights, finely realistic glass and paper. True transparent background, no ground plane, no scenery, no other objects, no cast shadow outside silhouette, no watermark. Portrait 2:3 composition. This bottle must look like a real spirits bottle rather than an icon or illustration."
+    },
+    {
+      "file": "gin-verve.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background game sprite of one realistic gin bottle. Single full bottle upright centered, cap to base fully visible, front facing, 8 percent padding. Heavy broad rectangular emerald green glass gin bottle, rounded square shoulders, fairly short neck, elegant black ribbed cap with brass collar, premium ivory cream paper label reading exactly 'VERVE' and 'LONDON DRY GIN', fine botanical engraving on label. Clear gin visible in green glass. Real bar product photography with warm amber rim light upper left and subtle cool highlights. Tactile glass reflections, paper texture, dimensional real product, not icon or vector. True transparent background, no floor or ground shadow, no scenery, no hands, no watermark. Portrait 2:3 composition."
+    },
+    {
+      "file": "whisky-verve.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background game sprite of one realistic whisky bottle. One full upright bottle, centered front facing, cap to base entirely visible, 8 percent clear padding. Distinctive broad squat squared heavy transparent glass bottle with sloping shoulders and short neck, rich amber whisky, black cap and gold seal, ivory rectangular aged paper label reading exactly 'VERVE' and 'WHISKY', elegant dark brown serif typography, thin gold border. Real glass with warm golden reflections, realistic liquid meniscus, paper texture and depth. Studio product photography lit as in warm cocktail bar, amber rim light upper left, gentle cool highlights. True transparent background. No floor, no ground plane or shadow outside bottle, no other objects, no hands, no watermark. Portrait 2:3 composition."
+    },
+    {
+      "file": "rum-bacardi.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. A single realistic Bacardi Carta Blanca white rum bottle: tall clear glass, clear spirit, slightly tapered round body, tall neck, silver cap, characteristic cream white label with red circular bat crest and large black 'BACARDI', secondary 'CARTA BLANCA'. Recognizable real-world white rum bottle silhouette, glass depth and natural reflections. Single bottle upright and exactly front facing, completely visible from cap to base, centered with 8 percent clear padding, portrait 2:3 composition. Warm amber rim light from upper left and soft neutral highlights, photorealistic tactile glass and paper, realistic liquid depth, no exaggerated bloom. True transparent background, no floor, no ground plane, no shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. This is a real product photograph style, not an icon, illustration or vector."
+    },
+    {
+      "file": "tequila.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. A single premium tequila blanco bottle: broad rounded rectangular thick transparent glass, clear spirit, short neck, natural wood cylinder stopper and dark collar, ivory label with refined agave illustration and text exactly 'TEQUILA' and 'BLANCO'. Convincing real Mexican spirits packaging. Single bottle upright and exactly front facing, completely visible from cap to base, centered with 8 percent clear padding, portrait 2:3 composition. Warm amber rim light from upper left and soft neutral highlights, photorealistic tactile glass and paper, realistic liquid depth, no exaggerated bloom. True transparent background, no floor, no ground plane, no shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. This is a real product photograph style, not an icon, illustration or vector."
+    },
+    {
+      "file": "licor-43.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. A single realistic Licor 43 bottle: rounded broad tall-oval clear glass, shoulder narrowing into black capped neck, golden amber liqueur, iconic dark round front label with large gold '43' and smaller 'LICOR', gold neck detailing. Distinctive recognizable round golden liqueur bottle. Single bottle upright and exactly front facing, completely visible from cap to base, centered with 8 percent clear padding, portrait 2:3 composition. Warm amber rim light from upper left and soft neutral highlights, photorealistic tactile glass and paper, realistic liquid depth, no exaggerated bloom. True transparent background, no floor, no ground plane, no shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. This is a real product photograph style, not an icon, illustration or vector."
+    },
+    {
+      "file": "bitter.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. One real-looking aromatic cocktail bitters bottle: small squat brown glass full of dark brown liquid, short neck, bright yellow cap, slightly oversized off-white printed paper label wrapped around shoulders, dense vintage black text with prominent word 'BITTER' and burgundy botanical emblem. Classic bartender bitters silhouette. Single bottle upright and exactly front facing, completely visible from cap to base, centered with 8 percent clear padding, portrait 2:3 composition. Warm amber rim light from upper left and soft neutral highlights, photorealistic tactile glass and paper, realistic liquid depth, no exaggerated bloom. True transparent background, no floor, no ground plane, no shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. This is a real product photograph style, not an icon, illustration or vector."
+    },
+    {
+      "file": "prebatch.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. One full realistic reusable tall clear glass bartender pre-batch bottle with slim shoulders, long neck, black speed pourer, rich light amber cocktail inside. A large ivory rectangular label on the front reading exactly 'BOTANIQUE' near its top, with the lower two thirds of the paper label completely blank and clean for dynamic game labels. Real bar preparation bottle, tactile paper. Single bottle upright, exactly front facing, cap to base fully visible, centered with 8 percent clear padding, portrait 2:3 composition. Realistic tactile glass, paper, liquid depth, warm amber rim light upper left and soft cool highlights. True transparent background. No floor, no ground plane or shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. Photograph of a real physical bottle, not illustration, vector or icon."
+    },
+    {
+      "file": "syrup.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. One full realistic tall slim clear glass cocktail syrup bottle, rounded cylindrical shoulders, tall long neck and black plastic speed pourer, clear pale golden syrup, a large ivory rectangular front label with only 'BOTANIQUE' at the very top, lower two thirds entirely blank for dynamic game labels. The liquid catches warm golden light, crisp glass reflections. Distinctive real bartender syrup bottle. Single bottle upright, exactly front facing, cap to base fully visible, centered with 8 percent clear padding, portrait 2:3 composition. Realistic tactile glass, paper, liquid depth, warm amber rim light upper left and soft cool highlights. True transparent background. No floor, no ground plane or shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. Photograph of a real physical bottle, not illustration, vector or icon."
+    },
+    {
+      "file": "rum-verve.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bottle sprite for a bartender game. One full realistic white rum bottle, broad cylindrical clear thick glass, sloping shoulders, long slender neck, silver screw cap with ivory neck band, clear spirit. A cream and burgundy vintage front label reading exactly 'VERVE' and 'RUM', thin engraved palm leaves. Classic tall Caribbean white rum bottle. Single bottle upright, exactly front facing, cap to base fully visible, centered with 8 percent clear padding, portrait 2:3 composition. Realistic tactile glass, paper, liquid depth, warm amber rim light upper left and soft cool highlights. True transparent background. No floor, no ground plane or shadow outside silhouette, no hands, no extra objects, no scenery, no watermark. Photograph of a real physical bottle, not illustration, vector or icon."
+    },
+    {
+      "file": "shaker.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bartending utensil game sprite. One single assembled classic three-piece stainless steel cobbler cocktail shaker, perfectly upright front-facing full object, polished silver brushed steel, tapered tumbler body at bottom, domed strainer shoulder and small cylindrical cap at top. Upper removable domed lid together with its small cap occupies precisely the top 36 percent of the silhouette; straight tapered tumbler body below. No logos or markings. Realistic metal reflections, warm amber from left and cool pale rim from right, physical tactile brushed finish, fine condensation. Portrait 2:3 composition, completely isolated with full object from top to base entirely visible, centered with 8 percent clear padding. Product photography inside a warm cinematic cocktail bar. True transparent background, no ground plane, no floor or cast shadow outside silhouette, no black background, no scenery, no text, no watermark. Real photographic metal and glass, never a vector or illustration."
+    },
+    {
+      "file": "mixing-glass.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bartending utensil game sprite. One single empty Japanese bartender mixing glass with a delicate small pouring lip, heavy flat bottom, straight slightly tapered transparent walls, subtle diamond-cut etched crystal in bottom half. One long twisted stainless steel bar spoon standing inside, handle leaning slightly toward upper right, oval spoon bowl near bottom. No other objects. Glass is empty with no liquid and no ice. Perfectly front facing, fully visible, centered. Tactile clear crystal, warm amber and pale cool reflections, photorealistic thin edges. Portrait 2:3 composition, completely isolated with full object from top to base entirely visible, centered with 8 percent clear padding. Product photography inside a warm cinematic cocktail bar. True transparent background, no ground plane, no floor or cast shadow outside silhouette, no black background, no scenery, no text, no watermark. Real photographic metal and glass, never a vector or illustration."
+    },
+    {
+      "file": "jigger.png",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent-background bartending utensil game sprite. One single Japanese double-sided stainless steel cocktail jigger, full object upright front-facing, large tapered conical cup on top and smaller conical cup below joined at a slim waist, heavy smooth rolled rims, measuring marks engraved very subtly inside the upper cup. Warm brushed steel with realistic highlights, open top visible from a slightly elevated front view. No logos, no liquid, no hands, no additional objects. Sophisticated real stainless steel bartender measuring jigger. Portrait 2:3 composition, completely isolated with full object from top to base entirely visible, centered with 8 percent clear padding. Product photography inside a warm cinematic cocktail bar. True transparent background, no ground plane, no floor or cast shadow outside silhouette, no black background, no scenery, no text, no watermark. Real photographic metal and glass, never a vector or illustration."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "file": "ramon.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-12-06",
+  "transparent_background": true,
+  "prompt": "Use case: identity-preserve. Asset type: transparent character portrait sprite for the existing Botanique Brazilian bartender RPG. Input image 1 is the identity reference of an adult man named Ramon, not a layout or a text reference. Create a new photorealistic portrait preserving this specific man's recognizable face, light skin, neatly trimmed short dark beard and moustache, dark eyebrows, sturdy build, dark black/charcoal baseball cap and plain black crew-neck T-shirt. Remove the cap logo, clip microphone and all lettering. He is a friendly relaxed familiar guest who likes whisky cocktails and has a playful knowing half-smile. Naturally seated facing the bartender camera, head almost frontal, shoulders relaxed, eyes toward camera, closed mouth with a subtle amused smile. Entire head, cap, shoulders, torso and relaxed arms down to the waist in frame, with 7 percent clear padding above the cap. Hands low near his lap, simple natural anatomy; keep his dark wristwatch if visible. Match premium cinematic photographic bar game cutouts with warm amber key light from upper left and subtle muted green fill on the right, realistic skin, beard and black cotton texture, sharp believable facial detail. Portrait 1024x1536. Genuine alpha transparent background outside the man. Remove all original social media interface, captions, phone status bar, copper still, room, pipes, furniture, bottles and foreground. No scenery, no drink or glass, no other people, no typography, no logos, no border, no artificial bottom fade. One adult man only.",
+  "reference": "Ramon.jpeg",
+  "source_reference_filename": "WhatsApp Image 2026-12-06 at 15.45.13.jpeg"
+}

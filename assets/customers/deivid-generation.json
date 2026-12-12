@@ -1,0 +1,8 @@
+{
+  "file": "deivid.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: identity-preserve. Input image 1 is the identity reference for an adult man named Deivid. Create a new photorealistic transparent PNG character sprite for an immersive Brazilian botanical cocktail bar RPG. Preserve this specific man's recognizable face, full dark beard and mustache, black flat cap, small metal hoop earring, warm medium-light skin, broad shoulders and dark forest-green crew-neck T-shirt; remove the lettering on the shirt. Present him as a charismatic familiar bar guest about to tell an unbelievable adventure, with lively attentive eyes and a subtle amused knowing half-smile, head nearly frontal with a very slight natural tilt. Warm and playful, not intoxicated, not a caricature, not threatening. Seated naturally facing the bartender camera, full head and torso down to the waist visible, shoulders and cap fully inside the frame, relaxed arms low, 7 percent clear padding above cap. Cinematic real photographic skin, beard and fabric detail matching premium bar game character cutouts, warm amber key light from upper left and subtle muted green fill on the right. Portrait 1024x1536. Genuine alpha transparent background outside the person. Remove all original restaurant walls, kitchen equipment, lights, glasses, bottles, counter, furniture, other people and the foreground silhouette. No scenery, no props, no drink, no text, no logo, no social UI, no border, no artificial bottom fade. One adult man only.",
+  "reference": "Deivid.jpeg"
+}

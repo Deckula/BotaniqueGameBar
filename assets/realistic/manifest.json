@@ -1,0 +1,1555 @@
+{
+  "generator": "Built-in image_gen.imagegen; no CLI/API fallback",
+  "created": "2026-11-08",
+  "assets": [
+    {
+      "file": "glasses/aperol-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game sprite, portrait 1024x1536. A single large clear crystal Aperol Spritz wine goblet, generous elongated rounded wine bowl with slightly narrowing opening, tall delicate stem and round flat foot, exactly front facing, camera very slightly above rim, entire glass visible, centered with 8 percent clear padding. Bowl upper 60 percent, stem/foot lower 40 percent. Smooth clear glass without cuts or decoration. Soft warm amber strip from upper left and restrained cool glass highlights, fine realistic refractions. This is the BACK layer of a two-layer glass; keep rear wall, rear rim and complete stem/foot, restrained front highlights. Real alpha transparency outside the glass AND THROUGH ITS EMPTY INTERIOR. No white/black/gray background baked into glass, no liquid, no ice, no garnish, no floor, no cast shadows, no text, no logo, no illustration or outlined icon. Real premium product photography.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        155,
+        45,
+        864,
+        1494
+      ],
+      "transparent_pixels": 904940,
+      "partial_alpha_pixels": 667924,
+      "opaque_pixels": 0,
+      "center_alpha": 251,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          86,
+          1,
+          83,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/aperol-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the exact alignment reference. Produce ONLY the FRONT REFLECTION OVERLAY of this photorealistic empty drinking vessel for a layered bartender game. Preserve the EXACT original 1024x1536 canvas, glass scale, perspective, position, rim coordinates and every outer edge. Do not crop, move, resize or redesign the glass. Remove all rear surfaces, rear half of mouth rim, stem, foot and handle. Keep only the thin front semicircle of the lip, narrow front sidewall glints and subtle front specular streaks on the bowl. The center and all empty regions must be genuine alpha transparency, almost entirely empty. This layer sits above a dynamically rendered colored drink and ice, so no opaque or cloudy fill in the center. Fine real photographic glass texture with delicate warm amber and cool edge highlights. No drawn outlines, no vector style, no liquid, no ice, no garnish, no floor, no background color, no text. True transparent PNG. Only bowl-front glints: the full stem and foot are supplied by the back image and must be transparent here.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/aperol-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        155,
+        71,
+        868,
+        820
+      ],
+      "transparent_pixels": 1388747,
+      "partial_alpha_pixels": 184117,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/balloon-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game sprite, portrait 1024x1536. A single large clear crystal balloon gin goblet, broad round spherical bowl on elegant long thin stem and round foot, exactly front facing, camera very slightly above rim, entire glass visible, centered with 8 percent clear padding. Bowl upper 60 percent, stem/foot lower 40 percent. Smooth clear glass without cuts or decoration. Soft warm amber strip from upper left and restrained cool glass highlights, fine realistic refractions. This is the BACK layer of a two-layer glass; keep rear wall, rear rim and complete stem/foot, restrained front highlights. Real alpha transparency outside the glass AND THROUGH ITS EMPTY INTERIOR. No white/black/gray background baked into glass, no liquid, no ice, no garnish, no floor, no cast shadows, no text, no logo, no illustration or outlined icon. Real premium product photography.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        80,
+        45,
+        941,
+        1503
+      ],
+      "transparent_pixels": 865145,
+      "partial_alpha_pixels": 707719,
+      "opaque_pixels": 0,
+      "center_alpha": 244,
+      "alpha_samples": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          244,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          248,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/balloon-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the exact alignment reference. Produce ONLY the FRONT REFLECTION OVERLAY of this photorealistic empty drinking vessel for a layered bartender game. Preserve the EXACT original 1024x1536 canvas, glass scale, perspective, position, rim coordinates and every outer edge. Do not crop, move, resize or redesign the glass. Remove all rear surfaces, rear half of mouth rim, stem, foot and handle. Keep only the thin front semicircle of the lip, narrow front sidewall glints and subtle front specular streaks on the bowl. The center and all empty regions must be genuine alpha transparency, almost entirely empty. This layer sits above a dynamically rendered colored drink and ice, so no opaque or cloudy fill in the center. Fine real photographic glass texture with delicate warm amber and cool edge highlights. No drawn outlines, no vector style, no liquid, no ice, no garnish, no floor, no background color, no text. True transparent PNG. Only bowl-front glints: the full stem and foot are supplied by the back image and must be transparent here.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/balloon-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        80,
+        80,
+        943,
+        783
+      ],
+      "transparent_pixels": 1377327,
+      "partial_alpha_pixels": 195537,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/coupe-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: premium photorealistic 2D bartender game sprite, PNG with genuine alpha transparency, portrait 1024x1536. One isolated empty drinking vessel, fully visible, centered, with 8 percent clear padding, frontal camera very slightly above the rim so a narrow ellipse of the inside is visible. Real studio product photography under soft warm amber bar lighting from upper left and a restrained cool side strip. Razor-sharp natural material, no stylization, no outlines, no icon, no vector illustration, no text, no logo, no scenery, no floor, no cast shadow outside silhouette, no water, no liquid, no ice, no garnish. IMPORTANT: the exterior background AND the hollow interior visible through clear glass must have real alpha transparency, not baked-in white, gray, black or a checkerboard. The glass is optically transparent, with thin realistic edge highlights and nuanced refraction. This is the BACK LAYER of a two-layer composited glass: include the vessel geometry, rear half of rim, rear wall, foot/stem if applicable and bottom, with restrained front wall reflections because a separate front reflection layer will be composited later. Do not include any background color inside the bowl. Subject: Single elegant clear crystal coupe cocktail glass, broad shallow rounded bowl, fine long slender stem and round flat foot. Width about 78 percent of full height; bowl occupies upper 40 percent and stem/foot lower 60 percent. Empty.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        73,
+        136,
+        952,
+        1454
+      ],
+      "transparent_pixels": 1026958,
+      "partial_alpha_pixels": 545906,
+      "opaque_pixels": 0,
+      "center_alpha": 104,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          104,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/coupe-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference for a photorealistic glass game sprite. Generate its FRONT REFLECTION LAYER as a transparent PNG overlay. Preserve exact same 1024x1536 canvas, vessel position, size, perspective, silhouette and registration. Change ONLY which surface is rendered: keep the thin front semicircle of the mouth rim, subtle front-side edge reflections and small front specular streaks on the bowl. Remove the rear surface, rear rim, and all stem and foot content (the reference back layer already supplies those). Everything else including the bowl center must be genuinely alpha transparent. This mostly-empty overlay will sit above a dynamic colored drink and ice. Photographic fine glass reflections and subtle warm amber highlights, not vector strokes, not a drawing. No opaque or cloudy center panel, no gray fill, no liquid, no ice, no garnish, no background, no text. DO NOT move, zoom, crop or redesign the reference glass. Output true transparent PNG registered precisely with the reference. The reference is a shallow coupe with a slender stem. Only its bowl-front reflections belong in the overlay.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/coupe-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        74,
+        167,
+        951,
+        556
+      ],
+      "transparent_pixels": 1488680,
+      "partial_alpha_pixels": 84184,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "ice/cube-a.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic PNG game sprite of ONE real wet cocktail ice cube, square 1024x1024, genuine alpha transparency. Single medium regular ice cube, softly rounded melting corners, irregular natural microscopic cracks and a few trapped air bubbles, mostly crystal-clear ice with translucent center and a small cloudy inclusion, refractive facets and tiny realistic wet highlights. Three-quarter view showing front, right side and top face, upper-left warm amber bar light and subtle cool reflected light. Entire cube centered with 12 percent empty transparent padding. Real macro product photography, fine tactile detail, no ice pile, no glass, no water puddle, no floor, no cast shadow, no black or white backdrop baked inside the ice, no geometric vector outlines, no illustration, no glow halo, no text. Transparent background AND optically transparent ice core.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        176,
+        168,
+        1076,
+        1100
+      ],
+      "transparent_pixels": 852761,
+      "partial_alpha_pixels": 719752,
+      "opaque_pixels": 3,
+      "center_alpha": 242,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          242,
+          251,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          242,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          86,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "ice/cube-b.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic PNG game sprite of ONE real bar ice cube, square 1024x1024, genuine alpha transparency. A single medium wet ice cube with a slightly chipped asymmetrical corner, natural internal vein of fine white cracks and tiny trapped air bubbles, clear translucent blue-white ice, realistic rounded melting facets. Three-quarter angle showing front, LEFT side and a small top face. Warm amber bar reflection from upper left, restrained cool reflected light. Entire cube centered with 12 percent empty transparent padding. Real close-up product photography with visible natural imperfections. No pile, no glass, no water puddle, no floor or cast shadow, no background color baked into the ice core, no text, no stylized outlines, no icon or illustration, no exaggerated glow. Must remain a plausible real ice cube and not a diamond or transparent plastic block.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        123,
+        127,
+        1116,
+        1125
+      ],
+      "transparent_pixels": 712631,
+      "partial_alpha_pixels": 859762,
+      "opaque_pixels": 123,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/berry-foam.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. A single shallow oval cap of very pale strawberry-raspberry pink cocktail foam, viewed at low 20-degree angle, suitable for laying across the top surface of a drink. Horizontal elliptical shape, dense tiny natural microbubbles with a few slightly larger bubbles, wet silky airy surface, gentle irregular low rounded perimeter. Thin realistic foam layer, NOT a tall pile of whipped cream, NOT a cartoon cloud, NOT soap. Delicate natural berry pink, no fruit pieces or decoration. Transparent outside and below the cap, no visible vessel.",
+      "reference": null,
+      "width": 1774,
+      "height": 887,
+      "color_type": 6,
+      "bounds": [
+        98,
+        202,
+        1675,
+        710
+      ],
+      "transparent_pixels": 945843,
+      "partial_alpha_pixels": 627681,
+      "opaque_pixels": 14,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          252,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          252,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/bitter-drop.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. Three tiny glossy dark amber aromatic cocktail bitters droplets, seen from a low near-top view, arranged in an understated triangular cluster for the top of a cocktail foam. Real translucent deep rust-brown liquid with subtle warm highlights, irregular natural droplet surfaces. Only three separate droplets, with fully transparent gaps between them; NO underlying foam, no splash, no vessel, no white disc, no plate. Real macro beverage photography.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        168,
+        257,
+        1065,
+        996
+      ],
+      "transparent_pixels": 1248640,
+      "partial_alpha_pixels": 323685,
+      "opaque_pixels": 191,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          0,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/cherry.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite, square 1024x1024 with genuine alpha transparency. Isolated realistic food garnish, entirely visible, centered with 12 percent clear padding. Close-up premium food photography under soft warm amber bar light from upper left and natural neutral fill. True edible texture and natural tiny imperfections. No plate, no glass, no drink, no background, no table, no hand, no external cast shadow, no lettering, no illustration, no icon or vector outline. A pair of two glossy deep burgundy Amarena cocktail cherries with their thin naturally curved stems, tiny wet syrup sheen, dark ruby translucent fruit flesh, subtle natural dimples. Side/frontal three-quarter view, connected garnish composition. No bowl, no puddle, no bright candy-red plastic appearance.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        99,
+        111,
+        1156,
+        1142
+      ],
+      "transparent_pixels": 1029763,
+      "partial_alpha_pixels": 542566,
+      "opaque_pixels": 187,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          0,
+          253,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/ginger-foam.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. A single shallow oval cap of pale ivory ginger cocktail foam, viewed at a low 20-degree angle, suitable for laying across the visible top surface of a drink. Horizontal elliptical shape, dense tiny natural microbubbles with a few larger bubbles, wet silky airy surface and gently irregular low rounded perimeter. It is a thin realistic foam layer, NOT a tall pile of whipped cream, NOT a cartoon cloud, NOT soap foam. Creamy off-white with a very faint warm beige ginger tint. Transparent outside and below the cap, no visible vessel.",
+      "reference": null,
+      "width": 1536,
+      "height": 1024,
+      "color_type": 6,
+      "bounds": [
+        73,
+        326,
+        1463,
+        779
+      ],
+      "transparent_pixels": 1054615,
+      "partial_alpha_pixels": 518249,
+      "opaque_pixels": 0,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          251,
+          252,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/leaf.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite for an immersive bartender game, square 1024x1024. One isolated garnish photographed in realistic close-up with subtle warm amber bar light upper left and soft natural fill. Centered, entirely visible, generous 12 percent clear padding. Fine true food texture and moisture, realistic edible material, premium food photography. Genuine alpha transparency around the object, no background, no plate, no glass, no drink, no table, no hand, no external cast shadow, no lettering, no icon, no drawing, no vector outline. One small fresh glossy green citrus leaf, entire leaf and short stem visible, elegant oval pointed shape with gently curved body, natural fine veins and subtle surface pores, slightly diagonal, three-quarter front view. No mint cluster, only one real citrus leaf.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        135,
+        113,
+        1137,
+        1154
+      ],
+      "transparent_pixels": 999891,
+      "partial_alpha_pixels": 572400,
+      "opaque_pixels": 225,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/lemon.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite, square 1024x1024 with genuine alpha transparency. Isolated realistic food garnish, entirely visible, centered with 12 percent clear padding. Close-up premium food photography under soft warm amber bar light from upper left and natural neutral fill. True edible texture and natural tiny imperfections. No plate, no glass, no drink, no background, no table, no hand, no external cast shadow, no lettering, no illustration, no icon or vector outline. One thin dehydrated yellow lemon wheel used as a cocktail garnish. Nearly frontal view with a tiny natural tilt. Translucent dried citrus membranes, wrinkled pale amber flesh, golden brown rind and gently uneven scalloped edge, unmistakably real dried lemon, not fresh orange. No other fruit.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        70,
+        71,
+        1185,
+        1190
+      ],
+      "transparent_pixels": 600126,
+      "partial_alpha_pixels": 971841,
+      "opaque_pixels": 549,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/lime-wedge.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite for an immersive bartender game, square 1024x1024. One isolated garnish photographed in realistic close-up with subtle warm amber bar light upper left and soft natural fill. Centered, entirely visible, generous 12 percent clear padding. Fine true food texture and moisture, realistic edible material, premium food photography. Genuine alpha transparency around the object, no background, no plate, no glass, no drink, no table, no hand, no external cast shadow, no lettering, no icon, no drawing, no vector outline. A single fresh green lime wedge, quarter wedge, three-quarter view showing glossy cut pale green citrus pulp, juicy natural vesicles and bright green textured rind. Horizontal angled wedge suitable for resting on a cocktail rim. No whole fruit.",
+      "reference": null,
+      "width": 1448,
+      "height": 1086,
+      "color_type": 6,
+      "bounds": [
+        155,
+        219,
+        1298,
+        900
+      ],
+      "transparent_pixels": 1019130,
+      "partial_alpha_pixels": 553003,
+      "opaque_pixels": 395,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          251,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          243,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/orange-peel.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite for an immersive bartender game, square 1024x1024. One isolated garnish photographed in realistic close-up with subtle warm amber bar light upper left and soft natural fill. Centered, entirely visible, generous 12 percent clear padding. Fine true food texture and moisture, realistic edible material, premium food photography. Genuine alpha transparency around the object, no background, no plate, no glass, no drink, no table, no hand, no external cast shadow, no lettering, no icon, no drawing, no vector outline. A single fresh wide orange peel twist curled in an elegant loose S spiral, naturally irregular orange zest with tiny visible oil pores and a thin cream pith underside. Three-quarter side view, long horizontally curved cocktail twist, plausible real garnish, no fruit flesh.",
+      "reference": null,
+      "width": 1536,
+      "height": 1024,
+      "color_type": 6,
+      "bounds": [
+        75,
+        249,
+        1470,
+        750
+      ],
+      "transparent_pixels": 1214103,
+      "partial_alpha_pixels": 358761,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/orange.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite for an immersive bartender game, square 1024x1024. One isolated garnish photographed in realistic close-up with subtle warm amber bar light upper left and soft natural fill. Centered, entirely visible, generous 12 percent clear padding. Fine true food texture and moisture, realistic edible material, premium food photography. Genuine alpha transparency around the object, no background, no plate, no glass, no drink, no table, no hand, no external cast shadow, no lettering, no icon, no drawing, no vector outline. A single fresh orange wheel slice, near frontal view with a tiny natural tilt, vivid orange rind with visible pores, translucent juicy citrus vesicles, thin pale pith and realistic segment membranes. Small slit at bottom so it could sit on a cocktail rim. Not dried, not a perfectly vector-symmetric orange.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        106,
+        94,
+        1144,
+        1168
+      ],
+      "transparent_pixels": 693752,
+      "partial_alpha_pixels": 878405,
+      "opaque_pixels": 359,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/salt.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. A sparse thin semicircular half-rim crescent made ONLY of individual coarse white sea salt crystals. Seen almost edge-on at a low angle so the crescent is a shallow horizontal ellipse arc, open toward the back, suitable to place along the near HALF of a cocktail glass mouth. Real irregular crystalline translucent salt grains with subtle warm sparkle, tiny shadows only between grains. No glass rim drawn, no dish, no salt pile, no background. Delicate realistic food macro.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        43,
+        550,
+        1212,
+        777
+      ],
+      "transparent_pixels": 1487347,
+      "partial_alpha_pixels": 85067,
+      "opaque_pixels": 102,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/sicilian-peel.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite, square 1024x1024 with genuine alpha transparency. Isolated realistic food garnish, entirely visible, centered with 12 percent clear padding. Close-up premium food photography under soft warm amber bar light from upper left and natural neutral fill. True edible texture and natural tiny imperfections. No plate, no glass, no drink, no background, no table, no hand, no external cast shadow, no lettering, no illustration, no icon or vector outline. One fresh Sicilian lemon peel twist, a thin long vivid yellow strip curling in a loose graceful spiral, yellow zest with extremely fine pores and a thin white pith underside. Three-quarter side view of a plausible real handmade cocktail twist, no fruit flesh, no whole lemon.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        73,
+        112,
+        1174,
+        1151
+      ],
+      "transparent_pixels": 1183408,
+      "partial_alpha_pixels": 388733,
+      "opaque_pixels": 375,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "garnishes/strawberry.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite, square 1024x1024 with genuine alpha transparency. Isolated realistic food garnish, entirely visible, centered with 12 percent clear padding. Close-up premium food photography under soft warm amber bar light from upper left and natural neutral fill. True edible texture and natural tiny imperfections. No plate, no glass, no drink, no background, no table, no hand, no external cast shadow, no lettering, no illustration, no icon or vector outline. One fresh half strawberry cocktail garnish, red ripe berry with tiny natural golden seeds, the moist cut face partly visible, small fresh green calyx still attached. Three-quarter frontal view, tapered natural berry silhouette, a small slit at the lower tip so it can rest on a rim. No whole extra fruit.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        262,
+        67,
+        991,
+        1155
+      ],
+      "transparent_pixels": 1060042,
+      "partial_alpha_pixels": 512272,
+      "opaque_pixels": 202,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          253,
+          47,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          173,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/high-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: premium photorealistic 2D bartender game sprite, PNG with genuine alpha transparency, portrait 1024x1536. One isolated empty drinking vessel, fully visible, centered, with 8 percent clear padding, frontal camera very slightly above the rim so a narrow ellipse of the inside is visible. Real studio product photography under soft warm amber bar lighting from upper left and a restrained cool side strip. Razor-sharp natural material, no stylization, no outlines, no icon, no vector illustration, no text, no logo, no scenery, no floor, no cast shadow outside silhouette, no water, no liquid, no ice, no garnish. IMPORTANT: the exterior background AND the hollow interior visible through clear glass must have real alpha transparency, not baked-in white, gray, black or a checkerboard. The glass is optically transparent, with thin realistic edge highlights and nuanced refraction. This is the BACK LAYER of a two-layer composited glass: include the vessel geometry, rear half of rim, rear wall, foot/stem if applicable and bottom, with restrained front wall reflections because a separate front reflection layer will be composited later. Do not include any background color inside the bowl. Subject: Single tall straight-sided collins highball tumbler in clear colorless crystal, smooth undecorated cylindrical sides and heavy glass base. Slender tall proportions, width about 42 percent of the height. Empty.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        257,
+        106,
+        767,
+        1455
+      ],
+      "transparent_pixels": 64703,
+      "partial_alpha_pixels": 1508161,
+      "opaque_pixels": 0,
+      "center_alpha": 6,
+      "alpha_samples": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          8,
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          11,
+          6,
+          9,
+          5
+        ],
+        [
+          3,
+          8,
+          18,
+          8,
+          4
+        ],
+        [
+          2,
+          5,
+          9,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "file": "glasses/high-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference for a photorealistic glass game sprite. Generate its FRONT REFLECTION LAYER as a transparent PNG overlay. Preserve exact same 1024x1536 canvas, vessel position, size, perspective, silhouette and registration. Change ONLY which surface is rendered: keep the thin front semicircle of the mouth rim, subtle front-side edge reflections and small front specular streaks on the bowl. Remove the rear surface, rear rim, and all stem and foot content (the reference back layer already supplies those). Everything else including the bowl center must be genuinely alpha transparent. This mostly-empty overlay will sit above a dynamic colored drink and ice. Photographic fine glass reflections and subtle warm amber highlights, not vector strokes, not a drawing. No opaque or cloudy center panel, no gray fill, no liquid, no ice, no garnish, no background, no text. DO NOT move, zoom, crop or redesign the reference glass. Output true transparent PNG registered precisely with the reference. The reference is a tall collins highball. Retain a slim front arc near its thick bottom and the front wall glints.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/high-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        257,
+        133,
+        768,
+        1303
+      ],
+      "transparent_pixels": 1314790,
+      "partial_alpha_pixels": 258074,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "ice/large.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG game sprite, square 1024x1024. ONE large premium crystal-clear 50 mm whiskey ice cube, the single large 'gelão' used in a rocks glass. A nearly perfect large clear cube with softly melting beveled edges, very fine subtle internal fissures, a few tiny natural air bubbles confined near the bottom, broad optical refractive faces and realistic wet surface. Three-quarter frontal view with the top and right side visible, warm amber bar rim light upper left and very subtle cool highlights. This is clear ice, not frosty white ice, not a diamond, not acrylic. Centered full cube with 10 percent padding, true alpha transparent background and see-through center. Real high-end macro product photography. No glass, no drink, no floor, no cast shadow, no puddle, no typography, no illustration, no black/white/gray background baked into the ice.",
+      "reference": null,
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        106,
+        103,
+        1150,
+        1167
+      ],
+      "transparent_pixels": 543445,
+      "partial_alpha_pixels": 1029007,
+      "opaque_pixels": 64,
+      "center_alpha": 18,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          250,
+          0
+        ],
+        [
+          0,
+          246,
+          18,
+          251,
+          1
+        ],
+        [
+          0,
+          250,
+          16,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/low-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: premium photorealistic 2D bartender game sprite, PNG with genuine alpha transparency, portrait 1024x1536. One isolated empty drinking vessel, fully visible, centered, with 8 percent clear padding, frontal camera very slightly above the rim so a narrow ellipse of the inside is visible. Real studio product photography under soft warm amber bar lighting from upper left and a restrained cool side strip. Razor-sharp natural material, no stylization, no outlines, no icon, no vector illustration, no text, no logo, no scenery, no floor, no cast shadow outside silhouette, no water, no liquid, no ice, no garnish. IMPORTANT: the exterior background AND the hollow interior visible through clear glass must have real alpha transparency, not baked-in white, gray, black or a checkerboard. The glass is optically transparent, with thin realistic edge highlights and nuanced refraction. This is the BACK LAYER of a two-layer composited glass: include the vessel geometry, rear half of rim, rear wall, foot/stem if applicable and bottom, with restrained front wall reflections because a separate front reflection layer will be composited later. Do not include any background color inside the bowl. Subject: Single classic low straight-sided old fashioned rocks tumbler, colorless crystal glass, smooth undecorated cylindrical sides, heavy thick clear glass base. Broad low proportions, width about 85 percent of the height. Empty.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        75,
+        250,
+        950,
+        1305
+      ],
+      "transparent_pixels": 746763,
+      "partial_alpha_pixels": 826101,
+      "opaque_pixels": 0,
+      "center_alpha": 1,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          10,
+          24,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/low-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference for a photorealistic low rocks tumbler game sprite. Produce its FRONT REFLECTION OVERLAY as a transparent PNG. Preserve the exact same 1024x1536 canvas, vessel size, perspective, all edge coordinates and registration as image 1. Change only the rendered layer: remove the rear wall, rear half of the lip and the entire rear base; retain just the thin front half of the rim, the two narrow front-side glass edges, subtle warm amber and cool front specular highlights, and a slim front arc at the thick bottom. This is a mostly empty transparent overlay that will sit over a dynamically colored liquid and realistic ice. The center of the bowl MUST be completely transparent, no cloudy gray rectangle, no frost, no liquid, no ice, no flat tinted wall. Keep beautiful real photographic glass highlights; no drawn outlines, no vector style, no text, no backdrop or floor. Real alpha transparency including through the interior. Do not move, crop, zoom or redesign the original glass. The front overlay should contain much less visual material than the reference.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/low-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        78,
+        306,
+        946,
+        1301
+      ],
+      "transparent_pixels": 1427171,
+      "partial_alpha_pixels": 145693,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/mug-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game sprite, portrait 1024x1536. A single empty classic smooth clear glass cocktail mug, low broad cylindrical body with thick heavy glass base and elegant rounded transparent handle on the RIGHT. Warm amber reflections on glass, colorless transparent body so a liquid layer can be seen through it. Width including handle about 110 percent of body height. Exactly front facing, camera very slightly above rim, entire mug visible, centered with 8 percent padding. Soft warm amber bar strip from upper left and restrained cool edge highlights. BACK layer of a two-layer glass; rear wall and rear rim plus base and handle, restrained front highlights. True alpha transparency outside the object AND through the empty interior. No colored backdrop baked into the glass, no liquid, no ice, no garnish, no text, no logo, no floor, no cast shadow, no icon or drawing; real premium product photograph.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        68,
+        390,
+        990,
+        1215
+      ],
+      "transparent_pixels": 934344,
+      "partial_alpha_pixels": 638520,
+      "opaque_pixels": 0,
+      "center_alpha": 2,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "glasses/mug-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the exact alignment reference. Produce ONLY the FRONT REFLECTION OVERLAY of this photorealistic empty drinking vessel for a layered bartender game. Preserve the EXACT original 1024x1536 canvas, glass scale, perspective, position, rim coordinates and every outer edge. Do not crop, move, resize or redesign the glass. Remove all rear surfaces, rear half of mouth rim, stem, foot and handle. Keep only the thin front semicircle of the lip, narrow front sidewall glints and subtle front specular streaks on the bowl. The center and all empty regions must be genuine alpha transparency, almost entirely empty. This layer sits above a dynamically rendered colored drink and ice, so no opaque or cloudy fill in the center. Fine real photographic glass texture with delicate warm amber and cool edge highlights. No drawn outlines, no vector style, no liquid, no ice, no garnish, no floor, no background color, no text. True transparent PNG. Keep a slim front arc at the bottom of the clear handled mug; the handle itself is supplied by the back layer.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/mug-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        74,
+        412,
+        746,
+        1086
+      ],
+      "transparent_pixels": 1098206,
+      "partial_alpha_pixels": 474658,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "composition": [
+    "glass back PNG",
+    "dynamic clipped liquid",
+    "real ice PNGs",
+    "glass front PNG",
+    "garnish PNGs"
+  ],
+  "glass_count": 6,
+  "garnish_count": 13,
+  "ice_count": 3
+}

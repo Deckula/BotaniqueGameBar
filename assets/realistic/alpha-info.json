@@ -1,0 +1,1568 @@
+{
+  "glasses/aperol-back.png": {
+    "signature": [
+      1601814,
+      1794168626910978000
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        155,
+        45,
+        864,
+        1494
+      ],
+      "transparent_pixels": 904940,
+      "partial_alpha_pixels": 667924,
+      "opaque_pixels": 0,
+      "center_alpha": 251,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          86,
+          1,
+          83,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/aperol-front.png": {
+    "signature": [
+      1060829,
+      1794168938619313400
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        155,
+        71,
+        868,
+        820
+      ],
+      "transparent_pixels": 1388747,
+      "partial_alpha_pixels": 184117,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/balloon-back.png": {
+    "signature": [
+      1665269,
+      1794168603219226300
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        80,
+        45,
+        941,
+        1503
+      ],
+      "transparent_pixels": 865145,
+      "partial_alpha_pixels": 707719,
+      "opaque_pixels": 0,
+      "center_alpha": 244,
+      "alpha_samples": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          244,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          248,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/balloon-front.png": {
+    "signature": [
+      1077664,
+      1794168913635459400
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        80,
+        80,
+        943,
+        783
+      ],
+      "transparent_pixels": 1377327,
+      "partial_alpha_pixels": 195537,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/coupe-back.png": {
+    "signature": [
+      1563189,
+      1794168437619860600
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        73,
+        136,
+        952,
+        1454
+      ],
+      "transparent_pixels": 1026958,
+      "partial_alpha_pixels": 545906,
+      "opaque_pixels": 0,
+      "center_alpha": 104,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          104,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/coupe-front.png": {
+    "signature": [
+      867039,
+      1794168715213105700
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        74,
+        167,
+        951,
+        556
+      ],
+      "transparent_pixels": 1488680,
+      "partial_alpha_pixels": 84184,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "ice/cube-a.png": {
+    "signature": [
+      1688900,
+      1794168747051659700
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        176,
+        168,
+        1076,
+        1100
+      ],
+      "transparent_pixels": 852761,
+      "partial_alpha_pixels": 719752,
+      "opaque_pixels": 3,
+      "center_alpha": 242,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          242,
+          251,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          242,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          86,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "ice/cube-b.png": {
+    "signature": [
+      2078550,
+      1794168788438412000
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        123,
+        127,
+        1116,
+        1125
+      ],
+      "transparent_pixels": 712631,
+      "partial_alpha_pixels": 859762,
+      "opaque_pixels": 123,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/berry-foam.png": {
+    "signature": [
+      1485379,
+      1794168971905301400
+    ],
+    "info": {
+      "width": 1774,
+      "height": 887,
+      "color_type": 6,
+      "bounds": [
+        98,
+        202,
+        1675,
+        710
+      ],
+      "transparent_pixels": 945843,
+      "partial_alpha_pixels": 627681,
+      "opaque_pixels": 14,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          252,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          252,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/cherry.png": {
+    "signature": [
+      1139760,
+      1794168986989186300
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        99,
+        111,
+        1156,
+        1142
+      ],
+      "transparent_pixels": 1029763,
+      "partial_alpha_pixels": 542566,
+      "opaque_pixels": 187,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          0,
+          253,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/ginger-foam.png": {
+    "signature": [
+      1750620,
+      1794168938207140000
+    ],
+    "info": {
+      "width": 1536,
+      "height": 1024,
+      "color_type": 6,
+      "bounds": [
+        73,
+        326,
+        1463,
+        779
+      ],
+      "transparent_pixels": 1054615,
+      "partial_alpha_pixels": 518249,
+      "opaque_pixels": 0,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          251,
+          252,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/leaf.png": {
+    "signature": [
+      1367680,
+      1794168871518430200
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        135,
+        113,
+        1137,
+        1154
+      ],
+      "transparent_pixels": 999891,
+      "partial_alpha_pixels": 572400,
+      "opaque_pixels": 225,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          251,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/lemon.png": {
+    "signature": [
+      2420109,
+      1794168907589968300
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        70,
+        71,
+        1185,
+        1190
+      ],
+      "transparent_pixels": 600126,
+      "partial_alpha_pixels": 971841,
+      "opaque_pixels": 549,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/lime-wedge.png": {
+    "signature": [
+      1200209,
+      1794168823844690400
+    ],
+    "info": {
+      "width": 1448,
+      "height": 1086,
+      "color_type": 6,
+      "bounds": [
+        155,
+        219,
+        1298,
+        900
+      ],
+      "transparent_pixels": 1019130,
+      "partial_alpha_pixels": 553003,
+      "opaque_pixels": 395,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          251,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          252,
+          0
+        ],
+        [
+          0,
+          243,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/orange-peel.png": {
+    "signature": [
+      1560628,
+      1794168776784999200
+    ],
+    "info": {
+      "width": 1536,
+      "height": 1024,
+      "color_type": 6,
+      "bounds": [
+        75,
+        249,
+        1470,
+        750
+      ],
+      "transparent_pixels": 1214103,
+      "partial_alpha_pixels": 358761,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/orange.png": {
+    "signature": [
+      1716327,
+      1794168742221274200
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        106,
+        94,
+        1144,
+        1168
+      ],
+      "transparent_pixels": 693752,
+      "partial_alpha_pixels": 878405,
+      "opaque_pixels": 359,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/salt.png": {
+    "signature": [
+      279790,
+      1794169013101078300
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        43,
+        550,
+        1212,
+        777
+      ],
+      "transparent_pixels": 1487347,
+      "partial_alpha_pixels": 85067,
+      "opaque_pixels": 102,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/sicilian-peel.png": {
+    "signature": [
+      772484,
+      1794168955240043100
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        73,
+        112,
+        1174,
+        1151
+      ],
+      "transparent_pixels": 1183408,
+      "partial_alpha_pixels": 388733,
+      "opaque_pixels": 375,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/strawberry.png": {
+    "signature": [
+      1221411,
+      1794169015666214400
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        262,
+        67,
+        991,
+        1155
+      ],
+      "transparent_pixels": 1060042,
+      "partial_alpha_pixels": 512272,
+      "opaque_pixels": 202,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          253,
+          47,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          173,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/high-back.png": {
+    "signature": [
+      1703262,
+      1794168465342402200
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        257,
+        106,
+        767,
+        1455
+      ],
+      "transparent_pixels": 64703,
+      "partial_alpha_pixels": 1508161,
+      "opaque_pixels": 0,
+      "center_alpha": 6,
+      "alpha_samples": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          8,
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          11,
+          6,
+          9,
+          5
+        ],
+        [
+          3,
+          8,
+          18,
+          8,
+          4
+        ],
+        [
+          2,
+          5,
+          9,
+          6,
+          3
+        ]
+      ]
+    }
+  },
+  "glasses/high-front.png": {
+    "signature": [
+      1201737,
+      1794168757187475000
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        257,
+        133,
+        768,
+        1303
+      ],
+      "transparent_pixels": 1314790,
+      "partial_alpha_pixels": 258074,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "ice/large.png": {
+    "signature": [
+      2138695,
+      1794168851398436700
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        106,
+        103,
+        1150,
+        1167
+      ],
+      "transparent_pixels": 543445,
+      "partial_alpha_pixels": 1029007,
+      "opaque_pixels": 64,
+      "center_alpha": 18,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          250,
+          0
+        ],
+        [
+          0,
+          246,
+          18,
+          251,
+          1
+        ],
+        [
+          0,
+          250,
+          16,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/low-back.png": {
+    "signature": [
+      1738678,
+      1794168410896301200
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        75,
+        250,
+        950,
+        1305
+      ],
+      "transparent_pixels": 746763,
+      "partial_alpha_pixels": 826101,
+      "opaque_pixels": 0,
+      "center_alpha": 1,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          10,
+          24,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/low-front.png": {
+    "signature": [
+      1127754,
+      1794168579612824500
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        78,
+        306,
+        946,
+        1301
+      ],
+      "transparent_pixels": 1427171,
+      "partial_alpha_pixels": 145693,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/mug-back.png": {
+    "signature": [
+      1621567,
+      1794168682655866000
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        68,
+        390,
+        990,
+        1215
+      ],
+      "transparent_pixels": 934344,
+      "partial_alpha_pixels": 638520,
+      "opaque_pixels": 0,
+      "center_alpha": 2,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          252,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "glasses/mug-front.png": {
+    "signature": [
+      1219451,
+      1794168973947103200
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        74,
+        412,
+        746,
+        1086
+      ],
+      "transparent_pixels": 1098206,
+      "partial_alpha_pixels": 474658,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "garnishes/bitter-drop.png": {
+    "signature": [
+      612237,
+      1794169034810206000
+    ],
+    "info": {
+      "width": 1254,
+      "height": 1254,
+      "color_type": 6,
+      "bounds": [
+        168,
+        257,
+        1065,
+        996
+      ],
+      "transparent_pixels": 1248640,
+      "partial_alpha_pixels": 323685,
+      "opaque_pixels": 191,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          0,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

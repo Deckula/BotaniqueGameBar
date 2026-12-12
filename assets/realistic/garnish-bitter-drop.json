@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/bitter-drop.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. Three tiny glossy dark amber aromatic cocktail bitters droplets, seen from a low near-top view, arranged in an understated triangular cluster for the top of a cocktail foam. Real translucent deep rust-brown liquid with subtle warm highlights, irregular natural droplet surfaces. Only three separate droplets, with fully transparent gaps between them; NO underlying foam, no splash, no vessel, no white disc, no plate. Real macro beverage photography.",
+  "reference": null
+}

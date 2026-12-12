@@ -1,0 +1,8 @@
+{
+  "file": "jean.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: identity-preserve. Input image 1 is the identity reference of an adult man named Jean. Create a new photorealistic transparent PNG character sprite for an existing immersive bartender RPG set in an elegant Brazilian botanical cocktail bar. Preserve the man's recognizable face, short dark upswept hair, trimmed dark beard and mustache, warm light-medium skin, stocky upper body and visible tattooed forearms. He is a fictionalized discerning guest, seated upright naturally facing the bartender camera, attentive measured expression with a small knowing half smile, composed and observant rather than hostile. Keep a plain black short-sleeved shirt without logos. Frame the entire head and torso to the waist, with both shoulders fully inside the frame and 7 percent clear space above hair, arms resting low naturally; no cropped head or large hand gestures. Warm amber key light from upper left and subtle muted green fill from the right, believable real photographic texture, matching premium cinematic bar game character cutouts. Portrait 1024x1536. True alpha transparency around the person; remove all original bar shelves, counter, drink, glass, furniture, scenery and other objects. No lettering, logos, UI, border or artificial fade at the lower torso. One adult person only.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/Jean.jpeg"
+}

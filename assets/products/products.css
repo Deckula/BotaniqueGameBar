@@ -1,0 +1,7 @@
+/* Enquadramento comum para as embalagens refeitas a partir das fotos reais. */
+.stock-shelf{--ref-height:192px;--ref-width:100px}.stock-shelf .bottle-sprite.reference-product{height:var(--ref-height);width:var(--ref-width)}
+.reference-product .bottle-bands{top:var(--band-top,42%);left:var(--band-left,33.5%);width:var(--band-width,33%)}
+@media(min-width:1700px){.stock-shelf{--ref-height:222px;--ref-width:116px}}
+@media(min-width:1001px) and (max-height:950px){.stock-shelf{--ref-height:167px;--ref-width:100px}}
+@media(max-width:1000px){.stock-shelf{--ref-height:185px;--ref-width:96px}}
+@media(max-width:700px){.stock-shelf{--ref-height:160px;--ref-width:85px}}

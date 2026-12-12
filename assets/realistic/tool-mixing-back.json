@@ -1,0 +1,8 @@
+{
+  "file": "tools/mixing-back.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG cocktail utensil BACK layer, portrait 1024x1536. One single empty professional 500 ml mixing glass with a thick heavy clear base, smooth upper walls and subtle realistic diamond-cut glass texture around the lower third, small pouring spout pointing LEFT. Front facing, camera very slightly elevated to show a narrow elliptical mouth. NO spoon or any other object inside. Full vessel centered upright with 8 percent transparent padding, straight-sided cylindrical body, width about 62 percent of body height. Empty clear crystal with natural fine refraction, thin warm amber highlights from upper left and restrained cool side fill. This is a game compositing back layer: rear rim, back wall and thick base remain; front reflections restrained because a separate registered front overlay will be added. Genuine alpha transparency outside AND through the empty interior; no baked white, black or gray backdrop inside the glass. No liquid, ice, garnish, spoon, straw, table, floor shadow, scenery, typography, logo, vector drawing or icon. Real high-end product photography.",
+  "reference": null
+}

@@ -1,0 +1,7 @@
+{
+  "file": "glasses/low-front.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference for a photorealistic low rocks tumbler game sprite. Produce its FRONT REFLECTION OVERLAY as a transparent PNG. Preserve the exact same 1024x1536 canvas, vessel size, perspective, all edge coordinates and registration as image 1. Change only the rendered layer: remove the rear wall, rear half of the lip and the entire rear base; retain just the thin front half of the rim, the two narrow front-side glass edges, subtle warm amber and cool front specular highlights, and a slim front arc at the thick bottom. This is a mostly empty transparent overlay that will sit over a dynamically colored liquid and realistic ice. The center of the bowl MUST be completely transparent, no cloudy gray rectangle, no frost, no liquid, no ice, no flat tinted wall. Keep beautiful real photographic glass highlights; no drawn outlines, no vector style, no text, no backdrop or floor. Real alpha transparency including through the interior. Do not move, crop, zoom or redesign the original glass. The front overlay should contain much less visual material than the reference.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/low-back.png"
+}

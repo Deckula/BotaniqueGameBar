@@ -1,0 +1,317 @@
+{
+  "generator": "imagegen integrado",
+  "date": "2026-11-08",
+  "format": "PNG transparente, 1024x1536",
+  "assets": [
+    {
+      "key": "camila",
+      "name": "Marina",
+      "file": "camila.png",
+      "prompt": "Create a photorealistic transparent PNG character sprite for an existing immersive bartender game in an elegant Brazilian botanical cocktail bar. One FICTIONAL ADULT patron, seated naturally facing the camera, bartender POV, portrait framed from waist up with entire hair and head visible and 7 percent breathing room above. Neutral-friendly expectant expression, relaxed shoulders, arms low near waist, natural anatomy, no large hand gestures. Sophisticated casual evening wear, subtle warm amber lighting from left and soft muted green fill from right, cinematic yet credible game character, not a corporate headshot, not cartoon. Full head and upper torso centered, portrait 1024x1536. True transparent background outside the person; NO counter, table, stool, room, scenery, drink, glass, objects, writing, logos or border. Keep the lower torso fully present to waist, no artificial fade, clean edges for compositing behind a bar. Adult woman aged about 28, medium-brown Brazilian skin, shoulder-length natural dark curly hair, small gold hoop earrings, simple olive-green sleeveless blouse. Warm curious eyes and a very slight easy smile."
+    },
+    {
+      "key": "davi",
+      "name": "Davi",
+      "file": "davi.png",
+      "prompt": "Create a photorealistic transparent PNG character sprite for an existing immersive bartender game in an elegant Brazilian botanical cocktail bar. One FICTIONAL ADULT patron, seated naturally facing the camera, bartender POV, portrait framed from waist up with entire hair and head visible and 7 percent breathing room above. Neutral-friendly expectant expression, relaxed shoulders, arms low near waist, natural anatomy, no large hand gestures. Sophisticated casual evening wear, subtle warm amber lighting from left and soft muted green fill from right, cinematic yet credible game character, not a corporate headshot, not cartoon. Full head and upper torso centered, portrait 1024x1536. True transparent background outside the person; NO counter, table, stool, room, scenery, drink, glass, objects, writing, logos or border. Keep the lower torso fully present to waist, no artificial fade, clean edges for compositing behind a bar. Adult Black Brazilian man aged about 32, short textured hair with clean edges, neat short beard, ivory linen shirt with the top button open. Easygoing, calm, approachable expression."
+    },
+    {
+      "key": "helena",
+      "name": "Helena",
+      "file": "helena.png",
+      "prompt": "Create a photorealistic transparent PNG character sprite for an existing immersive bartender game in an elegant Brazilian botanical cocktail bar. One FICTIONAL ADULT patron, seated naturally facing the camera, bartender POV, portrait framed from waist up with entire hair and head visible and 7 percent breathing room above. Neutral-friendly expectant expression, relaxed shoulders, arms low near waist, natural anatomy, no large hand gestures. Sophisticated casual evening wear, subtle warm amber lighting from left and soft muted green fill from right, cinematic yet credible game character, not a corporate headshot, not cartoon. Full head and upper torso centered, portrait 1024x1536. True transparent background outside the person; NO counter, table, stool, room, scenery, drink, glass, objects, writing, logos or border. Keep the lower torso fully present to waist, no artificial fade, clean edges for compositing behind a bar. Adult woman aged about 43, fair warm skin, short auburn bob haircut, understated gold earrings, black satin blouse with a modest neckline. Poised confident expression, subtle smile."
+    },
+    {
+      "key": "rafa",
+      "name": "Rafa",
+      "file": "rafa.png",
+      "prompt": "Create a photorealistic transparent PNG character sprite for an existing immersive bartender game in an elegant Brazilian botanical cocktail bar. One FICTIONAL ADULT patron, seated naturally facing the camera, bartender POV, portrait framed from waist up with entire hair and head visible and 7 percent breathing room above. Neutral-friendly expectant expression, relaxed shoulders, arms low near waist, natural anatomy, no large hand gestures. Sophisticated casual evening wear, subtle warm amber lighting from left and soft muted green fill from right, cinematic yet credible game character, not a corporate headshot, not cartoon. Full head and upper torso centered, portrait 1024x1536. True transparent background outside the person; NO counter, table, stool, room, scenery, drink, glass, objects, writing, logos or border. Keep the lower torso fully present to waist, no artificial fade, clean edges for compositing behind a bar. Androgynous adult aged about 27, light-brown skin, short wavy dark hair, round stylish glasses, mustard ochre overshirt over an ivory crew-neck top. Relaxed open expression, discreet playful smile."
+    },
+    {
+      "key": "marcos",
+      "name": "Marcos",
+      "file": "marcos.png",
+      "prompt": "Create a photorealistic transparent PNG character sprite for an existing immersive bartender game in an elegant Brazilian botanical cocktail bar. One FICTIONAL ADULT patron, seated naturally facing the camera, bartender POV, portrait framed from waist up with entire hair and head visible and 7 percent breathing room above. Neutral-friendly expectant expression, relaxed shoulders, arms low near waist, natural anatomy, no large hand gestures. Sophisticated casual evening wear, subtle warm amber lighting from left and soft muted green fill from right, cinematic yet credible game character, not a corporate headshot, not cartoon. Full head and upper torso centered, portrait 1024x1536. True transparent background outside the person; NO counter, table, stool, room, scenery, drink, glass, objects, writing, logos or border. Keep the lower torso fully present to waist, no artificial fade, clean edges for compositing behind a bar. Adult man aged about 52, tan skin, salt-and-pepper short hair and well-groomed short beard, navy casual open-neck shirt. Calm observant face and a slight friendly smile."
+    },
+    {
+      "file": "jean.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Input image 1 is the identity reference of an adult man named Jean. Create a new photorealistic transparent PNG character sprite for an existing immersive bartender RPG set in an elegant Brazilian botanical cocktail bar. Preserve the man's recognizable face, short dark upswept hair, trimmed dark beard and mustache, warm light-medium skin, stocky upper body and visible tattooed forearms. He is a fictionalized discerning guest, seated upright naturally facing the bartender camera, attentive measured expression with a small knowing half smile, composed and observant rather than hostile. Keep a plain black short-sleeved shirt without logos. Frame the entire head and torso to the waist, with both shoulders fully inside the frame and 7 percent clear space above hair, arms resting low naturally; no cropped head or large hand gestures. Warm amber key light from upper left and subtle muted green fill from the right, believable real photographic texture, matching premium cinematic bar game character cutouts. Portrait 1024x1536. True alpha transparency around the person; remove all original bar shelves, counter, drink, glass, furniture, scenery and other objects. No lettering, logos, UI, border or artificial fade at the lower torso. One adult person only.",
+      "reference": "Jean.jpeg",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        2,
+        83,
+        1024,
+        1536
+      ],
+      "transparent_pixels": 536364,
+      "partial_alpha_pixels": 1036500,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          252,
+          253,
+          253,
+          253,
+          253
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ]
+      ],
+      "key": "jean",
+      "name": "Jean",
+      "reference_sha256": "0ce62119e2a452e9eb5188297bb365a4bff646728109ac8db14b6030b7095095",
+      "note": "Personagem de ficção criado a partir da referência fornecida; retratos anteriores preservados."
+    },
+    {
+      "file": "camila-critica.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Input image 1 is the identity reference of an adult woman named Camila. Create a new photorealistic transparent PNG character sprite for an existing immersive bartender RPG set in an elegant Brazilian botanical cocktail bar. Preserve her recognizable face, long straight dark-blonde hair with natural highlights, warm fair complexion, face proportions and adult appearance. Keep the olive/khaki long-sleeve jacket style from the reference, without logos, pins or lettering. She is a fictionalized discerning cocktail guest with a composed attentive expression, slight natural half smile, confident posture, subtly raised eyebrow as if studying the care of the service; tasteful and observant, not angry or caricatured. Seated naturally facing the bartender camera, entire head and torso to waist fully visible, shoulders in frame and 7 percent clear padding above hair. Arms relaxed low, natural anatomy, no bottle or glass in her hands. Warm amber key light from upper left and subtle muted green fill from right, real photographic skin and fabric texture matching premium cinematic bar game character cutouts. Portrait 1024x1536. Genuine alpha transparent background. Remove the original chair, wall, beverage poster, bottle, room, all social media icons and image counter. No furniture, scenery, typography, logo, UI, border, or artificial fade at the bottom. One adult person only.",
+      "reference": "Camila.jpeg",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        42,
+        46,
+        991,
+        1536
+      ],
+      "transparent_pixels": 530908,
+      "partial_alpha_pixels": 1041956,
+      "opaque_pixels": 0,
+      "center_alpha": 252,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          252,
+          253,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ]
+      ],
+      "key": "camila-critica",
+      "name": "Camila · Paladar crítico",
+      "reference_sha256": "06d30958d3b99a3c840ef04d1524aa5a891e3f60bec6e29b7dd1a0a7b10d9112",
+      "note": "Personagem de ficção criado a partir da referência fornecida; retratos anteriores preservados."
+    },
+    {
+      "file": "deivid.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Input image 1 is the identity reference for an adult man named Deivid. Create a new photorealistic transparent PNG character sprite for an immersive Brazilian botanical cocktail bar RPG. Preserve this specific man's recognizable face, full dark beard and mustache, black flat cap, small metal hoop earring, warm medium-light skin, broad shoulders and dark forest-green crew-neck T-shirt; remove the lettering on the shirt. Present him as a charismatic familiar bar guest about to tell an unbelievable adventure, with lively attentive eyes and a subtle amused knowing half-smile, head nearly frontal with a very slight natural tilt. Warm and playful, not intoxicated, not a caricature, not threatening. Seated naturally facing the bartender camera, full head and torso down to the waist visible, shoulders and cap fully inside the frame, relaxed arms low, 7 percent clear padding above cap. Cinematic real photographic skin, beard and fabric detail matching premium bar game character cutouts, warm amber key light from upper left and subtle muted green fill on the right. Portrait 1024x1536. Genuine alpha transparent background outside the person. Remove all original restaurant walls, kitchen equipment, lights, glasses, bottles, counter, furniture, other people and the foreground silhouette. No scenery, no props, no drink, no text, no logo, no social UI, no border, no artificial bottom fade. One adult man only.",
+      "reference": "Deivid.jpeg",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        0,
+        69,
+        1024,
+        1536
+      ],
+      "transparent_pixels": 498670,
+      "partial_alpha_pixels": 1074194,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          252,
+          0
+        ],
+        [
+          253,
+          253,
+          253,
+          253,
+          253
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ]
+      ],
+      "key": "deivid",
+      "name": "Deivid",
+      "reference_sha256": "722c1e557fb53939faad38c12d9d5be13b3e7ca6fb68b890d42b4b52cf943368",
+      "note": "Personagem de ficção com causos progressivos; original fornecido preservado."
+    },
+    {
+      "file": "ramon-v2.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-12-06",
+      "revision": 2,
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: corrected photographic transparent portrait sprite of Ramon for the existing Botanique bartender game. ALL FOUR INPUT IMAGES show the same adult man, Ramon; use them together to faithfully reconstruct HIS specific face. Images 1 and 3 are the frontal identity references, giving his actual face width, brow, eyes, jaw and beard silhouette. Images 2 and 4 are the sharper three-quarter/profile identity references, giving his distinctive nose projection, cheek plane, ear shape and sharply groomed beard outline. The previous game portrait was rejected for poor likeness: likeness to THESE FOUR photographs is the main requirement, above stylization or prettification. Do not invent a generic handsome bearded man. Preserve the real facial proportions seen in the references: rather long straight projecting nose with a natural rounded tip; dark, fairly narrow and slightly hooded eyes; natural relatively straight eyebrows; slimmer cheek planes rather than round smiling cheeks; defined angular jaw and dense dark short beard, with the clean high diagonal cheek edge and more squared chin shape seen in the profile views; natural dark moustache and lip proportions; realistic ears and short hair under the cap. Do not broaden his face, enlarge his eyes, change his nose into a small button nose, add a rounded fluffy beard, lighten the beard, or create a broad grin. Keep a calm attentive neutral expression, relaxed closed mouth, just a very restrained friendly expression, so his likeness is not changed by smiling. Keep his plain black/charcoal baseball cap with curved visor, black crew-neck short-sleeve T-shirt, sturdy natural build and dark wristwatch. Remove the cap logos and clip microphone. Present him seated, looking toward the bartender, head turned only slightly toward camera-left as in the reference angles, entire cap and shoulders visible, head and torso down to waist, relaxed arms low with hands near lap. Portrait canvas 1024x1536, 7 percent clear padding above cap. Match the game's realistic photographic character cutouts with restrained warm bar illumination and subtle green fill while preserving natural light skin and genuinely DARK beard color; avoid strong orange cinematic color grading and beauty retouching. Actual alpha transparency outside his silhouette, with natural clean hair and cap edges. Remove ALL source social media UI, phone bars, captions, typography, copper still, table, plants, wall lettering, bottles and background. No scenery, no drink, no foreground props, no other people, no text, no logo, no border, no artificial bottom fade. Use the facial evidence in the four photos rather than interpreting their captions. One man only.",
+      "reference": "Ramon.jpeg",
+      "references": [
+        {
+          "file": "assets/customers/references/ramon-frontal-01.jpeg",
+          "source_filename": "WhatsApp Image 2026-12-06 at 15.51.06.jpeg",
+          "role": "Vista frontal para proporções do rosto"
+        },
+        {
+          "file": "assets/customers/references/ramon-perfil-01.jpeg",
+          "source_filename": "WhatsApp Image 2026-12-06 at 15.50.53.jpeg",
+          "role": "Vista de perfil para nariz, mandíbula e barba"
+        },
+        {
+          "file": "assets/customers/references/ramon-frontal-02.jpeg",
+          "source_filename": "WhatsApp Image 2026-12-06 at 15.50.54.jpeg",
+          "role": "Segunda vista frontal para conferir as feições"
+        },
+        {
+          "file": "assets/customers/references/ramon-perfil-02.jpeg",
+          "source_filename": "WhatsApp Image 2026-12-06 at 15.45.13.jpeg",
+          "role": "Referência inicial de perfil"
+        }
+      ],
+      "previous_file": "ramon.png",
+      "previous_generation": "ramon-generation-v1.json",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        15,
+        83,
+        1021,
+        1536
+      ],
+      "transparent_pixels": 539270,
+      "partial_alpha_pixels": 1033594,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          248,
+          253,
+          253,
+          253,
+          3
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ]
+      ],
+      "key": "ramon",
+      "name": "Ramon",
+      "reference_sha256": "3aa3194745067f5904b008ee7172703adba1eb8fffc49e928a4887259d48cf69",
+      "reference_hashes": {
+        "assets/customers/references/ramon-frontal-01.jpeg": "e275b82e136a98d7a80886d4ad225171ae9345e4a2c351c19f618298e24fd8f7",
+        "assets/customers/references/ramon-perfil-01.jpeg": "b87049d3dd8302b58cf4a29943d89687fb00765b445b17dd681ef522d096ec86",
+        "assets/customers/references/ramon-frontal-02.jpeg": "6a8b88250412eeed965b096db53b32238ee215e7bd58ffb2f8d26c537d017b9c",
+        "assets/customers/references/ramon-perfil-02.jpeg": "3aa3194745067f5904b008ee7172703adba1eb8fffc49e928a4887259d48cf69"
+      },
+      "note": "Personagem de ficção baseado nas referências fornecidas; pede whisky e prefere o Chopp Patanegra."
+    }
+  ],
+  "updated": "2026-12-06"
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Botanique · Artes dos produtos</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121e17;color:#e9dfc9;font:15px/1.5 system-ui,sans-serif}main{max-width:1400px;padding:30px 24px 60px;margin:auto}a{color:#e1bc7b}header{margin-bottom:30px}h1{font:42px Georgia,serif;margin:15px 0 10px}p{max-width:780px;color:#b8c3ad}.controls{display:flex;gap:14px;flex-wrap:wrap;align-items:center}input{background:#203225;border:1px solid #657154;color:#f4e4c4;border-radius:5px;padding:10px 12px;font:inherit;min-width:220px}label{font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}article{background:#1b2c20;border:1px solid #8e875446;border-radius:9px;padding:16px;min-width:0}article[hidden]{display:none}h2{font:23px Georgia,serif;margin:0 0 8px}article>small{color:#a6b69a;display:block;margin-bottom:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair figure{margin:0;min-width:0}.pair img{display:block;width:100%;height:240px;object-fit:contain;border-radius:5px;background:#213628}.pair figure:first-child img{background:#e2e0d7}.pair figcaption{text-align:center;font-size:11px;color:#b8c3ad;padding-top:7px}.links{display:flex;justify-content:space-between;gap:10px;margin-top:17px;font-size:12px}.empty{display:none}footer{margin-top:28px;font-size:13px;color:#a6b69a}@media(max-width:600px){main{padding:20px 14px 40px}h1{font-size:32px}.pair img{height:230px}}
+</style>
+<style>input[type=checkbox]{min-width:0;margin-right:6px;accent-color:#d9b573}</style>
+<script defer src="catalog.js"></script>
+</head>
+<body><main>
+<header><a href="../../index.html">← Voltar à bancada</a><h1>As embalagens do seu bar.</h1><p>Artes recriadas com as fotos da pasta <strong>products</strong> como referência, em PNG com fundo transparente. Compare os formatos, as tampas e os rótulos. A bancada aplica as proporções de cada embalagem, incluindo garrafinhas, lata e xícara.</p><div class="controls"><input id="search" type="search" placeholder="Buscar um produto" aria-label="Buscar produto"><label><input id="used" type="checkbox"> Apenas aplicadas no jogo</label><span id="count" aria-live="polite"></span></div></header>
+<div class="grid" id="grid"></div><p class="empty" id="empty">Nenhum produto encontrado.</p>
+<footer>Geradas com imagegen integrado, a partir das fotos fornecidas. <a href="manifest.json">Arquivos, referências e prompts</a>. As receitas e as faixas de identificação continuam seguindo o guia.</footer>
+</main><script>
+addEventListener('DOMContentLoaded',()=>{
+ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const products=window.BAR_PRODUCT_CATALOG,grid=document.getElementById('grid');
+ grid.innerHTML=products.map(p=>`<article data-key="${p.key}"><h2>${esc(p.name)}</h2><small>${p.in_game?'Aplicada ao ingrediente correspondente no jogo':'Arte disponível no catálogo'}</small><div class="pair"><figure><a href="${encodeURI(p.reference)}" target="_blank" rel="noopener"><img src="${encodeURI(p.reference)}" alt="Foto original de ${esc(p.name)}" loading="lazy" decoding="async"></a><figcaption>FOTO FORNECIDA</figcaption></figure><figure><a href="${p.file}" target="_blank" rel="noopener"><img src="${p.file}" alt="Arte recriada de ${esc(p.name)}" loading="lazy" decoding="async"></a><figcaption>ARTE PARA O JOGO</figcaption></figure></div><div class="links"><a href="${encodeURI(p.reference)}">Abrir foto</a><a href="${p.file}" download>Baixar PNG ↓</a></div></article>`).join('');
+ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ function filter(){let count=0;products.forEach(p=>{const show=norm(p.name).includes(norm(document.getElementById('search').value))&&(!document.getElementById('used').checked||p.in_game);grid.querySelector('[data-key="'+p.key+'"]').hidden=!show;if(show)count++;});document.getElementById('count').textContent=count+' embalagens';document.getElementById('empty').style.display=count?'none':'block';}
+ document.getElementById('search').addEventListener('input',filter);document.getElementById('used').addEventListener('change',filter);filter();
+});
+</script></body></html>

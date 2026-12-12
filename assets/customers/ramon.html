@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Botanique · Ramon</title>
+<script defer src="../../recipes.js"></script><script defer src="../../engine.js"></script><script defer src="../../ramon.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102319;color:#efe5cb;font:15px/1.65 'Segoe UI',sans-serif}main{max-width:1100px;margin:auto;padding:32px}a{color:#e4c18a}h1,h2{font-family:Georgia,serif;font-weight:normal}h1{font-size:40px;line-height:1.15;max-width:800px;margin:15px 0}.eyebrow{font-size:10px;letter-spacing:2px;color:#d6b477}.intro{max-width:760px;color:#b7c7ac}.card{display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid #d1b87955;border-radius:12px;overflow:hidden;margin:28px 0;background:#1a3021}.portrait{background:radial-gradient(ellipse at center,#526040,#12251b 73%);min-height:510px}.portrait img{display:block;width:100%;height:100%;max-height:650px;object-fit:contain;object-position:center bottom}.words{padding:27px}h2{font-size:30px;margin:0 0 15px}.tabs,.files{display:flex;gap:8px;flex-wrap:wrap}button,select{font:12px 'Segoe UI',sans-serif;color:#eadbb6;background:#2b422b;border:1px solid #c6ad7655;border-radius:5px;padding:10px 12px}button{cursor:pointer}button[aria-pressed=true]{background:#ceb174;color:#1b2b1a}label{display:block;color:#bdc7a9;font-size:11px;margin:15px 0 6px}select{width:100%;margin-bottom:18px}.speech{font:21px/1.55 Georgia,serif;background:#0e2115;border-left:3px solid #c3a46b;padding:21px;margin:17px 0;min-height:185px}.play{display:inline-block;background:#dfbd7e;color:#12251b;text-decoration:none;padding:12px 17px;border-radius:5px;margin-top:8px}.note{color:#a9bd9f;font-size:12px}.files{gap:18px;font-size:12px;margin-top:20px}a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #efd494;outline-offset:4px}@media(max-width:760px){main{padding:22px}h1{font-size:31px}.card{grid-template-columns:1fr}.portrait{min-height:0;height:360px}.words{padding:21px}.speech{min-height:0;font-size:19px}}
+</style></head><body><main>
+<a href="index.html">← Conhecer os outros clientes</a>
+<header><p class="eyebrow">RAMON · WHISKY NO PEDIDO</p><h1>“O drink ficou ótimo. Mas ainda prefiro o Chopp Patanegra.”</h1><p class="intro">Ramon dá uma chance aos coquetéis com whisky, elogia o preparo e termina fiel ao seu favorito. A comparação já virou tradição.</p></header>
+<section class="card"><div class="portrait"><img src="ramon-v2.png" alt="Ramon, de boné e camiseta pretos, cliente do Botanique"></div><div class="words"><h2>Uma chance para o whisky.</h2>
+<label for="preview-drink">Experimente as falas com um dos pedidos dele</label><select id="preview-drink"></select>
+<div class="tabs"><button data-topic="request" aria-pressed="true">O pedido</button><button data-topic="story" aria-pressed="false">História</button><button data-topic="taste" aria-pressed="false">Preferência</button><button data-topic="happy" aria-pressed="false">Depois do drink</button></div>
+<blockquote class="speech" id="speech" aria-live="polite"></blockquote>
+<a class="play" href="../../index.html?cliente=ramon">Atender Ramon no bar →</a>
+<p class="note">No jogo, ele escolhe entre as receitas cadastradas que levam whisky. A conversa não muda a avaliação do seu preparo.</p></div></section>
+<p class="intro" id="whisky-options"></p>
+<div class="files"><a href="ramon-v2.png" download>Retrato PNG ↓</a><a href="ramon-roteiros.md">Ler os roteiros</a><a href="ramon-generation.json">Imagem, referência e prompt</a></div>
+</main><script>
+addEventListener('DOMContentLoaded',()=>{
+ const person=BAR_RAMON_GUESTS[0],recipes=BAR_RECIPES.filter(person.acceptsRecipe),picker=document.getElementById('preview-drink');let topic='request';
+ for(const recipe of recipes){const option=document.createElement('option');option.textContent=recipe.name;picker.append(option);}
+ document.getElementById('whisky-options').textContent='No cardápio atual, Ramon pede '+recipes.map(r=>r.name).join(', ')+'. A receita é sorteada entre essas opções a cada encontro.';
+ function render(){document.getElementById('speech').textContent='“'+(topic==='request'?person.request(picker.value):person.lore[topic]||person[topic])+'”';document.querySelectorAll('[data-topic]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic===topic)));}
+ document.querySelector('.tabs').addEventListener('click',event=>{const button=event.target.closest('[data-topic]');if(button){topic=button.dataset.topic;render();}});picker.addEventListener('change',render);render();
+});
+</script></body></html>

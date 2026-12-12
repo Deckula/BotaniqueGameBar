@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="../../../">
+  <title>Botanique · As expressões do balcão</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#101d17;color:#f0dfbc;font:14px/1.5 system-ui,sans-serif}main{max-width:1060px;padding:28px 20px;margin:auto}a{color:#dcca9c}h1{font:34px Georgia,serif;margin:16px 0 8px}p{color:#bbc5b0}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:20px 0 12px}.controls label{flex:1 1 240px}input{width:100%;accent-color:#a7c894}button{border:1px solid #8b986b66;border-radius:5px;padding:9px 12px;background:#273b2b;color:#f0dfbc;cursor:pointer}button[aria-pressed=true]{background:#c6af74;color:#162218}.status{display:flex;align-items:center;gap:12px;min-height:30px}.meter{width:180px;height:8px;background:#0006;border-radius:10px;overflow:hidden}.meter i{display:block;height:100%;background:var(--color);width:var(--fill)}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}.person{background:radial-gradient(ellipse at 50% 30%,#384e31,#18281c 70%);border:1px solid #adba7b33;border-radius:10px;text-align:center;overflow:hidden}.person img{display:block;width:100%;height:260px;object-fit:contain;object-position:center top}.person h2{font:21px Georgia,serif;margin:0 0 15px}.note{font-size:11px}@media(max-width:600px){main{padding:18px 12px}h1{font-size:28px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.person img{height:215px}.person h2{font-size:18px}.meter{width:100px}}
+  </style>
+  <script defer src="customer-emotions.js"></script>
+</head>
+<body><main>
+  <a href="index.html">← Voltar ao balcão</a><h1>O olhar também conta.</h1>
+  <p>Acompanhe a espera e experimente a reação dos clientes ao primeiro gole.</p>
+  <div class="controls"><label>Tempo de espera <input id="waiting" type="range" min="0" max="100" value="0" aria-label="Tempo de espera"></label><button data-result="excellent" aria-pressed="false">Drink excelente</button><button data-result="good" aria-pressed="false">Um bom drink</button><button data-result="bad" aria-pressed="false">Não convenceu</button></div>
+  <div class="status"><div class="meter" aria-hidden="true"><i></i></div><span id="mood-label" role="status" aria-live="polite"></span></div>
+  <section class="gallery" aria-label="Clientes do Botanique"></section>
+  <p class="note">O tutorial mantém o cliente tranquilo. A espera começa a contar nos pedidos livres.</p>
+</main><script>
+  addEventListener('DOMContentLoaded',()=>{
+    const people=[['camila','Marina'],['davi','Davi'],['helena','Helena'],['rafa','Rafa'],['marcos','Marcos'],['jean','Jean'],['camila-critica','Camila'],['deivid','Deivid'],['ramon','Ramon']].map(([id,name])=>({id,name,image:'assets/customers/'+(id==='ramon'?'ramon-v2':id)+'.png'}));
+    const gallery=document.querySelector('.gallery'),waiting=document.getElementById('waiting');
+    for(const person of people){const card=document.createElement('article');card.className='person';const image=document.createElement('img');image.alt=person.name;image.dataset.id=person.id;const name=document.createElement('h2');name.textContent=person.name;card.append(image,name);gallery.append(card);}
+    function show(receipt=null){
+      const feeling=BarEmotions.state({status:'serving',remaining:100-Number(waiting.value),seconds:100,receipt});
+      for(const person of people)BarEmotions.paint(document.querySelector('[data-id="'+person.id+'"]'),person,feeling.expression);
+      document.getElementById('mood-label').textContent=feeling.label;
+      document.querySelector('.meter').style.cssText='--color:'+feeling.color+';--fill:'+(receipt?100:feeling.percent)+'%';
+      document.querySelectorAll('[data-result]').forEach(button=>button.setAttribute('aria-pressed',String(receipt?.kind===button.dataset.result)));
+    }
+    waiting.addEventListener('input',()=>show());
+    document.querySelectorAll('[data-result]').forEach(button=>button.addEventListener('click',()=>show({kind:button.dataset.result,satisfied:button.dataset.result!=='bad',score:{excellent:100,good:85,bad:40}[button.dataset.result]})));
+    show();
+  });
+</script></body></html>

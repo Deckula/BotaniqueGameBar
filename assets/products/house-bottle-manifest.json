@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "intent": "precise-object-edit",
+  "reference": "../immersive/prebatch.png",
+  "assets": [
+    {
+      "file": "house-bottle-front.png",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic transparent PNG front layer of a reusable bar preparation bottle for the existing Botanique game. Edit target/reference: the supplied existing prebatch.png. Keep the same upright clear cylindrical bar bottle, black speed pourer, front-facing perspective, large ivory paper label reading exactly BOTANIQUE at its top with the rest blank, realistic fine reflections and heavy clear glass base. Change ONLY the amber liquid and background: remove ALL liquid and amber color from inside. Bottle must be EMPTY, neutral colorless glass. Its empty cavity must have genuinely near-zero alpha, especially shoulders, narrow visible side strips beside paper label and clear lower body, so separately rendered red, pink, green, brown or orange liquid behind it shows through strongly and accurately. Keep opaque paper label and black pourer; preserve slender realistic glass edges and highlights with partial alpha. No opaque black/gray fill in the cavity, no gray checkerboard painted into image. No background glow or haze outside silhouette. Object occupies about 90% image height with all of pourer and base visible, minimal even padding. True transparent background, no ground, no shadow outside silhouette, no scenery. Exact photographic quality, sharp and physically proportionate, not an illustration or vector. Single bottle only. Preserve reference design without adding new branding."
+    }
+  ]
+}

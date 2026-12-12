@@ -1,0 +1,8 @@
+{
+  "file": "tools/shaker-lid.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference. Produce ONLY the detached lid assembly of this steel cocktail shaker as a genuine transparent PNG: include its domed strainer lid and small top cap as one piece, from the very top down to the body seam near y=600 pixels (approximately 39 percent canvas height). REMOVE the entire lower cup below that seam. Preserve the exact original 1024x1536 canvas, lid position, scale, silhouette and lighting without any recentering, crop or zoom. Everything under the detached lid is completely alpha transparent. Keep photographic steel texture and warm amber/cool reflections, real product photography rather than illustration. No main cup, no scenery, no floor or outside shadow, no drink, no other tools, no text or logo. Registration with the reference is essential because this lid sits on its matching cup in a game.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/assets/realistic/tools/shaker-closed.png"
+}

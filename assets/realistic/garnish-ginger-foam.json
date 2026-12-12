@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/ginger-foam.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG game sprite, square 1024x1024 with genuine alpha transparency. One isolated garnish component, centered and fully visible with generous 12 percent padding, natural warm amber bar light upper left and soft neutral fill. Real macro food photography and natural fine material detail. No glass, no plate, no drink, no table, no scenery, no hands, no floor or outside shadow, no background baked into the transparent area, no writing, no icon or illustration. A single shallow oval cap of pale ivory ginger cocktail foam, viewed at a low 20-degree angle, suitable for laying across the visible top surface of a drink. Horizontal elliptical shape, dense tiny natural microbubbles with a few larger bubbles, wet silky airy surface and gently irregular low rounded perimeter. It is a thin realistic foam layer, NOT a tall pile of whipped cream, NOT a cartoon cloud, NOT soap foam. Creamy off-white with a very faint warm beige ginger tint. Transparent outside and below the cap, no visible vessel.",
+  "reference": null
+}

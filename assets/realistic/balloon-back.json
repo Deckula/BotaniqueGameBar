@@ -1,0 +1,7 @@
+{
+  "file": "glasses/balloon-back.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game sprite, portrait 1024x1536. A single large clear crystal balloon gin goblet, broad round spherical bowl on elegant long thin stem and round foot, exactly front facing, camera very slightly above rim, entire glass visible, centered with 8 percent clear padding. Bowl upper 60 percent, stem/foot lower 40 percent. Smooth clear glass without cuts or decoration. Soft warm amber strip from upper left and restrained cool glass highlights, fine realistic refractions. This is the BACK layer of a two-layer glass; keep rear wall, rear rim and complete stem/foot, restrained front highlights. Real alpha transparency outside the glass AND THROUGH ITS EMPTY INTERIOR. No white/black/gray background baked into glass, no liquid, no ice, no garnish, no floor, no cast shadows, no text, no logo, no illustration or outlined icon. Real premium product photography.",
+  "reference": null
+}

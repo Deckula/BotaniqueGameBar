@@ -1,0 +1,412 @@
+{
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "assets": [
+    {
+      "file": "tools/shaker-closed.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG cocktail game utensil sprite, portrait 1024x1536. One complete professional three-piece stainless steel cobbler cocktail shaker, fully CLOSED with its matching domed strainer lid and small top cap fitted tightly. Exactly upright and front facing, extremely slight elevated view, entire shaker centered with 8 percent transparent padding. Classic tall tapered steel cup, rounded shoulders, brushed steel body with fine realistic wear and polished rim edges. Important assembly geometry: the detachable lid occupies the top third of the complete silhouette; the seam where lid meets main cup is at about 38 percent of the full image canvas height. Warm amber bar reflection from upper left, restrained cool metal highlights, realistic steel with dimensional reflections. A real premium product photograph, no line art, no vector, no icon, no exaggerated glow. Genuine alpha transparent background, no room, no table, no floor shadow, no other tools, no liquid, no ice, no hand, no text or logo. Keep a solid coherent assembled silhouette because it will be moved as ONE object while shaking.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        193,
+        32,
+        826,
+        1510
+      ],
+      "transparent_pixels": 870051,
+      "partial_alpha_pixels": 702813,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          250,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "tools/shaker-open.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the exact geometry and lighting reference of a closed steel cocktail shaker. Create the OPEN MAIN CUP version as a transparent PNG game sprite. Preserve EXACT 1024x1536 canvas, steel cup position, lower silhouette, scale, color, lighting and every main body edge. Remove the ENTIRE detachable lid assembly above the body seam near y=600 pixels (approximately 39 percent canvas height), including domed lid and small cap. Reveal a realistic narrow elliptical open steel rim and a slightly visible dark metallic hollow interior at that exact seam, without moving the cup at all. Keep only the bottom main cup; the upper canvas must become completely alpha transparent. Do not center, crop, enlarge, shorten or redesign the lower cup. Fine realistic steel reflections and brushed texture, real product photography, no drawing or vector outlines. True alpha transparent background, no liquid, no ice, no hands, no backdrop, no shadow beyond the silhouette, no extra objects, no typography. The retained cup must register exactly with the lower portion of the reference.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/assets/realistic/tools/shaker-closed.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        198,
+        542,
+        821,
+        1510
+      ],
+      "transparent_pixels": 1090214,
+      "partial_alpha_pixels": 482650,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          252,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "tools/shaker-lid.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the EXACT alignment reference. Produce ONLY the detached lid assembly of this steel cocktail shaker as a genuine transparent PNG: include its domed strainer lid and small top cap as one piece, from the very top down to the body seam near y=600 pixels (approximately 39 percent canvas height). REMOVE the entire lower cup below that seam. Preserve the exact original 1024x1536 canvas, lid position, scale, silhouette and lighting without any recentering, crop or zoom. Everything under the detached lid is completely alpha transparent. Keep photographic steel texture and warm amber/cool reflections, real product photography rather than illustration. No main cup, no scenery, no floor or outside shadow, no drink, no other tools, no text or logo. Registration with the reference is essential because this lid sits on its matching cup in a game.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/assets/realistic/tools/shaker-closed.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        192,
+        31,
+        829,
+        608
+      ],
+      "transparent_pixels": 1316412,
+      "partial_alpha_pixels": 256452,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "tools/mixing-back.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG cocktail utensil BACK layer, portrait 1024x1536. One single empty professional 500 ml mixing glass with a thick heavy clear base, smooth upper walls and subtle realistic diamond-cut glass texture around the lower third, small pouring spout pointing LEFT. Front facing, camera very slightly elevated to show a narrow elliptical mouth. NO spoon or any other object inside. Full vessel centered upright with 8 percent transparent padding, straight-sided cylindrical body, width about 62 percent of body height. Empty clear crystal with natural fine refraction, thin warm amber highlights from upper left and restrained cool side fill. This is a game compositing back layer: rear rim, back wall and thick base remain; front reflections restrained because a separate registered front overlay will be added. Genuine alpha transparency outside AND through the empty interior; no baked white, black or gray backdrop inside the glass. No liquid, ice, garnish, spoon, straw, table, floor shadow, scenery, typography, logo, vector drawing or icon. Real high-end product photography.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        107,
+        72,
+        882,
+        1470
+      ],
+      "transparent_pixels": 510526,
+      "partial_alpha_pixels": 1062338,
+      "opaque_pixels": 0,
+      "center_alpha": 126,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          164,
+          3,
+          124,
+          0
+        ],
+        [
+          0,
+          226,
+          126,
+          165,
+          0
+        ],
+        [
+          0,
+          251,
+          194,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "tools/mixing-front.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the exact alignment reference of an empty crystal mixing glass. Create ONLY its FRONT REFLECTION OVERLAY in transparent PNG. Preserve the exact 1024x1536 canvas, size, position, rim, pouring spout and full silhouette coordinates. Remove the rear wall and rear rim; retain the front semicircle of mouth, front sidewall highlights, subtle photographic diamond-cut facets on the lower front, and a slim front arc of the thick base. Keep the center genuinely transparent so colored liquid and realistic ice can be composited beneath. The mostly empty overlay must have no white or cloudy fill and no baked-in background inside the glass. Real photographic crystal glints with restrained warm amber/cool highlights, not drawn outlines, not a vector icon. No spoon, no drink, no ice, no garnish, no table, no scenery, no text or logo. Do not move, crop, zoom, reshape or recenter the glass.",
+      "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/assets/realistic/tools/mixing-back.png",
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        105,
+        109,
+        881,
+        1467
+      ],
+      "transparent_pixels": 943688,
+      "partial_alpha_pixels": 629176,
+      "opaque_pixels": 0,
+      "center_alpha": 1,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          229,
+          1,
+          250,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "tools/jigger-30.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game utensil sprite, portrait 1024x1536. One single premium Japanese-style double-ended stainless steel jigger, upright, exactly front facing, slightly elevated camera so the opening of the upper cup appears as a narrow ellipse. Fine brushed and polished steel with small realistic wear marks, warm amber bar reflection upper left and subtle cool highlights right. Full object centered with 8 percent clear padding, vertically aligned narrow hourglass shape. True alpha transparent background, no ground shadow, no scenery, no hand, no liquid, no extra tools, no printed labels, no logos, no vector or drawn outline. Real tactile product photograph, not an illustration. The SMALL SHORTER 30 ml measuring cup is at the TOP, open end up, upper rim at about 12 percent canvas height, tapering to the central waist at about 43 percent; the larger longer 60 ml cup points downward at the bottom. The upper cup mouth is visibly narrower than the lower large base. Clearly show the short upper cup and long lower cup.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        235,
+        136,
+        791,
+        1455
+      ],
+      "transparent_pixels": 1101989,
+      "partial_alpha_pixels": 470875,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "tools/jigger-60.png",
+      "generator": "Built-in image_gen.imagegen",
+      "created": "2026-11-15",
+      "transparent_background": true,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG bartender game utensil sprite, portrait 1024x1536. One single premium Japanese-style double-ended stainless steel jigger, upright, exactly front facing, slightly elevated camera so the opening of the upper cup appears as a narrow ellipse. Fine brushed and polished steel with small realistic wear marks, warm amber bar reflection upper left and subtle cool highlights right. Full object centered with 8 percent clear padding, vertically aligned narrow hourglass shape. True alpha transparent background, no ground shadow, no scenery, no hand, no liquid, no extra tools, no printed labels, no logos, no vector or drawn outline. Real tactile product photograph, not an illustration. The LARGE 60 ml tapered measuring cup is at the TOP, open end up, upper rim at about 12 percent of canvas height, tapering to the central waist at about 57 percent; the shorter 30 ml cup points downward at the bottom. The upper cup mouth width is about 65 percent of full object height.",
+      "reference": null,
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        134,
+        134,
+        890,
+        1475
+      ],
+      "transparent_pixels": 964008,
+      "partial_alpha_pixels": 608856,
+      "opaque_pixels": 0,
+      "center_alpha": 254,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          254,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "file": "glasses/aperol-front.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the exact alignment reference. Produce ONLY the FRONT REFLECTION OVERLAY of this photorealistic empty drinking vessel for a layered bartender game. Preserve the EXACT original 1024x1536 canvas, glass scale, perspective, position, rim coordinates and every outer edge. Do not crop, move, resize or redesign the glass. Remove all rear surfaces, rear half of mouth rim, stem, foot and handle. Keep only the thin front semicircle of the lip, narrow front sidewall glints and subtle front specular streaks on the bowl. The center and all empty regions must be genuine alpha transparency, almost entirely empty. This layer sits above a dynamically rendered colored drink and ice, so no opaque or cloudy fill in the center. Fine real photographic glass texture with delicate warm amber and cool edge highlights. No drawn outlines, no vector style, no liquid, no ice, no garnish, no floor, no background color, no text. True transparent PNG. Only bowl-front glints: the full stem and foot are supplied by the back image and must be transparent here.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/assets/realistic/glasses/aperol-back.png"
+}

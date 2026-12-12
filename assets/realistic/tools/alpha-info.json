@@ -1,0 +1,408 @@
+{
+  "shaker-closed": {
+    "signature": [
+      2097221,
+      1794765839290114800
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        193,
+        32,
+        826,
+        1510
+      ],
+      "transparent_pixels": 870051,
+      "partial_alpha_pixels": 702813,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          252,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          250,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "shaker-open": {
+    "signature": [
+      1499752,
+      1794766228777239100
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        198,
+        542,
+        821,
+        1510
+      ],
+      "transparent_pixels": 1090214,
+      "partial_alpha_pixels": 482650,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          252,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "shaker-lid": {
+    "signature": [
+      1137707,
+      1794766195288691600
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        192,
+        31,
+        829,
+        608
+      ],
+      "transparent_pixels": 1316412,
+      "partial_alpha_pixels": 256452,
+      "opaque_pixels": 0,
+      "center_alpha": 0,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          252,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "mixing-back": {
+    "signature": [
+      2117016,
+      1794765778892361400
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        107,
+        72,
+        882,
+        1470
+      ],
+      "transparent_pixels": 510526,
+      "partial_alpha_pixels": 1062338,
+      "opaque_pixels": 0,
+      "center_alpha": 126,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          164,
+          3,
+          124,
+          0
+        ],
+        [
+          0,
+          226,
+          126,
+          165,
+          0
+        ],
+        [
+          0,
+          251,
+          194,
+          251,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "mixing-front": {
+    "signature": [
+      1850037,
+      1794766261523061300
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        105,
+        109,
+        881,
+        1467
+      ],
+      "transparent_pixels": 943688,
+      "partial_alpha_pixels": 629176,
+      "opaque_pixels": 0,
+      "center_alpha": 1,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          229,
+          1,
+          250,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "jigger-30": {
+    "signature": [
+      1798636,
+      1794765854561719000
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        235,
+        136,
+        791,
+        1455
+      ],
+      "transparent_pixels": 1101989,
+      "partial_alpha_pixels": 470875,
+      "opaque_pixels": 0,
+      "center_alpha": 253,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "jigger-60": {
+    "signature": [
+      1954163,
+      1794765872920076000
+    ],
+    "info": {
+      "width": 1024,
+      "height": 1536,
+      "color_type": 6,
+      "bounds": [
+        134,
+        134,
+        890,
+        1475
+      ],
+      "transparent_pixels": 964008,
+      "partial_alpha_pixels": 608856,
+      "opaque_pixels": 0,
+      "center_alpha": 254,
+      "alpha_samples": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          253,
+          253,
+          253,
+          0
+        ],
+        [
+          0,
+          0,
+          254,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          253,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

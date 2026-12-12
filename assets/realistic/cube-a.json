@@ -1,0 +1,7 @@
+{
+  "file": "ice/cube-a.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic PNG game sprite of ONE real wet cocktail ice cube, square 1024x1024, genuine alpha transparency. Single medium regular ice cube, softly rounded melting corners, irregular natural microscopic cracks and a few trapped air bubbles, mostly crystal-clear ice with translucent center and a small cloudy inclusion, refractive facets and tiny realistic wet highlights. Three-quarter view showing front, right side and top face, upper-left warm amber bar light and subtle cool reflected light. Entire cube centered with 12 percent empty transparent padding. Real macro product photography, fine tactile detail, no ice pile, no glass, no water puddle, no floor, no cast shadow, no black or white backdrop baked inside the ice, no geometric vector outlines, no illustration, no glow halo, no text. Transparent background AND optically transparent ice core.",
+  "reference": null
+}

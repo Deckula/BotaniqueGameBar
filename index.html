@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR" data-boot="loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101f1a">
+  <title>Botanique • Atrás do balcão</title>
+  <style>
+    html[data-boot]:not([data-boot=playing]){background:#0d1b15;overflow:hidden}
+    html[data-boot]:not([data-boot=playing]) body>.topbar,html[data-boot]:not([data-boot=playing]) body>.layout,html[data-boot]:not([data-boot=playing]) body>.mobile-nav{display:none!important}
+    .boot-screen{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:24px;overflow:auto;background:radial-gradient(ellipse at 50% 28%,#34442b70,transparent 65%),radial-gradient(ellipse at 8% 95%,#76552b33,transparent 50%),#0d1b15;color:#eadab8;font:14px/1.5 system-ui,sans-serif}
+    .boot-screen[hidden]{display:none!important}
+    .boot-card{width:min(440px,100%);text-align:center;padding:36px 27px;border:1px solid #bbad743b;border-radius:14px;background:#14251bbd;box-shadow:0 20px 80px #0004}
+    .boot-logo{display:block;width:min(270px,90%);height:auto;margin:0 auto 32px}
+    .boot-eyebrow{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#cdb87c}
+    .boot-card h1{font:32px/1.2 Georgia,serif;margin:12px 0 15px;color:#f2e0b9}
+    .boot-card p{min-height:44px;margin:0 0 23px;font-size:12px;color:#bcc6ad}
+    .boot-progress-row{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+    .boot-progress{height:7px;flex:1;border-radius:8px;overflow:hidden;background:#08150f;box-shadow:inset 0 1px 3px #0007}
+    .boot-progress i{display:block;width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#487956,#b6c991);box-shadow:0 0 13px #b6c99160;transition:width .2s ease}
+    .boot-percent{min-width:34px;text-align:right;color:#d5cea4;font-size:11px;font-variant-numeric:tabular-nums}
+    .boot-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+    .boot-actions button{border:1px solid #d9be7b77;border-radius:6px;min-height:44px;padding:10px 18px;background:linear-gradient(#e6c787,#c5a05d);color:#24331f;font:600 13px system-ui,sans-serif;cursor:pointer}
+    .boot-actions button:disabled{opacity:.4;cursor:wait}
+    .boot-actions button.secondary{background:transparent;color:#d7d4b2;border-color:#9aa97b66}
+    .boot-actions button.link{background:none;border:0;min-height:28px;padding:4px;color:#a8b99a;font-size:11px;font-weight:400}
+    .boot-actions [hidden]{display:none!important}
+    .boot-card small{display:block;margin-top:22px;color:#809780;font-size:10px}
+    .header-actions #fullscreen-toggle{padding:7px;width:34px;min-width:34px}.header-actions #fullscreen-toggle svg{display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    #fullscreen-toggle[hidden]{display:none!important}
+    .fullscreen-notice{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:10001;max-width:calc(100% - 24px);padding:12px 18px;border:1px solid #b4ad7266;border-radius:7px;background:#233724f5;color:#eee0bc;font:12px/1.4 system-ui,sans-serif;box-shadow:0 4px 24px #0005}
+    .fullscreen-notice[hidden]{display:none}
+    @media(max-width:480px){.boot-screen{padding:16px}.boot-card{padding:30px 21px}.boot-card h1{font-size:28px}.header-actions #fullscreen-toggle{width:28px;min-width:28px;padding:5px}.header-actions #help .help-label{display:none}.header-actions #help{width:28px;padding:4px}.header-actions{gap:4px}}
+    @media(prefers-reduced-motion:reduce){.boot-progress i{transition:none}}
+  </style>
+  <script defer src="boot.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="immersive.css">
+  <link rel="stylesheet" href="interactions.css">
+  <link rel="stylesheet" href="assets/products/products.css">
+  <link rel="stylesheet" href="stages.css">
+  <link rel="stylesheet" href="customers.css">
+  <link rel="stylesheet" href="conversations.css">
+  <link rel="stylesheet" href="audio.css">
+  <link rel="stylesheet" href="glassware.css">
+  <link rel="stylesheet" href="bar-details.css">
+  <link rel="stylesheet" href="generated-tools.css">
+  <link rel="stylesheet" href="recipe-comfort.css">
+  <link rel="stylesheet" href="tutorial.css">
+  <link rel="stylesheet" href="customer-emotions.css">
+  <script defer src="recipes.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="critical-guests.js"></script>
+  <script defer src="regular-guests.js"></script>
+  <script defer src="ramon.js"></script>
+  <script defer src="customers.js"></script>
+  <script defer src="conversations.js"></script>
+  <script defer src="assets/products/game-assets.js"></script>
+  <script defer src="assets/products/geometry.js"></script>
+  <script defer src="assets/products/liquid-profiles.js"></script>
+  <script defer src="assets/sounds/recordings.js"></script>
+  <script defer src="audio.js"></script>
+  <script defer src="assets/realistic/runtime.js"></script>
+  <script defer src="assets/utensils/runtime.js"></script>
+  <script defer src="assets/realistic/tools/runtime.js"></script>
+  <script defer src="glassware.js"></script>
+  <script defer src="interactions.js"></script>
+  <script defer src="tutorial.js"></script>
+  <script defer src="customer-emotions.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <section id="boot-screen" class="boot-screen" aria-labelledby="boot-title" aria-busy="true">
+    <div class="boot-card">
+      <svg class="boot-logo" viewBox="91 191 2002 356" role="img" aria-label="Botanique Bar"><image href="assets/brand/botanique-logo.png" x="0" y="0" width="2178" height="722"/></svg>
+      <span class="boot-eyebrow">Atrás do balcão</span><h1 id="boot-title">Uma noite no Botanique.</h1>
+      <p id="boot-caption" role="status" aria-live="polite">Organizando as garrafas e preparando a bancada…</p>
+      <div class="boot-progress-row"><div id="boot-progress" class="boot-progress" role="progressbar" aria-label="Carregamento do bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="boot-fill"></i></div><span class="boot-percent" id="boot-percent" aria-hidden="true">0%</span></div>
+      <div class="boot-actions"><button id="boot-start" disabled>Entrar em tela cheia</button><button id="boot-retry" class="secondary" hidden>Tentar novamente</button><button id="boot-windowed" class="link" hidden>Jogar na janela</button></div>
+      <small>Um brinde ao que acontece aqui.</small>
+      <noscript><p>Ative o JavaScript no navegador para abrir o bar.</p></noscript>
+    </div>
+  </section>
+  <div id="fullscreen-notice" class="fullscreen-notice" role="status" hidden></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Botanique início"><svg class="brand-logo" viewBox="91 191 2002 356" role="img" aria-labelledby="brand-logo-title"><title id="brand-logo-title">Botanique Bar</title><image href="assets/brand/botanique-logo.png" x="0" y="0" width="2178" height="722"/></svg></a>
+    <div class="night-hud" id="night-hud"><span class="night-progress" data-night-progress>Cliente 1/5</span><span class="night-lives" data-night-lives aria-label="Reputação">♥ ♥ ♥</span><span class="night-money"><strong data-night-tips>R$ 0</strong><small data-night-goal>meta R$ 35</small></span></div>
+    <div class="header-actions"><button id="pause" class="icon-button" title="Pausar o turno" aria-label="Pausar o turno">Ⅱ</button><button id="fullscreen-toggle" class="icon-button" data-fullscreen-toggle aria-pressed="false" title="Entrar em tela cheia" aria-label="Entrar em tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button><button id="sound" class="icon-button sound-control" aria-pressed="false" title="Ativar som"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9H8L13 5V19L8 15H4Z"/><path class="sound-waves" d="M17 8Q21 12 17 16M20 5Q27 12 20 19"/><path class="sound-off-line" d="M17 9L22 15M22 9L17 15"/></svg><span class="sound-text">Ativar som</span></button><button id="sound-settings" class="icon-button sound-settings" title="Ajustar volumes" aria-label="Ajustar volumes" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3V21M12 3V21M19 3V21"/><path d="M2 8H8M9 16H15M16 7H22" stroke-width="3"/></svg></button><button id="help" class="icon-button" aria-label="Como jogar"><span class="help-label">Como jogar</span> <span>?</span></button></div>
+  </header>
+  <div class="bar-atmosphere" aria-hidden="true"></div>
+  <main class="layout" data-stage="setup">
+    <aside class="order-panel">
+      <div class="order-heading"><h1>O pedido da vez.</h1></div>
+      <section class="customer-card" aria-label="Cliente no balcão">
+        <button id="talk-customer" class="customer-avatar-button" title="Conversar com o cliente" aria-label="Conversar com o cliente"><img id="customer-portrait" class="customer-portrait" alt="" draggable="false"></button>
+        <div class="customer-conversation"><span class="customer-vibe" id="customer-vibe"></span><h1 id="customer-name"></h1><p id="customer-quote" aria-live="polite"></p></div>
+        <div class="customer-patience" id="customer-patience"><div><span id="patience-label">Esperando seu atendimento</span><time id="patience-time"></time></div><div class="patience-track" id="patience-meter" role="progressbar" aria-label="Paciência do cliente" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i id="patience-fill"></i></div><span class="sr-only" id="patience-status" role="status" aria-live="polite"></span></div>
+        <div class="mobile-night-hud"><span data-night-progress></span><span class="night-lives" data-night-lives></span><strong data-night-tips></strong></div>
+      </section>
+      <div class="mode-switch" aria-label="Modo de jogo"><button id="training" aria-pressed="false">Praticar</button><button id="shift" aria-pressed="true">Jogar um turno</button></div>
+      <label class="field-label" for="recipe-picker">HOJE EU VOU DE…</label>
+      <select id="recipe-picker"></select>
+      <section class="order-details" id="order-details" aria-label="Receita do pedido">
+      <div class="order-title"><span class="eyebrow">NA COMANDA</span><strong id="order-summary"></strong></div>
+      <article class="ticket">
+        <div class="ticket-top"><span>BOTANIQUE · <b id="order-number">01</b></span><span id="recipe-category"></span></div>
+        <h2 id="recipe-name"></h2><p id="recipe-glass"></p>
+        <div id="recipe-ingredients"></div>
+        <div class="ticket-garnish"><span>FINALIZAÇÃO</span><p id="recipe-garnish"></p></div>
+        <button class="text-button" id="show-recipe">Uma espiada na receita ↗</button>
+      </article>
+      </section>
+      <div class="session-stats"><div><strong id="served-count">0</strong><span>servidos</span></div><div><strong id="best-score">—</strong><span>melhor nota</span></div><div><strong id="total-points">0</strong><span>pontos</span></div></div>
+      <a class="guide-link" href="Guia_Drinks_Bar.html" target="_blank" rel="noopener">Abrir guia original ↗</a>
+    </aside>
+
+    <section class="bar-panel" aria-label="Bancada de preparo">
+      <div class="bar-toolbar"><div class="journey" id="journey" aria-label="Etapas do preparo"></div><span class="order-badge" id="stage-badge">Prepare a bancada</span></div>
+      <div class="stock-toolbar"><div class="stock-tabs" role="group" aria-label="Estoque"><button data-tab="bottles" aria-pressed="true">As garrafas</button><button data-tab="glasses" aria-pressed="false">Cristalaria</button><button data-tab="garnishes" aria-pressed="false">Toque final</button></div><label class="search-box"><span>⌕</span><input id="stock-search" type="search" placeholder="O que procura?" aria-label="Buscar no estoque"></label></div>
+      <div class="stock-info"><span id="stock-label">A PRATELEIRA</span><button class="text-button" id="stock-filter" aria-pressed="false">Só os ingredientes do pedido</button></div>
+      <div class="shelf-wrap"><button class="shelf-arrow previous" id="shelf-previous" aria-label="Ver itens anteriores">‹</button><div class="stock-shelf" id="stock-shelf" aria-label="Itens do estoque"></div><button class="shelf-arrow next" id="shelf-next" aria-label="Ver mais itens">›</button></div>
+      <div class="bar-scene" id="bar-scene">
+        <img id="customer-actor" class="customer-actor" alt="" draggable="false" aria-hidden="true">
+        <div class="scene-wall"><div class="scene-brand"><svg class="scene-logo" viewBox="91 191 2002 356" role="img" aria-label="Botanique Bar"><image href="assets/brand/botanique-logo.png" x="0" y="0" width="2178" height="722"/></svg><span>um brinde ao que acontece aqui.</span></div><div class="wall-line"></div></div>
+        <div class="workbench">
+          <div class="station glass-station"><span class="station-label">SEU COPO</span><button class="scene-object" id="glass-object" data-tool="glass" aria-pressed="false" aria-label="Escolher copo ou conferir o drink"></button><div id="glass-caption" class="object-caption">Escolha um copo</div></div>
+          <div class="station vessel-station tool-station" data-vessel="shaker">
+            <button class="scene-object idle-vessel" id="shaker-rest" data-tool="shaker" aria-label="Preparar na coqueteleira" aria-pressed="true"></button>
+            <div class="gesture-zone" id="gesture-zone"><button class="scene-object" id="tool-object" data-tool="shaker" aria-label="Arraste o utensílio para preparar o drink"></button><span class="gesture-hint" id="gesture-hint">Cada receita tem seu ritual.</span></div>
+            <span class="vessel-name">Coqueteleira</span>
+          </div>
+          <div class="station vessel-station" data-vessel="mixing">
+            <button class="scene-object idle-vessel" id="mixing-rest" data-tool="mixing" aria-label="Preparar no mixing glass" aria-pressed="false"></button>
+            <span class="vessel-name">Mixing glass</span>
+          </div>
+          <div class="station jigger-station"><span class="station-label">NA MEDIDA</span><div class="held-bottle" id="held-bottle" aria-hidden="true"></div><button class="jigger-touch" id="jigger-touch" aria-label="Mantenha pressionado para encher o dosador"><span id="jigger-art"></span></button><span class="object-caption" id="jigger-caption">Segure para dosar.</span></div>
+        </div>
+        <div class="counter-edge"><span>FEITO POR VOCÊ</span><span id="scene-message">Escolha um copo para começar.</span><span>COM TEMPO. COM ALMA.</span></div>
+      </div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"><span class="feedback-icon">✦</span><p id="feedback-text">Bem-vindo ao Botanique. Seu primeiro pedido já está na comanda.</p></div>
+      <section id="rpg-conversation" class="rpg-conversation" aria-label="Conversa com o cliente" hidden>
+        <div class="rpg-speaker"><img id="rpg-portrait" alt="" draggable="false"><div class="rpg-words"><div class="rpg-speaker-heading"><strong id="rpg-speaker"></strong><span id="rpg-affinity"></span></div><p id="rpg-player-line" class="rpg-player-line" hidden></p><p id="rpg-line"></p><span id="rpg-full-line" class="sr-only" role="status" aria-live="polite"></span></div><button id="dialogue-skip" class="rpg-skip" aria-label="Mostrar a fala completa" title="Mostrar a fala completa">▸</button></div>
+        <div id="rpg-choices" class="rpg-choices"></div>
+      </section>
+    </section>
+
+    <section class="action-panel" id="controls">
+      <div class="eyebrow">SEU PRÓXIMO MOVIMENTO</div><h2 id="action-title">Vamos começar?</h2><p id="action-description" class="action-description"></p>
+      <div class="bar-hints" id="bar-hints"><p class="hands-instruction" id="hands-instruction"></p><div id="ingredient-progress" class="ingredient-progress" aria-label="Ingredientes do pedido"></div></div>
+      <button id="stage-next" class="primary-button stage-next"></button>
+      <details class="button-fallback"><summary>Usar botões como alternativa</summary><div id="action-content"></div></details>
+      <details class="contents-panel"><summary class="mini-heading"><span id="mixture-location">Coqueteleira</span> <span id="mixture-total">0 ml</span></summary><div id="mixture-list"><p class="muted">Seu drink começa aqui.</p></div></details>
+      <div class="action-foot"><button id="restart" class="text-button">↺ Recomeçar o drink</button></div>
+      <div class="tip-box" hidden><span>✧ DICA DO BAR</span><p id="tip-text"></p></div>
+    </section>
+  </main>
+  <nav class="mobile-nav" aria-label="Navegar pelo bar"><button data-jump="order-panel">Comanda</button><button data-jump="stock-toolbar">Prateleira</button><button data-jump="action-panel">Preparar</button></nav>
+  <dialog id="info-dialog"><button class="dialog-close" id="close-info" aria-label="Fechar">×</button><div id="info-content"></div></dialog>
+  <dialog id="result-dialog"><div id="result-content"></div></dialog>
+  <dialog id="audio-dialog" aria-labelledby="audio-heading">
+    <div class="audio-title"><div><span class="eyebrow">O SOM DO BOTANIQUE</span><h2 id="audio-heading">O bar no seu ritmo.</h2></div><button id="audio-close" class="audio-close" aria-label="Fechar ajustes de som">×</button></div>
+    <p class="audio-description">Música, conversas e o encontro do gelo com o copo.</p>
+    <label class="audio-toggle"><input id="audio-enabled" type="checkbox" checked> Som do jogo ligado</label>
+    <div class="audio-sliders">
+      <label for="volume-master">Volume geral<output id="value-master" for="volume-master">65%</output><input id="volume-master" type="range" min="0" max="100" value="65"></label>
+      <label for="volume-music">Música<output id="value-music" for="volume-music">32%</output><input id="volume-music" type="range" min="0" max="100" value="32"></label>
+      <label for="volume-ambience">Ambiente do bar<output id="value-ambience" for="volume-ambience">42%</output><input id="volume-ambience" type="range" min="0" max="100" value="42"></label>
+      <label for="volume-effects">Bancada e utensílios<output id="value-effects" for="volume-effects">80%</output><input id="volume-effects" type="range" min="0" max="100" value="80"></label>
+      <label for="volume-dialogue">Diálogos<output id="value-dialogue" for="volume-dialogue">50%</output><input id="volume-dialogue" type="range" min="0" max="100" value="50"></label>
+    </div>
+    <div class="audio-meter" aria-hidden="true"><i id="audio-meter"></i></div>
+    <p id="audio-unavailable" class="audio-unavailable" hidden>Este navegador não disponibilizou o som. O jogo continua normalmente.</p>
+    <div class="audio-bottom"><small>Seus volumes ficam salvos para a próxima noite.</small><button id="audio-preview" class="secondary-button">Ouvir a bancada ♫</button></div>
+  </dialog>
+  <noscript>Ative o JavaScript no navegador para jogar.</noscript>
+</body>
+</html>

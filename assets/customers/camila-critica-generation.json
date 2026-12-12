@@ -1,0 +1,8 @@
+{
+  "file": "camila-critica.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: identity-preserve. Input image 1 is the identity reference of an adult woman named Camila. Create a new photorealistic transparent PNG character sprite for an existing immersive bartender RPG set in an elegant Brazilian botanical cocktail bar. Preserve her recognizable face, long straight dark-blonde hair with natural highlights, warm fair complexion, face proportions and adult appearance. Keep the olive/khaki long-sleeve jacket style from the reference, without logos, pins or lettering. She is a fictionalized discerning cocktail guest with a composed attentive expression, slight natural half smile, confident posture, subtly raised eyebrow as if studying the care of the service; tasteful and observant, not angry or caricatured. Seated naturally facing the bartender camera, entire head and torso to waist fully visible, shoulders in frame and 7 percent clear padding above hair. Arms relaxed low, natural anatomy, no bottle or glass in her hands. Warm amber key light from upper left and subtle muted green fill from right, real photographic skin and fabric texture matching premium cinematic bar game character cutouts. Portrait 1024x1536. Genuine alpha transparent background. Remove the original chair, wall, beverage poster, bottle, room, all social media icons and image counter. No furniture, scenery, typography, logo, UI, border, or artificial fade at the bottom. One adult person only.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/Camila.jpeg"
+}

@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/lemon.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite, square 1024x1024 with genuine alpha transparency. Isolated realistic food garnish, entirely visible, centered with 12 percent clear padding. Close-up premium food photography under soft warm amber bar light from upper left and natural neutral fill. True edible texture and natural tiny imperfections. No plate, no glass, no drink, no background, no table, no hand, no external cast shadow, no lettering, no illustration, no icon or vector outline. One thin dehydrated yellow lemon wheel used as a cocktail garnish. Nearly frontal view with a tiny natural tilt. Translucent dried citrus membranes, wrinkled pale amber flesh, golden brown rind and gently uneven scalloped edge, unmistakably real dried lemon, not fresh orange. No other fruit.",
+  "reference": null
+}

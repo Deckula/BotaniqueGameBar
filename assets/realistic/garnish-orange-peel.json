@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/orange-peel.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite for an immersive bartender game, square 1024x1024. One isolated garnish photographed in realistic close-up with subtle warm amber bar light upper left and soft natural fill. Centered, entirely visible, generous 12 percent clear padding. Fine true food texture and moisture, realistic edible material, premium food photography. Genuine alpha transparency around the object, no background, no plate, no glass, no drink, no table, no hand, no external cast shadow, no lettering, no icon, no drawing, no vector outline. A single fresh wide orange peel twist curled in an elegant loose S spiral, naturally irregular orange zest with tiny visible oil pores and a thin cream pith underside. Three-quarter side view, long horizontally curved cocktail twist, plausible real garnish, no fruit flesh.",
+  "reference": null
+}

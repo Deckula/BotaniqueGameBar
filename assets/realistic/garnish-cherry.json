@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/cherry.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite, square 1024x1024 with genuine alpha transparency. Isolated realistic food garnish, entirely visible, centered with 12 percent clear padding. Close-up premium food photography under soft warm amber bar light from upper left and natural neutral fill. True edible texture and natural tiny imperfections. No plate, no glass, no drink, no background, no table, no hand, no external cast shadow, no lettering, no illustration, no icon or vector outline. A pair of two glossy deep burgundy Amarena cocktail cherries with their thin naturally curved stems, tiny wet syrup sheen, dark ruby translucent fruit flesh, subtle natural dimples. Side/frontal three-quarter view, connected garnish composition. No bowl, no puddle, no bright candy-red plastic appearance.",
+  "reference": null
+}

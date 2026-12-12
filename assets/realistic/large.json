@@ -1,0 +1,7 @@
+{
+  "file": "ice/large.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic transparent PNG game sprite, square 1024x1024. ONE large premium crystal-clear 50 mm whiskey ice cube, the single large 'gelão' used in a rocks glass. A nearly perfect large clear cube with softly melting beveled edges, very fine subtle internal fissures, a few tiny natural air bubbles confined near the bottom, broad optical refractive faces and realistic wet surface. Three-quarter frontal view with the top and right side visible, warm amber bar rim light upper left and very subtle cool highlights. This is clear ice, not frosty white ice, not a diamond, not acrylic. Centered full cube with 10 percent padding, true alpha transparent background and see-through center. Real high-end macro product photography. No glass, no drink, no floor, no cast shadow, no puddle, no typography, no illustration, no black/white/gray background baked into the ice.",
+  "reference": null
+}

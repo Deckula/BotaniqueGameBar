@@ -1,0 +1,86 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-11-08",
+  "assets": [
+    {
+      "key": "coffee-liqueur",
+      "name": "Licor de Café San Basile",
+      "file": "coffee-liqueur.png",
+      "reference": "../../products/Licor de Café.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG bottle sprite for the existing Botanique cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact physical product identity. Recreate the supplied San Basile Licor de Café bottle as a premium studio photograph cutout for a warm bar. Preserve the real tall slim cylindrical dark amber/brown glass body, rounded shoulders, long slender neck, long GOLD cap sleeve, exact front label composition and colors. Label: SAN BASILE at the top, LICOR DE CAFÉ in large cream and green/red lettering, rich dark red/brown and gold border, coffee cherries and green leaves, pale cream bottom panel showing 700 ML and 30% VOL. Preserve recognizable original branding, label illustration and wording; do not invent a different brand or replace the label with a generic paper band. One bottle alone, upright, front facing, full cap and base visible, centered on a portrait canvas with 5% transparent safety margins. Fine photorealistic material detail, restrained warm highlight from upper left and soft neutral fill, crisp edges, consistent with the realistic bottle sprites of a cozy cocktail bar. Remove the original pale background completely. True transparent alpha background outside the bottle. No wall, floor, white/black backdrop, checkerboard, cast shadow, glow halo, extra objects, coffee cup, decorative coffee beans outside the label, added text or watermark."
+    },
+    {
+      "key": "bitter-san-basile",
+      "name": "Bitter aromático San Basile",
+      "file": "bitter-san-basile.png",
+      "reference": "../../products/Bitter.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. This is a very small 150 ml San Basile aromatic bitters bottle, dark nearly black liquid, slim dark glass body and distinctive bright YELLOW flip-top cap. Label dark green with pale mint lettering BITTER AROMÁTICO, Nº 01, Especiarias, 150 ml. Preserve its compact shape; do not create an Angostura paper sleeve or a large whisky bottle."
+    },
+    {
+      "key": "tequila-el-jimador",
+      "name": "Tequila El Jimador",
+      "file": "tequila-el-jimador.png",
+      "reference": "../../products/Tequila El Jimador.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact tall rectangular clear-glass El Jimador Tequila silver/blanco bottle, black cap, angular shoulders, embossed agave harvester drawing in the upper glass, white lower label with black el Jimador lettering and turquoise-blue horizontal band. Preserve the tall slim geometry and long neck."
+    },
+    {
+      "key": "syrup-cranberry",
+      "name": "Xarope de Cranberry",
+      "file": "syrup-cranberry.png",
+      "reference": "../../products/Xarope de Cramberry.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact Fabbri MIXYBAR CRANBERRY syrup bottle from the reference: tall distinctive sculpted hourglass glass body, dark ruby-red syrup, blue cap, white Fabbri label and cranberry fruit illustration. Preserve its long narrow silhouette."
+    },
+    {
+      "key": "sparkling-water",
+      "name": "Água com gás Fonte Life",
+      "file": "sparkling-water.png",
+      "reference": "../../products/Água com Gás.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact small clear PET 510 ml Fonte Life sparkling water bottle, yellow screw cap, short narrow neck, rounded shoulders, waisted/ribbed body, light blue transparent water and black Fonte Life label. It must look like a SMALL WATER BOTTLE, not a spirits bottle. Empty background and clear plastic should remain transparent where appropriate."
+    },
+    {
+      "key": "vermouth-rosso",
+      "name": "Vermouth Rosso Cinzano",
+      "file": "vermouth-rosso.png",
+      "reference": "../../products/Vermouth Rosso.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact Cinzano Rosso vermouth bottle: dark brown glass with long neck and rounded shoulders, red metal cap, large diagonal dark blue and red CINZANO Rosso label, cream lower band. Preserve its recognizable label geometry and full tall bottle."
+    },
+    {
+      "key": "cachaca-giuseppe",
+      "name": "Cachaça Giuseppe",
+      "file": "cachaca-giuseppe.png",
+      "reference": "../../products/Cachaça Giuseppe.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact clear-glass Giuseppe cachaça de alambique 700 ml bottle from reference: tall slim cylindrical body, long narrow neck, silver screw cap, large pale silver-white label with dark blue GIUSEPPE lettering and decorative gray borders, transparent colorless spirit."
+    },
+    {
+      "key": "orange-liqueur",
+      "name": "Licor de Laranja San Basile",
+      "file": "orange-liqueur.png",
+      "reference": "../../products/Licor de Laranja.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact San Basile TRIPLE SEC orange liqueur 700 ml bottle, transparent clear cylindrical slim body and long neck, black cap and large black label, orange/gold TRIPLE SEC lettering, stylized orange cocktail glass illustration, 700 ml and 40% vol. Preserve recognizable reference label and geometry."
+    },
+    {
+      "key": "espresso-cup",
+      "name": "Café Espresso · xícara",
+      "file": "espresso-cup.png",
+      "reference": "../../products/Café Espresso.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Landscape or square composition. Exact SMALL transparent glass espresso cup in reference, rounded curved bowl, thick clear glass base, single transparent loop handle on the LEFT, filled with dark espresso and fine golden crema on top. The complete cup and left handle must be visible. No saucer, no spoon, no extra objects, no steam, no bottle. Preserve the brown liquid and golden crema and genuine transparent glass handle."
+    },
+    {
+      "key": "syrup-melon",
+      "name": "Xarope de Melão",
+      "file": "syrup-melon.png",
+      "reference": "../../products/Xarope de Melão.png",
+      "in_game": true,
+      "prompt_base": "Use case: precise-object-edit. Asset type: realistic transparent PNG sprite for an existing cocktail bar game. Input image 1 is the EDIT TARGET and sole reference for the exact product identity. Recreate this exact physical product as a high quality studio photograph cutout for a warm bar. Preserve its real silhouette, material, proportions, cap, distinctive label artwork, recognizable branding, wording and colors. Do not replace it with a generic bottle or redesign the label. Remove the original white background or photographed surroundings. One item alone, complete and upright, front facing, centered with a small 5% transparent safety margin. True transparent alpha background, no wall, no floor, no checkerboard, no cast shadow or halo outside the object, no other items, no added text. Subtle warm highlights from upper left, clean neutral fill, restrained realistic reflections, crisp edges. Portrait composition. Exact Fabbri MIXYBAR MELONE / MELON syrup bottle from the reference: tall distinctive sculpted hourglass glass body, golden yellow-orange syrup, blue cap, white Fabbri label and melon fruit illustration. Preserve its long narrow silhouette."
+    }
+  ]
+}

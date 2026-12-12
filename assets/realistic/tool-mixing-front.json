@@ -1,0 +1,8 @@
+{
+  "file": "tools/mixing-front.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-11-15",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the exact alignment reference of an empty crystal mixing glass. Create ONLY its FRONT REFLECTION OVERLAY in transparent PNG. Preserve the exact 1024x1536 canvas, size, position, rim, pouring spout and full silhouette coordinates. Remove the rear wall and rear rim; retain the front semicircle of mouth, front sidewall highlights, subtle photographic diamond-cut facets on the lower front, and a slim front arc of the thick base. Keep the center genuinely transparent so colored liquid and realistic ice can be composited beneath. The mostly empty overlay must have no white or cloudy fill and no baked-in background inside the glass. Real photographic crystal glints with restrained warm amber/cool highlights, not drawn outlines, not a vector icon. No spoon, no drink, no ice, no garnish, no table, no scenery, no text or logo. Do not move, crop, zoom, reshape or recenter the glass.",
+  "reference": "C:/Users/Deivid/Desktop/Botanique Game Bar/Botanique Game Bar/assets/realistic/tools/mixing-back.png"
+}

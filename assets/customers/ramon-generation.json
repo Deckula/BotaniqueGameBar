@@ -1,0 +1,33 @@
+{
+  "file": "ramon-v2.png",
+  "generator": "Built-in image_gen.imagegen",
+  "created": "2026-12-06",
+  "revision": 2,
+  "transparent_background": true,
+  "prompt": "Use case: identity-preserve. Asset type: corrected photographic transparent portrait sprite of Ramon for the existing Botanique bartender game. ALL FOUR INPUT IMAGES show the same adult man, Ramon; use them together to faithfully reconstruct HIS specific face. Images 1 and 3 are the frontal identity references, giving his actual face width, brow, eyes, jaw and beard silhouette. Images 2 and 4 are the sharper three-quarter/profile identity references, giving his distinctive nose projection, cheek plane, ear shape and sharply groomed beard outline. The previous game portrait was rejected for poor likeness: likeness to THESE FOUR photographs is the main requirement, above stylization or prettification. Do not invent a generic handsome bearded man. Preserve the real facial proportions seen in the references: rather long straight projecting nose with a natural rounded tip; dark, fairly narrow and slightly hooded eyes; natural relatively straight eyebrows; slimmer cheek planes rather than round smiling cheeks; defined angular jaw and dense dark short beard, with the clean high diagonal cheek edge and more squared chin shape seen in the profile views; natural dark moustache and lip proportions; realistic ears and short hair under the cap. Do not broaden his face, enlarge his eyes, change his nose into a small button nose, add a rounded fluffy beard, lighten the beard, or create a broad grin. Keep a calm attentive neutral expression, relaxed closed mouth, just a very restrained friendly expression, so his likeness is not changed by smiling. Keep his plain black/charcoal baseball cap with curved visor, black crew-neck short-sleeve T-shirt, sturdy natural build and dark wristwatch. Remove the cap logos and clip microphone. Present him seated, looking toward the bartender, head turned only slightly toward camera-left as in the reference angles, entire cap and shoulders visible, head and torso down to waist, relaxed arms low with hands near lap. Portrait canvas 1024x1536, 7 percent clear padding above cap. Match the game's realistic photographic character cutouts with restrained warm bar illumination and subtle green fill while preserving natural light skin and genuinely DARK beard color; avoid strong orange cinematic color grading and beauty retouching. Actual alpha transparency outside his silhouette, with natural clean hair and cap edges. Remove ALL source social media UI, phone bars, captions, typography, copper still, table, plants, wall lettering, bottles and background. No scenery, no drink, no foreground props, no other people, no text, no logo, no border, no artificial bottom fade. Use the facial evidence in the four photos rather than interpreting their captions. One man only.",
+  "reference": "Ramon.jpeg",
+  "references": [
+    {
+      "file": "assets/customers/references/ramon-frontal-01.jpeg",
+      "source_filename": "WhatsApp Image 2026-12-06 at 15.51.06.jpeg",
+      "role": "Vista frontal para proporções do rosto"
+    },
+    {
+      "file": "assets/customers/references/ramon-perfil-01.jpeg",
+      "source_filename": "WhatsApp Image 2026-12-06 at 15.50.53.jpeg",
+      "role": "Vista de perfil para nariz, mandíbula e barba"
+    },
+    {
+      "file": "assets/customers/references/ramon-frontal-02.jpeg",
+      "source_filename": "WhatsApp Image 2026-12-06 at 15.50.54.jpeg",
+      "role": "Segunda vista frontal para conferir as feições"
+    },
+    {
+      "file": "assets/customers/references/ramon-perfil-02.jpeg",
+      "source_filename": "WhatsApp Image 2026-12-06 at 15.45.13.jpeg",
+      "role": "Referência inicial de perfil"
+    }
+  ],
+  "previous_file": "ramon.png",
+  "previous_generation": "ramon-generation-v1.json"
+}

@@ -1,0 +1,7 @@
+{
+  "file": "garnishes/orange.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "prompt": "Use case: product-mockup. Asset type: photorealistic cocktail garnish PNG sprite for an immersive bartender game, square 1024x1024. One isolated garnish photographed in realistic close-up with subtle warm amber bar light upper left and soft natural fill. Centered, entirely visible, generous 12 percent clear padding. Fine true food texture and moisture, realistic edible material, premium food photography. Genuine alpha transparency around the object, no background, no plate, no glass, no drink, no table, no hand, no external cast shadow, no lettering, no icon, no drawing, no vector outline. A single fresh orange wheel slice, near frontal view with a tiny natural tilt, vivid orange rind with visible pores, translucent juicy citrus vesicles, thin pale pith and realistic segment membranes. Small slit at bottom so it could sit on a cocktail rim. Not dried, not a perfectly vector-symmetric orange.",
+  "reference": null
+}
