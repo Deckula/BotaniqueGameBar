@@ -1,5 +1,7 @@
 # Botanique · Game Bar
 
+**Jogar online:** [Botanique Game Bar](https://deckula.github.io/BotaniqueGameBar/index.html). A publicação usa GitHub Pages a partir da raiz da branch `main`; `.nojekyll` mantém os arquivos estáticos sem processamento pelo Jekyll.
+
 Abra **index.html** no Chrome, Edge ou Firefox. O jogo funciona sem servidor, internet ou instalação. Mantenha os arquivos JavaScript, CSS e a pasta `assets` junto do HTML.
 
 As 28 receitas, as cores de identificação das garrafas e 26 fotos foram extraídas de `Guia_Drinks_Bar.html`. A caipirinha e o preparo do Moscow Mule foram atualizados conforme as orientações do usuário. O guia original não está nesta distribuição e não é necessário para jogar. Os clientes podem pedir qualquer clássico ou autoral; o seletor fica disponível no modo opcional **Praticar**.
