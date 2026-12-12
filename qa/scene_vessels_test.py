@@ -25,6 +25,30 @@ def main():
             const r=e.getBoundingClientRect();return !e.hidden&&r.width>30&&r.height>30&&r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight;
           });
         })()''')
+    def supported(stage):
+        return c.evaluate('''(()=>{
+          const layout=document.querySelector('.layout'),bench=layout.querySelector('.workbench');
+          const visible=[...bench.querySelectorAll('#glass-object,.idle-vessel,#tool-object,#jigger-touch,#bottle-rest')]
+            .filter(e=>e.getBoundingClientRect().height>0);
+          const feet=visible.map(e=>{
+            const svg=e.querySelector('svg.glassware');
+            if(svg){
+              const back=svg.querySelector('.glass-png-back'),art=BAR_RASTER.glasses[svg.dataset.glassType].back;
+              const y=back.y.baseVal.value+back.height.baseVal.value*art.bounds[3]/art.height;
+              return new DOMPoint(65,y).matrixTransform(svg.getScreenCTM()).y;
+            }
+            const photo=e.querySelector('.bottle-photo');
+            if(photo)return photo.getBoundingClientRect().bottom;
+            const img=e.querySelector('.shaker-body,.real-jigger img'),r=img.getBoundingClientRect();
+            const key=img.getAttribute('src').split('/').pop().replace('.png',''),art=BAR_TOOL_ART[key];
+            const scale=Math.min(r.width/art.width,r.height/art.height);
+            return r.top+(r.height-art.height*scale)/2+art.bounds[3]*scale;
+          });
+          const lowest=Math.max(...feet),highest=Math.min(...feet),gap=bench.getBoundingClientRect().bottom-lowest;
+          return layout.dataset.focus===EXPECTED_STAGE
+            && visible.some(e=>e.id==='jigger-touch')===(EXPECTED_STAGE==='measure')
+            && feet.length>=3 && lowest-highest<2 && gap>8 && gap<40;
+        })()'''.replace('EXPECTED_STAGE',json.dumps(stage)))
     try:
         for _ in range(70):
             try:
@@ -41,12 +65,14 @@ def main():
         c.evaluate('document.getElementById("recipe-picker").value="0";document.getElementById("recipe-picker").dispatchEvent(new Event("change"))')
         check('There is no tool selection menu',c.evaluate('!document.querySelector(".tool-choices")'))
         check('All three vessels are visible before starting',visible())
+        check('The glass, shaker and mixing glass rest on the mat during setup',supported('setup'))
         c.click('[data-glass=coupe]');c.click('#stage-next')
         for width,height in [(1280,720),(768,844),(390,844),(320,844)]:
             c.call('Emulation.setDeviceMetricsOverride',width=width,height=height,deviceScaleFactor=1,mobile=width<700)
             time.sleep(.25)
             check('All three physical recipients fit at '+str(width)+'px',visible())
             check('There is no horizontal overflow at '+str(width)+'px',c.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+            check('Recipient and jigger bases meet the mat at '+str(width)+'px',supported('measure'))
             c.screenshot('scene-vessels-'+str(width)+'.png')
         c.call('Emulation.setDeviceMetricsOverride',width=1280,height=720,deviceScaleFactor=1,mobile=False)
         c.click('[data-bottle="Gin Verve"]');drag(c,'#bottle-rest','#jigger-touch',hold=.3)
@@ -58,6 +84,13 @@ def main():
         check('The shaker and serving glass remain empty',c.evaluate('Number(document.querySelector("[data-vessel=shaker]").dataset.volume)===0&&Number(document.getElementById("glass-object").dataset.volume)===0'))
         check('The lid stays available while using either utensil',c.evaluate('!document.getElementById("lid-object").hidden'))
         check('No recipient has a selected-mode indicator',c.evaluate('!document.querySelector(".vessel-active")&&!document.querySelector(".workbench [data-tool][aria-pressed]")'))
+        check('Changing the active utensil keeps the visible bases aligned',supported('measure'))
+        c.click('#stage-next');c.click('#toggle-lid')
+        check('Mixing keeps the closed shaker supported and hides the jigger',supported('mix'))
+        c.click('#toggle-lid');c.click('#finish-mix')
+        check('Straining keeps the vessels in the same row at the mat',supported('strain'))
+        c.click('#stage-next')
+        check('The final drink and utensils stay supported through service',supported('finish'))
         check('No runtime exceptions',not c.exceptions)
         report['passed']=True
     except Exception as error:

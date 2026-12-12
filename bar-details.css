@@ -107,16 +107,47 @@
 @media(prefers-reduced-motion:reduce){
   .natural-controls .bottle-cluster .stock-item .bottle-sprite,.natural-controls .bottle-cluster .stock-item .item-name{transition:none}
 }
-/* Os recipientes têm lugares próprios na bancada; a escolha é no objeto. */
-.natural-controls .layout .workbench{grid-template-columns:repeat(3,minmax(0,1fr));inset-inline:3%;gap:8px}
-.natural-controls .layout[data-focus=measure] .workbench{grid-template-columns:1fr 1fr 1fr .75fr}
+/* A base visível dos objetos e o tapete acompanham a mesma fileira. */
+.natural-controls .layout .workbench{
+  --bench-foot:8px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-rows:minmax(0,1fr);
+  inset-inline:3%;
+  gap:8px;
+}
 .natural-controls .layout .workbench>.vessel-station,.natural-controls .layout .workbench>.glass-station{display:flex}
 .natural-controls .layout .workbench>.vessel-station{position:relative;--utensil-width:152px;--utensil-height:210px;min-width:0;align-items:center}
-.natural-controls .layout .workbench>.glass-station{min-width:0}
-.natural-controls .layout .vessel-station .idle-vessel{position:absolute;bottom:29px;width:var(--utensil-width);height:var(--utensil-height);min-height:0;padding:0;margin:0;border:0;background:none;touch-action:manipulation;cursor:pointer;overflow:visible}
+.natural-controls .layout .workbench>.station{min-width:0;padding:0}
+.natural-controls .layout .glass-station{align-items:center}
+.natural-controls .layout .glass-station #glass-object{
+  position:absolute;
+  bottom:var(--bench-foot);
+  max-width:100%;
+  max-height:calc(100% - var(--bench-foot));
+}
+.natural-controls .layout .glass-station #glass-object::before{content:none}
+.natural-controls .layout .vessel-station :is(.idle-vessel,.tool-assembly){
+  position:absolute;
+  left:50%;
+  bottom:var(--bench-foot);
+  translate:-50% 0;
+  width:min(100%,var(--utensil-width));
+  height:min(calc(100% - var(--bench-foot)),var(--utensil-height));
+  min-height:0;
+}
+.natural-controls .layout .vessel-station .idle-vessel{padding:0;margin:0;border:0;background:none;overflow:visible}
 .natural-controls .layout .vessel-station .idle-vessel[hidden],.natural-controls #gesture-zone[hidden]{display:none}
-.natural-controls .layout .vessel-station .gesture-zone{width:100%;max-width:none}
-.vessel-name{position:absolute;bottom:3px;left:0;right:0;font-size:10px;line-height:1.4;color:#d1c4a4;text-align:center;pointer-events:none}
+.natural-controls .layout .vessel-station .gesture-zone{position:absolute;inset:0;width:100%;height:100%;max-width:none;padding:0}
+.vessel-name,.natural-controls .layout .glass-station #glass-caption{
+  position:absolute;
+  top:calc(100% - var(--bench-foot) + 5px);
+  bottom:auto;
+  margin:0;
+  pointer-events:none;
+  white-space:nowrap;
+}
+.natural-controls .layout .glass-station #glass-caption{max-width:calc(100% - 4px);overflow:hidden;text-overflow:ellipsis}
+.vessel-name{left:0;right:0;font-size:10px;line-height:1.4;color:#d1c4a4;text-align:center}
 .vessel-amount{display:inline-block;margin-left:6px;color:#f0d3a0;font-size:9px}
 .natural-controls .layout .vessel-station .idle-vessel{cursor:grab;touch-action:none}
 .natural-controls .layout .vessel-station .idle-vessel:is(:hover,:focus-visible){filter:brightness(1.1)}
@@ -132,14 +163,13 @@
   .natural-controls .layout .workbench>.glass-station .scene-object{width:95px;height:160px}
 }
 @media(max-width:760px){
-  .natural-controls .layout .workbench{inset-inline:0;gap:0;padding-inline:0}
+  .natural-controls .layout .workbench{--bench-foot:3px;inset-inline:0;gap:0;padding-inline:0}
   .natural-controls .layout .workbench>.vessel-station{--utensil-width:96px;--utensil-height:151px}
   .natural-controls .layout[data-focus=measure] .workbench>.vessel-station{--utensil-width:83px;--utensil-height:130px}
   .natural-controls .layout .workbench>.glass-station .scene-object{width:82px;height:132px}
   .natural-controls .layout[data-focus=measure] .workbench>.glass-station .scene-object{width:76px;height:118px}
-  .natural-controls .layout .vessel-station .idle-vessel{bottom:22px}
   .natural-controls .layout .workbench>.jigger-station #jigger-art{width:48px;height:78px}
-  .natural-controls .layout .vessel-name{font-size:8px;bottom:1px}
+  .natural-controls .layout .vessel-name{font-size:8px}
   .natural-controls .layout .vessel-station .spoon-object{width:30px;height:164px;left:calc(50% - 15px);bottom:43px}
   .natural-controls .layout .vessel-station .stir-minigame{width:175px;font-size:9px}
 }
@@ -150,7 +180,20 @@
 
 /* Garrafa selecionada e dosador apoiados no mesmo plano da bancada. */
 .natural-controls .layout[data-focus=measure] .workbench{grid-template-columns:1fr 1fr 1fr 1.15fr}
-.natural-controls .layout .workbench>.jigger-station{--rest-bottle-height:238px;--rest-bottle-width:82px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:end;justify-items:center;column-gap:8px;min-width:0;padding-top:0}
+.natural-controls .layout .workbench>.jigger-station{
+  --rest-bottle-height:238px;
+  --rest-bottle-width:82px;
+  display:none;
+}
+.natural-controls .layout[data-focus=measure] .workbench>.jigger-station{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-rows:minmax(0,1fr);
+  align-items:end;
+  justify-items:center;
+  column-gap:8px;
+  padding-bottom:var(--bench-foot);
+}
 .natural-controls .layout .jigger-station #jigger-touch{grid-column:2;grid-row:1;align-self:end;flex:none;height:auto;margin:0}
 .natural-controls .layout .jigger-station .bottle-rest{grid-column:1;grid-row:1;align-self:end;justify-self:center;position:relative;left:auto;bottom:auto;width:var(--rest-bottle-width);max-width:100%;height:min(var(--rest-bottle-height),100%);transform:none}
 .natural-controls .layout .bottle-rest .bottle-sprite{width:100%;height:100%}
@@ -164,7 +207,8 @@
 }
 @media(max-width:760px){
   .natural-controls .layout[data-focus=measure] .workbench{grid-template-columns:1fr 1fr 1fr 1.45fr}
-  .natural-controls .layout .workbench>.jigger-station{--rest-bottle-height:148px;--rest-bottle-width:46px;column-gap:6px;padding-top:0}
+  .natural-controls .layout[data-focus=measure] .workbench>.jigger-station{column-gap:6px}
+  .natural-controls .layout .workbench>.jigger-station{--rest-bottle-height:148px;--rest-bottle-width:46px}
   .natural-controls .layout .jigger-station #jigger-caption{font-size:7px;line-height:1.2;bottom:-12px;padding:1px 2px}
   .natural-controls .layout .jigger-station .held-bottle{left:calc(75% - 68px)}
   .natural-controls .layout[data-focus=measure] .jigger-station #jigger-caption{visibility:hidden}
@@ -174,3 +218,29 @@
   .natural-controls .layout[data-focus=measure] .hands-hud small{display:none}
   .natural-controls .layout[data-focus=measure] .hands-meter{grid-column:1/-1;min-width:0;height:2px;margin:0}
 }
+
+/* Compensa a margem transparente de cada PNG sem deslocar sua área de interação. */
+.natural-controls .workbench :is(.real-shaker,.real-jigger){container-type:size}
+.natural-controls .workbench :is(.shaker-body,.real-jigger>img,.real-jigger>svg){
+  translate:0 calc(50cqh - min(100cqh,150cqw) * var(--base-from-center));
+}
+.natural-controls .workbench :is(.real-tool,.real-jigger),
+.natural-controls .workbench #glass-object svg.glassware{filter:none}
+.natural-controls .workbench .glassware .glass-contact-shadow{opacity:.55}
+.natural-controls .workbench :is(.real-shaker,.real-jigger,.bottle-rest,.lid-object.lid-open)::before{
+  content:'';
+  position:absolute;
+  left:50%;
+  bottom:-4px;
+  translate:-50% 0;
+  width:42%;
+  height:8px;
+  background:radial-gradient(ellipse,#000b 14%,#0006 45%,transparent 73%);
+  pointer-events:none;
+}
+.natural-controls .workbench .lid-object.lid-open{
+  overflow:visible;
+  transform:none;
+  filter:none;
+}
+.lid-object>img,.hand-ghost.lid>img{position:absolute;inset:0 auto auto 0;max-width:none;transform-origin:0 0}

@@ -180,19 +180,21 @@
     return `<svg class="bottle-liquid" viewBox="${x} ${y} ${right-x} ${bottom-y}" aria-hidden="true" data-content="${esc(p.name)}" data-liquid-color="${p.color}"><defs><clipPath id="${id}-inside"><path d="M452 332H564L570 526Q573 551 613 581Q661 612 662 658V1377Q658 1408 510 1408Q361 1408 357 1377V658Q358 612 406 581Q444 551 446 526Z"/></clipPath><linearGradient id="${id}-color"><stop stop-color="${f.deep}"/><stop offset=".28" stop-color="${f.color}"/><stop offset=".48" stop-color="${f.light}"/><stop offset=".7" stop-color="${f.color}"/><stop offset="1" stop-color="${f.deep}"/></linearGradient></defs><g clip-path="url(#${id}-inside)" opacity="${f.opacity}"><path d="M350 552Q510 558 670 552V1410H350Z" fill="url(#${id}-color)"/><ellipse cx="510" cy="552" rx="76" ry="4" fill="${f.light}" opacity=".75"/></g><image class="bottle-glass-front" href="${esc(src)}" x="0" y="0" width="${geometry.width}" height="${geometry.height}"/></svg>`;
   }
   function glassGarnishes(options) {return BarGlassware.garnishes(options);}
-  function glassArt(type='low',{filled=false,ice=false,chilled=false,garnishes=[],contents=filled?game?.vessel('glass').amounts||{}:{},muddles=game?.vessel('glass').muddles||0}={}) {
+  function glassArt(type='low',{filled=false,ice=false,chilled=false,garnishes=[],contents=filled?game?.vessel('glass').amounts||{}:{},muddles=game?.vessel('glass').muddles||0,onBench=false}={}) {
     const total=Object.entries(contents).reduce((sum,[name,q])=>sum+(game.unit(name)==='ml'?q:0),0);
-    return BarGlassware.render(type,{id:'glass'+uid++,filled,total,capacity:game?.capacity||240,ice,large:!!game?.largeIce,chilled,amounts:contents,muddles},geometry=>glassGarnishes({...geometry,garnishes}));
+    return BarGlassware.render(type,{id:'glass'+uid++,filled,total,capacity:game?.capacity||240,ice,large:!!game?.largeIce,chilled,amounts:contents,muddles,onBench},geometry=>glassGarnishes({...geometry,garnishes}));
   }
   function toolArt(type=game.tool,empty=false) {
     if(type==='glass')return glassArt(game.glass||'low',{filled:game.total>0,ice:game.glassIce,garnishes:game.garnishes});
     const state=game.vessel(type),total=game.vesselTotal(type);
-    if(type==='mixing')return `<span class="real-tool real-mixing">${BarGlassware.render('mixing',{id:'mixing'+uid++,filled:total>0,total,capacity:500,ice:state.prepIce,amounts:state.amounts,muddles:state.muddles})}</span>`;
-    return `<span class="real-tool real-shaker ${state.closed?'closed':'open'}"><img class="shaker-body" src="assets/realistic/tools/${state.closed?'shaker-closed':'shaker-open'}.png" alt="" draggable="false"><img class="shaker-cap" src="assets/realistic/tools/shaker-lid.png" alt="" draggable="false"></span>`;
+    if(type==='mixing')return `<span class="real-tool real-mixing">${BarGlassware.render('mixing',{id:'mixing'+uid++,filled:total>0,total,capacity:500,ice:state.prepIce,amounts:state.amounts,muddles:state.muddles,onBench:true})}</span>`;
+    const art=BAR_TOOL_ART[state.closed?'shaker-closed':'shaker-open'];
+    return `<span class="real-tool real-shaker ${state.closed?'closed':'open'}" style="--base-from-center:${art.bounds[3]/art.height-.5}"><img class="shaker-body" src="assets/realistic/${art.file}" alt="" draggable="false"></span>`;
   }
   function jiggerArt() {
     const id='dose'+uid++,f=BarGlassware.fluid(jiggerAmounts),rx=jiggerSize===30?23:40;
-    return `<span class="real-jigger"><img src="assets/realistic/tools/jigger-${jiggerSize}.png" alt="" draggable="false">${svg(`<defs><clipPath id="${id}-clip"><ellipse cx="65" cy="21" rx="${rx}" ry="5"/></clipPath><linearGradient id="${id}-fluid" x1="0" y1="0" x2="0" y2="1"><stop class="jigger-fluid-stop light" stop-color="${f.light}"/><stop class="jigger-fluid-stop color" offset=".3" stop-color="${f.color}"/><stop class="jigger-fluid-stop deep" offset="1" stop-color="${f.deep}"/></linearGradient></defs><g clip-path="url(#${id}-clip)"><rect id="jigger-liquid" class="jigger-liquid-real" x="15" y="27" width="100" height="0" fill="url(#${id}-fluid)" opacity=".85"/><ellipse id="jigger-surface" cx="65" cy="26" rx="${rx-1}" ry="2" fill="${f.light}" opacity="0"/></g><path class="pour-stream" d="M65 -35V20" stroke="#e2efd7" stroke-width="2" stroke-linecap="round"/>`)}</span>`;
+    const art=BAR_TOOL_ART['jigger-'+jiggerSize];
+    return `<span class="real-jigger" style="--base-from-center:${art.bounds[3]/art.height-.5}"><img src="assets/realistic/${art.file}" alt="" draggable="false">${svg(`<defs><clipPath id="${id}-clip"><ellipse cx="65" cy="21" rx="${rx}" ry="5"/></clipPath><linearGradient id="${id}-fluid" x1="0" y1="0" x2="0" y2="1"><stop class="jigger-fluid-stop light" stop-color="${f.light}"/><stop class="jigger-fluid-stop color" offset=".3" stop-color="${f.color}"/><stop class="jigger-fluid-stop deep" offset="1" stop-color="${f.deep}"/></linearGradient></defs><g clip-path="url(#${id}-clip)"><rect id="jigger-liquid" class="jigger-liquid-real" x="15" y="27" width="100" height="0" fill="url(#${id}-fluid)" opacity=".85"/><ellipse id="jigger-surface" cx="65" cy="26" rx="${rx-1}" ry="2" fill="${f.light}" opacity="0"/></g><path class="pour-stream" d="M65 -35V20" stroke="#e2efd7" stroke-width="2" stroke-linecap="round"/>`)}</span>`;
   }
   function garnishArt(id) {return BarGlassware.garnishIcon(id);}
   function renderStock() {
@@ -239,7 +241,7 @@
   function renderScene() {
     document.querySelector('.layout').dataset.tool=game.tool;
     delete document.querySelector('.layout').dataset.canChooseTool;
-    $('glass-object').innerHTML=glassArt(game.glass||'low',{filled:game.vesselTotal('glass')>0,ice:game.glassIce,chilled:game.chilled,garnishes:game.garnishes,contents:game.vessel('glass').amounts});
+    $('glass-object').innerHTML=glassArt(game.glass||'low',{filled:game.vesselTotal('glass')>0,ice:game.glassIce,chilled:game.chilled,garnishes:game.garnishes,contents:game.vessel('glass').amounts,onBench:true});
     $('glass-object').style.opacity=game.glass?'1':'.3';
     $('glass-object').dataset.volume=String(game.vesselTotal('glass'));
     $('glass-object').setAttribute('aria-label',game.glass?GLASSES.find(g=>g.id===game.glass).name+(game.garnishes.length?' com '+game.garnishes.map(id=>GARNISHES.find(g=>g.id===id).name).join(', '):' sem guarnição'):'Escolher copo');
@@ -470,7 +472,7 @@
       updateJigger();updateMeters();
       if(pour.direct){
         const holder=$('glass-object');
-        if(!holder.querySelector('.glass-liquid'))holder.innerHTML=glassArt(game.glass,{filled:true,ice:game.glassIce,chilled:game.chilled,garnishes:game.garnishes});
+        if(!holder.querySelector('.glass-liquid'))holder.innerHTML=glassArt(game.glass,{filled:true,ice:game.glassIce,chilled:game.chilled,garnishes:game.garnishes,onBench:true});
         BarGlassware.update(holder,{total:game.total,capacity:game.capacity,ice:game.glassIce,large:game.largeIce,amounts:game.amounts});
       }
     }

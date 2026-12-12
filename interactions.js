@@ -20,9 +20,15 @@
     let drag=null,lastGame=null,lastTool=null,spoonPlaced=false,muddlerPlaced=false,strainerPlaced=false,sievePlaced=false,suppressClickUntil=0,ghostSerial=0;
     let shakeX=0,shakeY=0,shakeAngle=0,poseX=0,poseY=0,poseAngle=0,spoonAngle=0,spoonPose=0,spoonMotion=0,spoonRadius=12,lastHud=0,transferring=false,stirTurns=0,stirCredit=0;
     const state=()=>hooks.state(),tool=$('tool-object'),glass=$('glass-object'),jigger=$('jigger-touch');
+    const shakerBay=document.querySelector('[data-vessel=shaker]');
+    const lidArt=BAR_TOOL_ART['shaker-lid'];
+    const [lidLeft,lidTop,lidRight,lidBottom]=lidArt.bounds;
+    const lidWidth=lidRight-lidLeft,lidHeight=lidBottom-lidTop;
     const assembly=document.createElement('div');assembly.id='tool-assembly';assembly.className='tool-assembly';tool.before(assembly);assembly.append(tool);
-    const fitLid=()=>{const zone=$('gesture-zone');zone.style.setProperty('--lid-width',assembly.offsetWidth+'px');zone.style.setProperty('--lid-height',assembly.offsetHeight+'px');};
-    const assemblySize=new ResizeObserver(fitLid);assemblySize.observe(assembly);fitLid();
+    function resetShakerPose(){
+      shakeX=shakeY=shakeAngle=poseX=poseY=poseAngle=0;
+      assembly.style.removeProperty('transform');
+    }
     const tray=document.createElement('div');tray.className='hands-tray';tray.setAttribute('aria-label','Utensílios para pegar e arrastar');
     tray.innerHTML=[['ice','Gelo'],['big-ice','Gelão'],['spoon','Bailarina'],['lime','Limão'],['sugar','Açúcar'],['muddler','Macerador'],['strainer','Strainer'],['sieve','Peneira'],['salt','Sal']].map(([id,name])=>`<button class="hand-prop" data-prop="${id}" aria-label="Arrastar ${name.toLowerCase()}" title="${name} · arraste para usar">${propArt(id)}<span>${name}</span></button>`).join('');
     document.querySelector('.bar-panel').append(tray);
@@ -48,15 +54,47 @@
       spoon.style.left=(bowl.x-p.x-spoon.offsetWidth/2)+'px';spoon.style.top=(bowl.y-p.y-spoon.offsetHeight*.936)+'px';spoon.style.bottom='auto';
       spoonRadius=clamp(r.width*.1,7,18);
     }
+    function sizeLid(element,scale,sideways=false){
+      const width=(sideways?lidHeight:lidWidth)*scale;
+      const height=(sideways?lidWidth:lidHeight)*scale;
+      Object.assign(element.style,{width:width+'px',height:height+'px'});
+      const transform=sideways
+        ? `translate(${-lidTop*scale}px,${lidRight*scale}px) rotate(-90deg)`
+        : `translate(${-lidLeft*scale}px,${-lidTop*scale}px)`;
+      Object.assign(element.querySelector('img').style,{
+        width:lidArt.width*scale+'px',
+        height:lidArt.height*scale+'px',
+        transform
+      });
+      return width;
+    }
     function positionLid(){
       if(lid.hidden)return;
-      const g=state().game,closed=g.vessel('shaker').closed,attached=g.tool==='shaker'&&!g.served&&closed,source=vesselObject('shaker'),bay=document.querySelector('[data-vessel=shaker]'),parent=attached?assembly:bay;
+      const closed=state().game.vessel('shaker').closed;
+      const source=vesselObject('shaker');
+      const attached=closed&&source===tool;
+      const parent=attached?assembly:shakerBay;
       if(lid.parentElement!==parent)parent.append(lid);
-      const r=source.getBoundingClientRect(),p=parent.getBoundingClientRect(),w=source.offsetWidth,h=source.offsetHeight;
-      Object.assign(lid.style,{left:(attached?0:r.left-p.left-(closed?0:w*.43))+'px',top:(attached?0:closed?r.top-p.top:r.bottom-p.top-h*.38-4)+'px',bottom:'auto',width:w+'px',height:h*.38+'px'});
-      Object.assign(lid.querySelector('img').style,{width:w+'px',height:h+'px',visibility:closed?'hidden':'visible'});
+      const w=source.offsetWidth,h=source.offsetHeight;
+      const scale=Math.min(w/lidArt.width,h/lidArt.height);
+      if(!scale)return;
+      lid.querySelector('img').style.visibility=closed?'hidden':'visible';
+      if(closed){
+        sizeLid(lid,scale);
+        const body=BAR_TOOL_ART['shaker-closed'];
+        const left=(attached?w:parent.clientWidth)/2+(lidLeft-body.width/2)*scale;
+        const top=(attached?0:source.offsetTop)+h-(body.bounds[3]-lidTop)*scale;
+        Object.assign(lid.style,{left:left+'px',top:top+'px',bottom:'auto'});
+        return;
+      }
+      const body=BAR_TOOL_ART['shaker-open'];
+      const bodyWidth=(body.bounds[2]-body.bounds[0])*scale;
+      const width=sizeLid(lid,scale*(shakerBay.clientWidth<95?.86:1),true);
+      const left=(shakerBay.clientWidth-bodyWidth)/2-width-4;
+      Object.assign(lid.style,{left:left+'px',top:'auto',bottom:'var(--bench-foot)'});
     }
-    const stirSize=new ResizeObserver(()=>{positionOrbit();positionSpoon();positionLid();});stirSize.observe(glass);stirSize.observe(tool);
+    const stirSize=new ResizeObserver(()=>{positionOrbit();positionSpoon();positionLid();positionStrainers();});
+    for(const element of [glass,tool,shakerBay,$('shaker-rest')])stirSize.observe(element);
     function updateStirGuide(){
       const g=state().game;if(stirGuide.hidden)return;
       const sweep=drag?.kind==='stir'?drag.sweep:0;
@@ -67,6 +105,26 @@
     }
     const strainer=document.createElement('div');strainer.className='placed-strainer';strainer.innerHTML=propArt('strainer');strainer.setAttribute('aria-hidden','true');$('gesture-zone').append(strainer);
     const sieve=document.createElement('div');sieve.className='placed-sieve';sieve.innerHTML=propArt('sieve');sieve.setAttribute('aria-hidden','true');document.querySelector('.glass-station').append(sieve);
+    function positionStrainers(){
+      function seat(part,rim,bowlCenter){
+        if(!rim)return;
+        const parent=part.parentElement.getBoundingClientRect();
+        Object.assign(part.style,{
+          left:(rim.x-parent.left-part.offsetWidth/2)+'px',
+          top:(rim.y-parent.top-part.offsetHeight*bowlCenter)+'px',
+          bottom:'auto',
+          transformOrigin:`50% ${bowlCenter*100}%`
+        });
+      }
+      if(!sieve.hidden)seat(sieve,BarGlassware.rimPoint(glass),.23);
+      if(strainer.hidden)return;
+      const shaker=tool.querySelector('.shaker-body');
+      if(!shaker){seat(strainer,BarGlassware.rimPoint(tool),.25);return;}
+      const r=shaker.getBoundingClientRect(),art=BAR_TOOL_ART['shaker-open'];
+      const scale=Math.min(r.width/art.width,r.height/art.height);
+      const rimY=r.top+(r.height-art.height*scale)/2+(art.bounds[1]+12)*scale;
+      seat(strainer,{x:r.left+r.width/2,y:rimY},.25);
+    }
     const serve=document.createElement('button');serve.id='serve-zone';serve.className='serve-zone';serve.innerHTML='<span>✦</span> Deslize o copo para servir';serve.addEventListener('click',()=>{if(state().game.stage==='finish')hooks.serve();});document.querySelector('.bar-panel').append(serve);
     const accessories=document.createElement('div');accessories.className='bench-accessories';accessories.append(tray,serve);document.querySelector('.bar-panel').append(accessories);
     const hud=document.createElement('div');hud.id='hands-hud';hud.className='hands-hud';hud.innerHTML='<span class="hands-hud-label"></span><strong></strong><div class="hands-meter"><i></i><b></b></div><small></small>';$('bar-scene').append(hud);
@@ -118,7 +176,7 @@
       const prefix='hand-'+(++ghostSerial)+'-',ids=new Map();
       ghost.querySelectorAll('[id]').forEach(e=>{ids.set(e.id,prefix+e.id);e.id=prefix+e.id;});
       ghost.querySelectorAll('*').forEach(e=>{for(const attr of [...e.attributes]){if(attr.name==='id')continue;let value=attr.value.replace(/url\(#([^)]+)\)/g,(all,id)=>ids.has(id)?'url(#'+ids.get(id)+')':all);if((attr.name==='href'||attr.name==='xlink:href')&&ids.has(value.slice(1)))value='#'+ids.get(value.slice(1));if(value!==attr.value)e.setAttribute(attr.name,value);}});
-      if(d.kind==='lid'){const shaker=vesselObject('shaker');ghost.style.setProperty('--utensil-width',shaker.offsetWidth+'px');ghost.style.setProperty('--utensil-height',shaker.offsetHeight+'px');}
+      if(d.kind==='lid')sizeLid(ghost,lid.offsetWidth/(d.wasClosed?lidWidth:lidHeight));
       ghost.setAttribute('aria-hidden','true');document.body.append(ghost);d.ghost=ghost;
       if(d.kind==='bottle'&&d.source===bottleRest){
         const box=ghost.getBoundingClientRect(),height=Math.max(box.height,bottleRest.clientHeight);
@@ -134,7 +192,10 @@
     function beginObjectDrag(d,e) {
       d.moved=true;ghostFor(d);document.body.classList.add('hands-dragging');
       if(['dose','serve','strain','lid','chill-glass'].includes(d.kind))d.source.classList.add('object-in-hand');
-      if(d.kind==='lid'&&d.wasClosed)assembly.classList.add('lifting-lid');
+      if(d.kind==='lid'&&d.wasClosed){
+        d.shakerBody=vesselObject('shaker').querySelector('.shaker-body');
+        if(d.shakerBody)d.shakerBody.src='assets/realistic/tools/shaker-open.png';
+      }
       if(d.kind==='strain')strainer.classList.add('object-in-hand');
       if(d.kind==='bottle'&&!hooks.selectBottle(d.name)){finishDrag(true);return false;}
       if(d.kind==='bottle')stream.style.setProperty('--stream-color',BarGlassware.fluid({[d.name]:1}).color);
@@ -142,7 +203,8 @@
       placeGhost(d,e.clientX,e.clientY);return true;
     }
     function releaseVisual(d) {
-      d.source?.classList.remove('object-in-hand');assembly.classList.remove('lifting-lid');strainer.classList.remove('object-in-hand');cleanupTargets();document.body.classList.remove('hands-dragging','hands-bottle-pour');stream.hidden=true;
+      d.source?.classList.remove('object-in-hand');strainer.classList.remove('object-in-hand');cleanupTargets();document.body.classList.remove('hands-dragging','hands-bottle-pour');stream.hidden=true;
+      if(d.shakerBody?.isConnected)d.shakerBody.src='assets/realistic/tools/shaker-closed.png';
       if(d.ghost){d.ghost.remove();d.ghost=null;}
     }
     function springBack(d) {
@@ -292,8 +354,12 @@
         if(d.target&&state().game.unit(d.name)!=='dash'){
           if(!state().pouring)hooks.startPour();
           if(state().pouring){
-            const r=d.target.getBoundingClientRect(),g=state().game;
-            const rim=state().direct?(BarGlassware.rimPoint(glass)?.y??r.top+r.height*.3):r.top+r.height*.1;
+            const r=d.target.getBoundingClientRect();
+            const opening=jigger.querySelector('clipPath ellipse');
+            const matrix=opening?.getScreenCTM();
+            const rim=state().direct
+              ? BarGlassware.rimPoint(glass)?.y??r.top+r.height*.3
+              : matrix?new DOMPoint(opening.cx.baseVal.value,opening.cy.baseVal.value).matrixTransform(matrix).y:r.top+r.height*.1;
             if(!d.pourOrigin){
               const photo=d.ghost.querySelector('.bottle-photo').getBoundingClientRect(),ghost=d.ghost.getBoundingClientRect();
               d.ghost.style.setProperty('--pour-origin',clamp((photo.top-ghost.top+photo.height*.08)/ghost.height*100,0,95)+'%');
@@ -349,8 +415,8 @@
     };
     function sync() {
       const s=state(),g=s.game;
-      if(g!==lastGame){finishDrag(true);spoonPlaced=false;muddlerPlaced=false;strainerPlaced=false;sievePlaced=false;stirTurns=stirCredit=0;spoonAngle=spoonPose=spoonMotion=0;ring.dataset.quality='idle';lastGame=g;shakeX=shakeY=shakeAngle=poseX=poseY=poseAngle=0;assembly.style.transform='';}
-      if(g.tool!==lastTool){if(drag&&['shake','stir','press'].includes(drag.kind))finishDrag(true);spoonPlaced=false;strainerPlaced=false;sievePlaced=false;stirTurns=stirCredit=0;spoonAngle=spoonPose=spoonMotion=0;ring.dataset.quality='idle';shakeX=shakeY=shakeAngle=poseX=poseY=poseAngle=0;assembly.style.transform='';lastTool=g.tool;}
+      if(g!==lastGame){finishDrag(true);spoonPlaced=false;muddlerPlaced=false;strainerPlaced=false;sievePlaced=false;stirTurns=stirCredit=0;spoonAngle=spoonPose=spoonMotion=0;ring.dataset.quality='idle';lastGame=g;resetShakerPose();}
+      if(g.tool!==lastTool){if(drag&&['shake','stir','press'].includes(drag.kind))finishDrag(true);spoonPlaced=false;strainerPlaced=false;sievePlaced=false;stirTurns=stirCredit=0;spoonAngle=spoonPose=spoonMotion=0;ring.dataset.quality='idle';resetShakerPose();lastTool=g.tool;}
       document.body.classList.add('natural-controls');document.querySelector('.layout').classList.toggle('hands-ready',g.ready&&g.stage==='mix');
       const focus=g.stage==='mix'&&g.ready?'strain':g.stage;
       const shakerClosed=g.vessel('shaker').closed;
@@ -363,6 +429,7 @@
       positionOrbit();positionSpoon();updateStirGuide();
       muddler.hidden=!muddlerPlaced||g.stage!=='measure'||g.muddles>=6;
       strainer.hidden=!strainerPlaced||g.stage==='finish';sieve.hidden=!sievePlaced||g.stage==='finish';
+      positionStrainers();
       serve.hidden=g.stage!=='finish';bottleRest.hidden=!s.selected||g.stage!=='measure';
       bottleRest.setAttribute('aria-label',s.selected==='Café expresso'?'Pegar a xícara de café para dosar':'Pegar o ingrediente selecionado para dosar');
       if(s.selected&&bottleRest.dataset.name!==s.selected){bottleRest.innerHTML=hooks.bottleArt(s.selected,true);bottleRest.dataset.name=s.selected;}
@@ -421,7 +488,7 @@
       spoon.style.setProperty('--stir-x',(Math.cos(spoonPose)*spoonRadius*spoonMotion).toFixed(2)+'px');spoon.style.setProperty('--stir-y',(Math.sin(spoonPose)*3*spoonMotion).toFixed(2)+'px');spoon.style.setProperty('--stir-angle',(-3+Math.cos(spoonPose+.5)*7*spoonMotion).toFixed(2)+'deg');
       spoon.style.setProperty('--spoon-roll',(1-(1-Math.abs(Math.cos(spoonPose)))*.24*spoonMotion).toFixed(3));spoon.style.setProperty('--spoon-light',lowMotion?'1':(1+(.1+Math.sin(spoonPose)*.13)*spoonMotion).toFixed(3));
       $('gesture-zone').style.setProperty('--swirl-angle',spoonAngle*180/Math.PI+'deg');
-      if(now-lastHud>80){updateHud();positionOrbit();positionSpoon();positionLid();updateStirGuide();lastHud=now;}
+      if(now-lastHud>80){updateHud();positionOrbit();positionSpoon();updateStirGuide();lastHud=now;}
       if(drag?.moved&&!['shake','stir','press'].includes(drag.kind)){
         // Rolagem suave ao levar um objeto entre a prateleira e a bancada no celular.
         if(innerWidth<=1000&&drag.ghost){const y=parseFloat(drag.ghost.style.top);if(y>innerHeight-90)scrollBy(0,Math.min(9,(y-innerHeight+90)*.1));else if(y<80)scrollBy(0,-Math.min(9,(80-y)*.1));}
@@ -431,7 +498,7 @@
       guidance:()=>({spoonPlaced,muddlerPlaced,strainerPlaced,sievePlaced,dragging:!!drag}),
       strainingType:()=>strainerPlaced?(sievePlaced?'double':'single'):sievePlaced?'sieve':'none',
       mixStep(now,dt){if(!drag||drag.activity<=now)return 0;if(drag.kind==='shake')return dt;if(drag.kind!=='stir')return 0;const step=Math.min(dt,stirCredit);stirCredit-=step;return step;},
-      stopMix(){if(drag&&['shake','stir'].includes(drag.kind))finishDrag(true);shakeX=shakeY=shakeAngle=0;status.textContent='';},
+      stopMix(){if(drag&&['shake','stir'].includes(drag.kind))finishDrag(true);resetShakerPose();status.textContent='';},
       cancel(){finishDrag(true);},emit};
   }};
 })();
