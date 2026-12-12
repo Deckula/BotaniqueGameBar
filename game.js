@@ -331,6 +331,7 @@
     const focus=focusStage(),layout=document.querySelector('.layout');
     layout.dataset.focus=focus;
     if(focus!==lastFocus){
+      BarParticles.clear();
       lastFocus=focus;
       tab=focus==='setup'?'glasses':focus==='finish'?'garnishes':'bottles';
       $('stock-search').value='';$('stock-shelf').scrollLeft=0;renderStock();
@@ -358,7 +359,13 @@
     act('choose-glass',()=>{stockTab('glasses');focusShelf();});act('choose-garnish',()=>{stockTab('garnishes');focusShelf();});
     act('start-drink',()=>{const error=game.start();if(!error){acceptCustomer();selected=null;stockTab('bottles');}changeStage(error,'Estação pronta. O pedido de '+personName()+' é com você.');});
     act('service-ice',()=>addServiceIce(false));act('large-ice',()=>addServiceIce(true));
-    act('chill-glass',()=>{if(!game.glass)return feedback('Escolha o copo antes de gelar.',true);if(game.chilled)game.chilled=false;else game.chill();renderScene();renderAction();sound('ice');feedback(game.chilled?'Copo resfriado.':'Copo sem resfriamento.');});
+    act('chill-glass',()=>{
+      if(!game.glass)return feedback('Escolha o copo antes de gelar.',true);
+      if(game.chilled)game.chilled=false;else game.chill();
+      renderScene();renderAction();sound('ice');
+      if(game.chilled)BarParticles.chill($('glass-object'));
+      feedback(game.chilled?'Copo resfriado.':'Copo sem resfriamento.');
+    });
     act('salt-rim',()=>applyGarnish('salt'));
     act('add-sugar',addSugar);
     act('add-lime',()=>{useTool('glass',true);game.add('Limão',1);render();BarGlassware.react($('glass-object'),{lime:true});sound('garnish');feedback('Um limão cortado em fatias adicionado ao copo.');});
@@ -395,18 +402,33 @@
     if(!game.glass)return feedback('Escolha o copo antes da guarnição.',true);
     if(id!=='salt'&&game.stage!=='finish')return feedback('A guarnição entra depois do preparo e da coagem.',true);
     if(game.garnishes.includes(id))return feedback('Essa guarnição já foi aplicada.');
-    game.addGarnish(id);render();sound(id==='salt'?'salt':'garnish');feedback(GARNISHES.find(g=>g.id===id).name+' aplicada'+(id==='salt'&&game.total>0?' depois do líquido. A ordem será considerada na avaliação.':'.'));
+    game.addGarnish(id);render();sound(id==='salt'?'salt':'garnish');
+    BarParticles.garnish($('glass-object'),id);
+    feedback(GARNISHES.find(g=>g.id===id).name+' aplicada'+(id==='salt'&&game.total>0?' depois do líquido. A ordem será considerada na avaliação.':'.'));
   }
-  function strain(type){game.strain(type);stockTab('garnishes');render();sound('strain');BarGlassware.react($('glass-object'));feedback((type==='none'?'Drink vertido direto no copo, sem coador.':type==='double'?'Drink servido com strainer e peneira.':'Drink servido com strainer.')+(game.requiredStrainer==='double'&&type!=='double'?' A coqueteleira pede coagem dupla; isso entra na avaliação.':''));}
+  function strain(type){
+    const volume=game.vesselTotal(game.tool),color=BarGlassware.fluid(game.amounts).color;
+    game.strain(type);stockTab('garnishes');render();sound('strain');
+    const glass=$('glass-object');
+    BarGlassware.react(glass);
+    if(volume>0)BarParticles.splash(glass,color);
+    feedback((type==='none'?'Drink vertido direto no copo, sem coador.':type==='double'?'Drink servido com strainer e peneira.':'Drink servido com strainer.')+(game.requiredStrainer==='double'&&type!=='double'?' A coqueteleira pede coagem dupla; isso entra na avaliação.':''));
+  }
   function transferDose(destination=game.tool){
     if(jigger<=0)return;
     if(typeof destination!=='string')destination=game.tool;
     if(!useTool(destination,true))return;
     const amount=jigger,closed=game.tool==='shaker'&&game.closed;
+    const color=BarGlassware.fluid(jiggerAmounts).color;
     if(closed){game.note('closed-transfer');game.spilled+=amount;}
     else for(const [name,q]of Object.entries(jiggerAmounts))game.add(name,q);
     jigger=0;jiggerAmounts={};render();
-    sound(closed?'spill':'pour-dose');if(!closed)BarGlassware.react(game.tool==='glass'?$('glass-object'):$('tool-object'));
+    sound(closed?'spill':'pour-dose');
+    if(!closed){
+      const target=game.tool==='glass'?$('glass-object'):$('tool-object');
+      BarGlassware.react(target);
+      BarParticles.splash(target,color);
+    }
     feedback(closed?'A dose caiu sobre a tampa e derramou.':format(amount)+' ml transferidos para '+(game.tool==='glass'?'o copo de serviço':game.tool==='mixing'?'o mixing glass':'a coqueteleira')+'.');
   }
   function bindHold(element,start,stop) {
@@ -423,14 +445,31 @@
     if(game.unit(selected)==='dash')return feedback('O bitter vai direto, um dash por vez.');
     const ing=currentIngredient();
     if(ing?.[1]===null&&!useTool('glass',true))return;
-    pour={name:selected,direct:ing?.[1]===null};$('hold-pour')?.classList.add('holding');$('bar-scene').classList.add('is-pouring');
+    const direct=ing?.[1]===null;
+    pour={name:selected,direct,startAmount:direct?game.total:jigger};
+    $('hold-pour')?.classList.add('holding');$('bar-scene').classList.add('is-pouring');
   }
   function stopPour() {
     if(!pour)return;
     window.BarAudio?.stopActions();
-    const direct=pour.direct;pour=null;$('hold-pour')?.classList.remove('holding');$('bar-scene').classList.remove('is-pouring');
-    if(direct){renderOrder();renderMixture();renderScene();feedback('Pronto. Deixe um espaço da borda para o drink respirar.');}
-    else{const transfer=$('transfer-dose'),empty=$('empty-dose');if(transfer)transfer.disabled=jigger<=0;if(empty)empty.disabled=jigger<=0;feedback('Dosador com '+format(jigger)+' ml. Vire a dose na mistura quando estiver pronta.');}
+    const {name,direct,startAmount}=pour;
+    pour=null;$('hold-pour')?.classList.remove('holding');$('bar-scene').classList.remove('is-pouring');
+    if(direct){
+      renderOrder();renderMixture();renderScene();
+      if(!actionsBlocked()&&game.total>startAmount+.1)BarParticles.splash($('glass-object'),BarGlassware.fluid({[name]:1}).color);
+      feedback('Pronto. Deixe um espaço da borda para o drink respirar.');
+    }else{
+      const transfer=$('transfer-dose'),empty=$('empty-dose');
+      if(transfer)transfer.disabled=jigger<=0;
+      if(empty)empty.disabled=jigger<=0;
+      const ingredient=currentIngredient();
+      const pureDose=jiggerAmounts[name]>0&&Object.keys(jiggerAmounts).length===1;
+      if(!actionsBlocked()&&ingredient&&pureDose&&jigger>startAmount+.1){
+        const withDose={...game.amounts,[name]:(game.amounts[name]||0)+jigger};
+        if(game.ingredientStatus(ingredient[0],withDose)?.complete)BarParticles.measure($('jigger-touch'));
+      }
+      feedback('Dosador com '+format(jigger)+' ml. Vire a dose na mistura quando estiver pronta.');
+    }
     renderStage();hands?.sync();
   }
   function updateJigger() {
@@ -461,7 +500,7 @@
   function refreshMixtureHud(){if(mixtureDirty){renderMixture();renderOrder();updateVesselVolumes();mixtureDirty=false;}}
   function stopMix(){accessibleMix=false;$('hold-mix')?.classList.remove('holding');hands?.stopMix();window.BarAudio?.stopActions();(hands?.motionElement||$('tool-object')).style.transform='';refreshMixtureHud();}
   function actionsBlocked(){return !started||clockPaused||document.hidden||$('info-dialog').open||$('result-dialog').open||$('audio-dialog').open;}
-  function stopInteractions(){hands?.cancel();stopPour();stopMix();}
+  function stopInteractions(){hands?.cancel();stopPour();stopMix();BarParticles.clear();}
   function animate(timestamp){
     if(!started)return;
     const dt=lastFrame?Math.min(.08,(timestamp-lastFrame)/1000):0;lastFrame=timestamp;
@@ -514,7 +553,7 @@
         stockTab('bottles');render();sound('glass');feedback('Copo no tapete. Pegue sua primeira garrafa.');
       },
       transfer:transferDose,
-      chill(){game.chill();redraw();sound('ice');feedback('Copo resfriado.');},
+      chill(){game.chill();redraw();sound('ice');BarParticles.chill($('glass-object'));feedback('Copo resfriado.');},
       lime(){useTool('glass',true);game.add('Limão',1);redraw();BarGlassware.react($('glass-object'),{lime:true});sound('garnish');feedback('Limão em fatias no copo.');},
       sugar:addSugar,
       lid(closed){
@@ -557,13 +596,19 @@
         return true;
       },
       strain,serve:serveDrink,
-      pourTo(type,retainIce){const source=toolNames[game.tool];game.pourInto(type,{retainIce});render();sound('pour-dose');feedback(source+' vertido para '+toolNames[type]+'.');}
+      pourTo(type,retainIce){
+        const source=toolNames[game.tool],volume=game.vesselTotal(game.tool);
+        const color=BarGlassware.fluid(game.amounts).color;
+        const poured=game.pourInto(type,{retainIce});
+        render();sound('pour-dose');
+        if(poured&&volume>0)BarParticles.splash(type==='glass'?$('glass-object'):$('tool-object'),color);
+        feedback(source+' vertido para '+toolNames[type]+'.');
+      }
     });
     hands.sync();
   }
   function reset(index=recipeIndex) {
-    hands?.cancel();
-    stopPour();stopMix();recipeIndex=index;game=new DrinkGame(recipes[index]);jigger=0;jiggerAmounts={};jiggerSize=60;selected=null;resultRecorded=false;lastFocus=null;onlyRecipe=false;customerReceipt=null;
+    stopInteractions();recipeIndex=index;game=new DrinkGame(recipes[index]);jigger=0;jiggerAmounts={};jiggerSize=60;selected=null;resultRecorded=false;lastFocus=null;onlyRecipe=false;customerReceipt=null;
     $('recipe-picker').value=String(index);$('stock-search').value='';$('result-dialog').open&&$('result-dialog').close();render();
     feedback(personName()+' pediu '+game.recipe.name+'. O balcão é seu.');
   }
@@ -577,6 +622,7 @@
     const timeout=options.timeout===true;
     if(timeout)game.stage='finish';
     stopPour();stopMix();hands?.cancel();
+    BarParticles.clear();
     if(jigger>0){game.spilled+=jigger;jigger=0;jiggerAmounts={};}
     const result={...game.evaluate(),empty:game.total<=0};if(timeout)result.score=0;
     const person=currentPerson();

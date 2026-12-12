@@ -170,7 +170,12 @@
     const pieces=svg?.querySelectorAll('.ice-fall')||[];
     pieces.forEach((piece,i)=>piece.animate([{transform:'translateY(-27px)',opacity:0},{transform:'translateY(3px)',opacity:.95,offset:.7},{transform:'translateY(0)',opacity:1}],{duration:460,delay:i*43,fill:'backwards',easing:'cubic-bezier(.3,.05,.7,1)'}));
     const matrix=svg?.getScreenCTM(),rect=root.getBoundingClientRect();
-    const rim=matrix?new DOMPoint(65,svg.closest('.real-mixing')?46:shapes[svg.dataset.glassType].top).matrixTransform(matrix):{x:rect.x+rect.width/2,y:rect.y+rect.height*.4},unit=matrix?Math.hypot(matrix.a,matrix.b):rect.width/130,count=large?1:pieces.length?Math.min(6,pieces.length):6;
+    const rim=matrix&&svg.closest('.real-mixing')
+      ? new DOMPoint(65,46).matrixTransform(matrix)
+      : rimPoint(root)||{x:rect.x+rect.width/2,y:rect.y+rect.height*.4};
+    const unit=matrix?Math.hypot(matrix.a,matrix.b):rect.width/130;
+    const count=large?1:pieces.length?Math.min(6,pieces.length):6;
+    window.BarParticles?.ice(root,rim,large);
     for(let i=0;i<count;i++){
       const id='falling-ice'+serial++,flight=document.createElement('div'),size=(large?43:19)*unit;
       flight.className='ice-flight';flight.innerHTML=`<svg viewBox="0 0 35 37"><defs></defs>${cube(id,large,i)}</svg>`;
@@ -185,9 +190,13 @@
     return `<svg viewBox="0 0 90 100" aria-hidden="true"><defs><linearGradient id="scoop-${serial}"><stop stop-color="#60685e"/><stop offset=".4" stop-color="#e5dfc8"/><stop offset="1" stop-color="#9bafa0"/></linearGradient></defs><path d="M20 43Q43 20 70 38L73 63Q58 78 29 69Z" fill="url(#scoop-${serial})"/><path d="M65 65L83 91" stroke="#acb7a4" stroke-width="5"/>${[[22,24,-13],[43,18,17],[36,38,-9],[55,34,12]].map(([x,y,a],i)=>`<g transform="translate(${x} ${y}) rotate(${a} 11 11) scale(.68)">${cube('scoop'+serial,false,i)}</g>`).join('')}<path d="M22 46Q38 64 71 46L70 59Q52 73 29 62Z" fill="url(#scoop-${serial++})" fill-opacity=".8" stroke="#edf4de" stroke-opacity=".45"/></svg>`;
   }
   function rimPoint(root){
-    const svg=root.querySelector('svg.glassware'),matrix=svg?.getScreenCTM();if(!matrix)return null;
-    const type=svg.dataset.glassType,y=shapes[type].top;
-    return new DOMPoint(65,y).matrixTransform(matrix);
+    const svg=root.querySelector('svg.glassware'),matrix=svg?.getScreenCTM();
+    if(matrix)return new DOMPoint(65,shapes[svg.dataset.glassType].top).matrixTransform(matrix);
+    const shaker=root.querySelector('.shaker-body');
+    if(!shaker)return null;
+    const art=BAR_TOOL_ART[shaker.src.endsWith('/shaker-closed.png')?'shaker-closed':'shaker-open'];
+    const r=shaker.getBoundingClientRect(),scale=Math.min(r.width/art.width,r.height/art.height);
+    return {x:r.left+r.width/2,y:r.top+(r.height-art.height*scale)/2+art.bounds[1]*scale};
   }
   window.BarGlassware={render,update,tick,react,iceAsset,fluid,profile,garnishes,garnishIcon,rimPoint};
 })();

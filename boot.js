@@ -67,7 +67,7 @@
     });
   }
   function audit(){
-    const functions=[window.BarEngine?.DrinkGame,window.BarCustomers?.NightShift,window.BarConversations?.Conversation,window.BarHands?.create,window.BarGlassware?.render,window.BarTutorial?.create,window.BarEmotions?.paint,window.BarAudio?.preload];
+    const functions=[window.BarEngine?.DrinkGame,window.BarCustomers?.NightShift,window.BarConversations?.Conversation,window.BarHands?.create,window.BarGlassware?.render,window.BarParticles?.splash,window.BarTutorial?.create,window.BarEmotions?.paint,window.BarAudio?.preload];
     return !!startHandler&&Array.isArray(window.BAR_RECIPES)&&BAR_RECIPES.length>0&&functions.every(f=>typeof f==='function')&&!!window.BAR_PRODUCT_ASSETS&&!!window.BAR_RASTER&&!!window.BAR_TOOL_ART&&!!window.BAR_RECORDINGS&&[...document.querySelectorAll('link[rel=stylesheet]')].every(link=>!!link.sheet)&&!faults.length;
   }
   async function load(retry=false){

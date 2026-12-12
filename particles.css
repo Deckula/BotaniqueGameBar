@@ -1,0 +1,59 @@
+/* Só aparece junto ao gesto, acima dos objetos e abaixo dos controles. */
+.bench-effects {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  overflow: hidden;
+  pointer-events: none;
+}
+.bench-burst,.bench-particle { position: absolute; }
+.bench-particle {
+  left: 0;
+  top: 0;
+  width: var(--spark-size);
+  height: var(--spark-size);
+  translate: -50% -50%;
+  opacity: 0;
+  animation: bench-arc var(--spark-duration) var(--spark-delay) both;
+}
+.bench-particle.drop {
+  border-radius: 49% 48% 43% 51%;
+  background: radial-gradient(circle at 32% 29%,#fff9ec 0 12%,transparent 30%),
+    linear-gradient(155deg,color-mix(in srgb,var(--spark-color) 62%,white),var(--spark-color) 62%,#25352b);
+  box-shadow: 0 0 3px color-mix(in srgb,var(--spark-color) 56%,transparent);
+}
+.bench-particle.chip {
+  clip-path: polygon(22% 4%,75% 9%,100% 59%,62% 96%,11% 80%,0 38%);
+  background: linear-gradient(137deg,#fbfffa 18%,var(--spark-color) 42%,#8bb3bf 68%,#edf9f4 70%);
+}
+.bench-particle.glint {
+  clip-path: polygon(50% 0,59% 40%,100% 50%,59% 60%,50% 100%,41% 60%,0 50%,41% 40%);
+  background: radial-gradient(circle,#fffcf1 14%,var(--spark-color) 65%,transparent);
+  animation-name: bench-glint;
+}
+.bench-particle.mist {
+  width: calc(var(--spark-size) * 1.6);
+  height: calc(var(--spark-size) * .6);
+  background: radial-gradient(ellipse,color-mix(in srgb,var(--spark-color) 55%,transparent),transparent 70%);
+  animation-name: bench-mist;
+}
+@keyframes bench-arc {
+  0% { opacity: 0; transform: translateX(calc(var(--spark-x) * .19)) scale(.45); }
+  16% { opacity: .92; }
+  45% { transform: translate(calc(var(--spark-x) * .62),var(--spark-lift)) rotate(16deg); }
+  75% { opacity: .55; }
+  100% { opacity: 0; transform: translate(var(--spark-x),var(--spark-fall)) rotate(70deg) scale(.48); }
+}
+@keyframes bench-glint {
+  0% { opacity: 0; transform: translate(calc(var(--spark-x) * .43),var(--spark-lift)) scale(.24); }
+  28% { opacity: 1; transform: translate(calc(var(--spark-x) * .72),calc(var(--spark-lift) - 3px)) scale(1.05); }
+  100% { opacity: 0; transform: translate(var(--spark-x),var(--spark-fall)) scale(.23); }
+}
+@keyframes bench-mist {
+  0% { opacity: 0; transform: translateX(calc(var(--spark-x) * .32)) scale(.65); }
+  32% { opacity: .50; transform: translate(calc(var(--spark-x) * .56),var(--spark-lift)) scale(1); }
+  100% { opacity: 0; transform: translate(var(--spark-x),var(--spark-fall)) scale(1.65); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bench-effects { display: none; }
+}

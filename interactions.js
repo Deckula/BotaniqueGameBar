@@ -219,19 +219,19 @@
       if(d.kind==='lid') {hooks.lid(d.moved?vesselType(d.target)==='shaker':!d.wasClosed);return;}
       if(!d.target){springBack(d);return;}
       if(d.kind==='glass-stock'){hooks.glass(d.name,d.target.dataset.prop==='ice');return;}
-      if(d.kind==='chill-glass'){hooks.chill();emit(glass,'ice');return;}
+      if(d.kind==='chill-glass'){hooks.chill();return;}
       if(d.kind==='garnish'){hooks.garnish(d.name);return;}
       if(d.kind==='dose') {
         if(s.jigger<=0)return;
         const snapshot=s.game;transferring=true;const target=d.target,destination=vesselType(target);
-        target.classList.add('receiving-liquid');emit(target,'gold');
+        target.classList.add('receiving-liquid');
         if(d.ghost){const ghost=d.ghost;d.ghost=null;ghost.classList.add('ghost-pouring');setTimeout(()=>ghost.remove(),reduced()?0:260);}
         setTimeout(()=>{transferring=false;target.classList.remove('receiving-liquid');if(state().game===snapshot)hooks.transfer(destination);},reduced()?0:230);return;
       }
       if(d.kind==='ice'||d.kind==='big-ice'){hooks.ice(vesselType(d.target),d.kind==='big-ice');return;}
-      if(d.kind==='salt'){hooks.garnish('salt');emit(glass,'salt');return;}
-      if(d.kind==='lime'){hooks.lime();emit(glass,'gold');return;}
-      if(d.kind==='sugar'){hooks.sugar();emit(glass,'salt');return;}
+      if(d.kind==='salt'){hooks.garnish('salt');return;}
+      if(d.kind==='lime'){hooks.lime();return;}
+      if(d.kind==='sugar'){hooks.sugar();return;}
       if(d.kind==='spoon'){
         if(!hooks.useTool(vesselType(d.target)))return;
         if(hooks.prepareMix(true)){const entering=!spoonPlaced;spoonPlaced=true;sync();if(entering&&!reduced())spoon.querySelector('.spoon-visual').animate([{opacity:0,translate:'0 -28px'},{opacity:1,translate:'0 0'}],{duration:340,easing:'cubic-bezier(.2,.7,.3,1)'});hooks.cue('metal');hooks.feedback('Segure a bailarina e desenhe voltas completas no círculo.');}return;
@@ -245,9 +245,9 @@
       }
       if(d.kind==='strain'){
         const type=strainerPlaced?(sievePlaced?'double':'single'):sievePlaced?'sieve':'none';
-        emit(d.target,'gold');if(d.target===glass)hooks.strain(type);else hooks.pourTo(vesselType(d.target),type!=='none');return;
+        if(d.target===glass)hooks.strain(type);else hooks.pourTo(vesselType(d.target),type!=='none');return;
       }
-      if(d.kind==='serve'){emit(serve,'gold');hooks.serve();}
+      if(d.kind==='serve')hooks.serve();
     }
     function finishDrag(cancelled=false) {
       if(!drag)return;const d=drag;drag=null;
@@ -262,14 +262,6 @@
       releaseVisual(d);
       if(d.moved)suppressClickUntil=performance.now()+350;
       try{d.source?.releasePointerCapture(d.id);}catch{}
-    }
-    function emit(target,type) {
-      if(reduced())return;
-      const p=center(target);
-      for(let i=0;i<7;i++){
-        const dot=document.createElement('i');dot.className='bar-particle '+type;dot.style.left=p.x+'px';dot.style.top=(p.y-25)+'px';document.body.append(dot);
-        dot.animate([{transform:'translate(0,0)',opacity:.9},{transform:`translate(${(Math.random()-.5)*75}px,${25+Math.random()*50}px) rotate(${Math.random()*90}deg)`,opacity:0}],{duration:450+Math.random()*200,easing:'ease-out'}).finished.then(()=>dot.remove()).catch(()=>dot.remove());
-      }
     }
     function startMixGesture(kind,source,e) {
       if(!hooks.prepareMix(kind==='stir'))return null;
@@ -336,7 +328,7 @@
       }
       if(d.kind==='press'){
         e.preventDefault();const depth=clamp(e.clientY-d.startY,0,38);muddler.style.setProperty('--press',depth+'px');
-        if(depth>=23&&!d.pressed){d.pressed=true;d.moved=true;if(hooks.muddle()){emit(glass,'gold');}}
+        if(depth>=23&&!d.pressed){d.pressed=true;d.moved=true;hooks.muddle();}
         else if(depth<=8)d.pressed=false;return;
       }
       if(!d.moved){
@@ -499,6 +491,6 @@
       strainingType:()=>strainerPlaced?(sievePlaced?'double':'single'):sievePlaced?'sieve':'none',
       mixStep(now,dt){if(!drag||drag.activity<=now)return 0;if(drag.kind==='shake')return dt;if(drag.kind!=='stir')return 0;const step=Math.min(dt,stirCredit);stirCredit-=step;return step;},
       stopMix(){if(drag&&['shake','stir'].includes(drag.kind))finishDrag(true);resetShakerPose();status.textContent='';},
-      cancel(){finishDrag(true);},emit};
+      cancel(){finishDrag(true);}};
   }};
 })();

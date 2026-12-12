@@ -44,6 +44,7 @@
   <link rel="stylesheet" href="conversations.css">
   <link rel="stylesheet" href="audio.css">
   <link rel="stylesheet" href="glassware.css">
+  <link rel="stylesheet" href="particles.css">
   <link rel="stylesheet" href="bar-details.css">
   <link rel="stylesheet" href="generated-tools.css">
   <link rel="stylesheet" href="recipe-comfort.css">
@@ -65,6 +66,7 @@
   <script defer src="assets/utensils/runtime.js"></script>
   <script defer src="assets/realistic/tools/runtime.js"></script>
   <script defer src="glassware.js"></script>
+  <script defer src="particles.js"></script>
   <script defer src="interactions.js"></script>
   <script defer src="tutorial.js"></script>
   <script defer src="customer-emotions.js"></script>
@@ -121,6 +123,7 @@
       <div class="stock-info"><span id="stock-label">A PRATELEIRA</span><button class="text-button" id="stock-filter" aria-pressed="false">Só os ingredientes do pedido</button></div>
       <div class="shelf-wrap"><button class="shelf-arrow previous" id="shelf-previous" aria-label="Ver itens anteriores">‹</button><div class="stock-shelf" id="stock-shelf" aria-label="Itens do estoque"></div><button class="shelf-arrow next" id="shelf-next" aria-label="Ver mais itens">›</button></div>
       <div class="bar-scene" id="bar-scene">
+        <div class="bench-effects" aria-hidden="true"></div>
         <img id="customer-actor" class="customer-actor" alt="" draggable="false" aria-hidden="true">
         <div class="scene-wall"><div class="scene-brand"><svg class="scene-logo" viewBox="91 191 2002 356" role="img" aria-label="Botanique Bar"><image href="assets/brand/botanique-logo.png" x="0" y="0" width="2178" height="722"/></svg><span>um brinde ao que acontece aqui.</span></div><div class="wall-line"></div></div>
         <div class="workbench">
